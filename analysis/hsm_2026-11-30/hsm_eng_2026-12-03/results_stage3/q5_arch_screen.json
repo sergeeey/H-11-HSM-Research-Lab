@@ -1,0 +1,634 @@
+{
+  "rows": [
+    {
+      "name": "reference",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "search_best",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand0",
+      "C2": 0.9992,
+      "C3": 0.9977,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand1",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand2",
+      "C2": 0.9992,
+      "C3": 0.9977,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand3",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand4",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand5",
+      "C2": 0.9992,
+      "C3": 0.9977,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand6",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand7",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand8",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand9",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand10",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand11",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand12",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand13",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand14",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand15",
+      "C2": 0.9992,
+      "C3": 0.9977,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand16",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.71
+    },
+    {
+      "name": "rand17",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand18",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand19",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand20",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand21",
+      "C2": 0.9992,
+      "C3": 0.9977,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand22",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand23",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand24",
+      "C2": 0.9992,
+      "C3": 0.9977,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand25",
+      "C2": 0.9992,
+      "C3": 0.9977,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand26",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand27",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand28",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand29",
+      "C2": 0.9992,
+      "C3": 0.9977,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand30",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand31",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand32",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand33",
+      "C2": 0.9992,
+      "C3": 0.9977,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand34",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand35",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand36",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand37",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand38",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand39",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand40",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand41",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand42",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand43",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.71
+    },
+    {
+      "name": "rand44",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand45",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand46",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand47",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand48",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand49",
+      "C2": 0.9992,
+      "C3": 0.9977,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand50",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand51",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand52",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand53",
+      "C2": 0.9992,
+      "C3": 0.9977,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand54",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand55",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand56",
+      "C2": 0.9992,
+      "C3": 0.9977,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand57",
+      "C2": 0.9992,
+      "C3": 0.9977,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand58",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand59",
+      "C2": 0.9992,
+      "C3": 0.9977,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand60",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand61",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand62",
+      "C2": 0.9992,
+      "C3": 0.9977,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand63",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.71
+    },
+    {
+      "name": "rand64",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand65",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand66",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand67",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand68",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand69",
+      "C2": 0.9992,
+      "C3": 0.9977,
+      "mean_downtime": 10.71
+    },
+    {
+      "name": "rand70",
+      "C2": 0.9992,
+      "C3": 0.9977,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand71",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand72",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand73",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand74",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand75",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand76",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand77",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand78",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand79",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand80",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand81",
+      "C2": 0.9992,
+      "C3": 0.9977,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand82",
+      "C2": 0.9992,
+      "C3": 0.9977,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand83",
+      "C2": 0.9992,
+      "C3": 0.9977,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand84",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand85",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand86",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand87",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand88",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand89",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand90",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand91",
+      "C2": 0.9992,
+      "C3": 0.9977,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand92",
+      "C2": 0.9992,
+      "C3": 0.9977,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand93",
+      "C2": 0.9992,
+      "C3": 0.9977,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand94",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand95",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand96",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand97",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand98",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    },
+    {
+      "name": "rand99",
+      "C2": 1.0,
+      "C3": 1.0,
+      "mean_downtime": 10.73
+    }
+  ],
+  "spearman_C2_vs_downtime_random": 0.6127,
+  "spearman_C2_ci95": [
+    0.4012,
+    0.7703
+  ],
+  "C2_range_random": [
+    0.9992,
+    1.0
+  ],
+  "spearman_C3_vs_downtime_random": 0.6127,
+  "spearman_C3_ci95": [
+    0.4012,
+    0.7703
+  ],
+  "C3_range_random": [
+    0.9977,
+    1.0
+  ]
+}

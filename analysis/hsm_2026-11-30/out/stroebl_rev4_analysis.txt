@@ -1,0 +1,30 @@
+== Q1 capacity step 22
+n archives 132; Q22 ET found 132, AT found 132
+Q22 ET median 4.8700 Ah, AT median 4.7378 Ah; AT<ET in 132/132
+blocks per file: ET {1: 132}, AT {1: 132}
+
+== Q3 elapsed time (AT-ET dates)
+dates parsed: ET 132, AT 132
+  arm no-RPT: n=55, median 397 d, IQR 376..418
+  arm RPT: n=66, median 376 d, IQR 370..400
+
+== Throughput per arm (medians)
+  RPT_Ah_chg: RPT arm 74.76; no-RPT arm 0.00
+  RPT_Ah_dis: RPT arm 69.31; no-RPT arm 0.00
+  RPT_Wh_chg: RPT arm 280.92; no-RPT arm 0.00
+  RPT_Wh_dis: RPT arm 238.89; no-RPT arm 0.00
+  RPT_hours: RPT arm 170.09; no-RPT arm 0.00
+  n_RPT_files: RPT arm 6.00; no-RPT arm 0.00
+  Note: absence of CU files is not absence of recharges; recharges to OCV in no-RPT arm are not observed in data.
+
+== Q2 resistance (HPPC codes)
+code-level pairs 8645; valid (pulse counts match ±1) 8645
+  arm no-RPT: archives 55, median R_AT/R_ET 1.0327
+  arm RPT: archives 66, median R_AT/R_ET 1.0532
+
+== Q4 loss in identical sample (mapped, Q22 both, position both)
+  unadjusted: rpt_arm +0.01053 (95% CI +0.00844..+0.01262), n=121
+  position-adjusted: rpt_arm +0.00967 (95% CI +0.00761..+0.01173), n=121
+
+== Q5 cycling vs calendar (exploratory, descriptive): loss22 ~ grp + RPT Ah discharge (RPT arm only)
+  RPT_Ah_dis coefficient -0.001952 per Ah (p=0.197), n=66

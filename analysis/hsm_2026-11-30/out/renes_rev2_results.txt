@@ -1,0 +1,31 @@
+Experiment_2 | Bacterial abundance (Cells/mL): 8 non-numeric cells -> treated as missing (['ND'])
+Experiment_2 | Bacterial carbon production (ng C/L/hour): 8 non-numeric cells -> treated as missing (['ND'])
+== metrics (NaN = not observed, ND excluded)
+    history replicate  target_end_bcp  target_auc_bcp  resist_d29_bcp  target_end_abu    d28_bcp  d28_abu
+25°C pulses         1          0.1599          0.7944          0.1376          0.2134 19252.2624  2091580
+25°C pulses         2          0.0653          1.3376          0.0799          0.0764 27011.5008  3069060
+25°C pulses         3          0.0413          0.1218          0.0129          0.2223 27986.8497  3076300
+25°C pulses         4          0.1317          0.5938          0.1754          0.1231 30908.3705  2292580
+35°C Pulses         1             NaN             NaN             NaN             NaN 16342.2245  1587880
+35°C Pulses         2          0.5488          1.4538          0.0286          0.2485 16158.3219  1687800
+35°C Pulses         3          0.4378          1.5841          0.2450          0.7294 13070.5547  1365360
+35°C Pulses         4          0.3416          1.5281          0.3554          0.1466 16415.2152  2109740
+    Control         1          0.1460          0.3326          0.1004          1.6018 25875.9275  3489900
+    Control         2          0.2878          0.9884          0.1629          0.5019 30304.5560  2494480
+    Control         3          0.0878          0.5300          0.1318          0.1767 21798.1849  1251880
+    Control         4          0.0416          0.7881          0.0594          0.2738 18250.2806  2429340
+
+complete parents for H-R2 (day-28 info, both targets): 11 of 12
+target_end_bcp: LOPO RMSE mean=0.1803, ridge(d28 BCP+abu)=0.1832 (gain -1.6 %), ridge(d28 BCP only)=0.1566, held-history RMSE=0.2476
+   H-R2 criterion (>=10 % over mean, this target): not met
+target_auc_bcp: LOPO RMSE mean=0.5294, ridge(d28 BCP+abu)=0.5156 (gain +2.6 %), ridge(d28 BCP only)=0.4407, held-history RMSE=0.5589
+   H-R2 criterion (>=10 % over mean, this target): not met
+
+H-R1 target_end_bcp: 35°C Pulses - control = +0.3019 (n=3 vs 4), exact p = 0.057
+H-R1 target_end_bcp: 25°C pulses - control = -0.0413 (n=4 vs 4), exact p = 0.543
+H-R1 target_auc_bcp: 35°C Pulses - control = +0.8622 (n=3 vs 4), exact p = 0.029
+H-R1 target_auc_bcp: 25°C pulses - control = +0.0522 (n=4 vs 4), exact p = 0.857
+Holm correction over the 4 contrasts above is applied in the summary, not hidden.
+
+Holm-adjusted (4 contrasts): p sorted 0.029, 0.057, 0.543, 0.857 -> adjusted 0.116, 0.114, 0.543, 0.857. No contrast survives Holm at 0.05.
+Exploratory (post hoc, not the protocol model): ridge on day-28 BCP only gives end-target LOPO RMSE 0.1566 vs mean 0.1803 (-13 %). Not confirmed: the protocol model (BCP + abundance) does not beat the mean on the end target (-1.6 %), and held-history RMSE is worse than the mean (0.248 vs 0.180).

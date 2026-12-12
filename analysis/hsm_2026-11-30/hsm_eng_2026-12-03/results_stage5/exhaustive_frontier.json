@@ -1,0 +1,430 @@
+{
+  "grid": [
+    {
+      "key": "K2_r1",
+      "K": 2,
+      "r": 1,
+      "min_E_per_tau": {
+        "0": 1,
+        "1": 2,
+        "2": 4,
+        "3": 6,
+        "4": 8,
+        "5": 10
+      },
+      "bound_E_per_tau": {
+        "0": 0,
+        "1": 2,
+        "2": 4,
+        "3": 6,
+        "4": 8,
+        "5": 10
+      },
+      "attains_E_bound": {
+        "0": false,
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": true,
+        "5": true
+      },
+      "min_N_per_tau": {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "3": 4,
+        "4": 5,
+        "5": 6
+      },
+      "bound_N_per_tau": {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "3": 4,
+        "4": 5,
+        "5": 6
+      },
+      "attains_N_bound": {
+        "0": true,
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": true,
+        "5": true
+      },
+      "violations_a": [],
+      "violations_b": [],
+      "closed_forms": {
+        "spec": {
+          "closed": 2,
+          "brute": 2,
+          "match": true
+        },
+        "full": {
+          "closed": 3,
+          "brute": 3,
+          "match": true
+        },
+        "chain": {
+          "closed": 3,
+          "brute": 3,
+          "match": true
+        },
+        "window_c1": {
+          "closed": 2,
+          "brute": 2,
+          "match": true
+        },
+        "window_c2": {
+          "closed": 3,
+          "brute": 3,
+          "match": true
+        }
+      },
+      "h1": {
+        "U0": {
+          "N": 2,
+          "E": 2,
+          "tau": 1,
+          "meets_bound_N": true,
+          "meets_bound_E": true
+        },
+        "U1": {
+          "N": 3,
+          "E": 4,
+          "tau": 2,
+          "meets_bound_N": true,
+          "meets_bound_E": true
+        },
+        "U2": {
+          "N": 4,
+          "E": 6,
+          "tau": 3,
+          "meets_bound_N": true,
+          "meets_bound_E": true
+        },
+        "U3": {
+          "N": 5,
+          "E": 8,
+          "tau": 4,
+          "meets_bound_N": true,
+          "meets_bound_E": true
+        }
+      },
+      "designs_with_tau": {
+        "N1_tau0": 3,
+        "N2_tau0": 2,
+        "N2_tau1": 7,
+        "N3_tau0": 2,
+        "N3_tau1": 12,
+        "N3_tau2": 13,
+        "N4_tau0": 2,
+        "N4_tau1": 16,
+        "N4_tau2": 42,
+        "N4_tau3": 21,
+        "N5_tau0": 2,
+        "N5_tau1": 20,
+        "N5_tau2": 80,
+        "N5_tau3": 110,
+        "N5_tau4": 31,
+        "N6_tau0": 2,
+        "N6_tau1": 24,
+        "N6_tau2": 120,
+        "N6_tau3": 300,
+        "N6_tau4": 240,
+        "N6_tau5": 43
+      }
+    },
+    {
+      "key": "K2_r2",
+      "K": 2,
+      "r": 2,
+      "min_E_per_tau": {
+        "0": 1,
+        "1": 4,
+        "2": 6,
+        "3": 8
+      },
+      "bound_E_per_tau": {
+        "0": 2,
+        "1": 4,
+        "2": 6,
+        "3": 8
+      },
+      "attains_E_bound": {
+        "0": false,
+        "1": true,
+        "2": true,
+        "3": true
+      },
+      "min_N_per_tau": {
+        "0": 1,
+        "1": 4,
+        "2": 5,
+        "3": 6
+      },
+      "bound_N_per_tau": {
+        "0": 3,
+        "1": 4,
+        "2": 5,
+        "3": 6
+      },
+      "attains_N_bound": {
+        "0": false,
+        "1": true,
+        "2": true,
+        "3": true
+      },
+      "violations_a": [],
+      "violations_b": [],
+      "closed_forms": {
+        "spec": {
+          "closed": 2,
+          "brute": 2,
+          "match": true
+        },
+        "full": {
+          "closed": 3,
+          "brute": 3,
+          "match": true
+        },
+        "chain": {
+          "closed": 3,
+          "brute": 3,
+          "match": true
+        },
+        "window_c1": {
+          "closed": 2,
+          "brute": 2,
+          "match": true
+        },
+        "window_c2": {
+          "closed": 3,
+          "brute": 3,
+          "match": true
+        }
+      },
+      "h1": {
+        "U0": {
+          "N": 4,
+          "E": 4,
+          "tau": 1,
+          "meets_bound_N": true,
+          "meets_bound_E": true
+        },
+        "U1": {
+          "N": 5,
+          "E": 6,
+          "tau": 2,
+          "meets_bound_N": true,
+          "meets_bound_E": true
+        },
+        "U2": {
+          "N": 6,
+          "E": 8,
+          "tau": 3,
+          "meets_bound_N": true,
+          "meets_bound_E": true
+        }
+      },
+      "designs_with_tau": {
+        "N1_tau0": 3,
+        "N2_tau0": 9,
+        "N3_tau0": 27,
+        "N4_tau0": 18,
+        "N4_tau1": 63,
+        "N5_tau0": 22,
+        "N5_tau1": 80,
+        "N5_tau2": 141,
+        "N6_tau0": 26,
+        "N6_tau1": 120,
+        "N6_tau2": 300,
+        "N6_tau3": 283
+      }
+    },
+    {
+      "key": "K3_r1",
+      "K": 3,
+      "r": 1,
+      "min_E_per_tau": {
+        "0": 1,
+        "1": 3,
+        "2": 6,
+        "3": 9,
+        "4": 12
+      },
+      "bound_E_per_tau": {
+        "0": 0,
+        "1": 3,
+        "2": 6,
+        "3": 9,
+        "4": 12
+      },
+      "attains_E_bound": {
+        "0": false,
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": true
+      },
+      "min_N_per_tau": {
+        "0": 1,
+        "1": 3,
+        "2": 4,
+        "3": 5,
+        "4": 6
+      },
+      "bound_N_per_tau": {
+        "0": 2,
+        "1": 3,
+        "2": 4,
+        "3": 5,
+        "4": 6
+      },
+      "attains_N_bound": {
+        "0": false,
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": true
+      },
+      "violations_a": [],
+      "violations_b": [],
+      "closed_forms": {
+        "spec": {
+          "closed": 2,
+          "brute": 2,
+          "match": true
+        },
+        "full": {
+          "closed": 4,
+          "brute": 4,
+          "match": true
+        },
+        "chain": {
+          "closed": 4,
+          "brute": 4,
+          "match": true
+        },
+        "window_c1": {
+          "closed": 2,
+          "brute": 2,
+          "match": true
+        },
+        "window_c2": {
+          "closed": 4,
+          "brute": 4,
+          "match": true
+        },
+        "window_c3": {
+          "closed": 4,
+          "brute": 4,
+          "match": true
+        }
+      },
+      "h1": {
+        "U0": {
+          "N": 3,
+          "E": 3,
+          "tau": 1,
+          "meets_bound_N": true,
+          "meets_bound_E": true
+        },
+        "U1": {
+          "N": 4,
+          "E": 6,
+          "tau": 2,
+          "meets_bound_N": true,
+          "meets_bound_E": true
+        },
+        "U2": {
+          "N": 5,
+          "E": 9,
+          "tau": 3,
+          "meets_bound_N": true,
+          "meets_bound_E": true
+        },
+        "U3": {
+          "N": 6,
+          "E": 12,
+          "tau": 4,
+          "meets_bound_N": true,
+          "meets_bound_E": true
+        }
+      },
+      "designs_with_tau": {
+        "N1_tau0": 7,
+        "N2_tau0": 49,
+        "N3_tau0": 96,
+        "N3_tau1": 247,
+        "N4_tau0": 264,
+        "N4_tau1": 1128,
+        "N4_tau2": 1009,
+        "N5_tau0": 756,
+        "N5_tau1": 4620,
+        "N5_tau2": 8160,
+        "N5_tau3": 3271,
+        "N6_tau0": 2220,
+        "N6_tau1": 17172,
+        "N6_tau2": 47370,
+        "N6_tau3": 42015,
+        "N6_tau4": 8872
+      }
+    },
+    {
+      "key": "K3_r2",
+      "K": 3,
+      "r": 2,
+      "min_E_per_tau": {
+        "0": 1,
+        "1": 6
+      },
+      "bound_E_per_tau": {
+        "0": 3,
+        "1": 6
+      },
+      "attains_E_bound": {
+        "0": false,
+        "1": true
+      },
+      "min_N_per_tau": {
+        "0": 1,
+        "1": 6
+      },
+      "bound_N_per_tau": {
+        "0": 5,
+        "1": 6
+      },
+      "attains_N_bound": {
+        "0": false,
+        "1": true
+      },
+      "violations_a": [],
+      "violations_b": [],
+      "closed_forms": {},
+      "h1": {
+        "U0": {
+          "N": 6,
+          "E": 6,
+          "tau": 1,
+          "meets_bound_N": true,
+          "meets_bound_E": true
+        }
+      },
+      "designs_with_tau": {
+        "N1_tau0": 7,
+        "N2_tau0": 49,
+        "N3_tau0": 343,
+        "N4_tau0": 2401,
+        "N5_tau0": 16807,
+        "N6_tau0": 25632,
+        "N6_tau1": 92017
+      }
+    }
+  ],
+  "rho": [
+    0.1,
+    1.0,
+    10.0
+  ]
+}

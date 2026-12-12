@@ -1,0 +1,3022 @@
+{
+  "diffs_pruned_minus_all": {
+    "downtime": {
+      "mean": 0.06,
+      "ci95": 0.129
+    },
+    "data_loss": {
+      "mean": -0.07,
+      "ci95": 0.128
+    },
+    "cost": {
+      "mean": -0.56,
+      "ci95": 0.112
+    },
+    "plan_steps": {
+      "mean": -15.6,
+      "ci95": 10.432
+    }
+  },
+  "rows": [
+    {
+      "seed": 6001,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 480,
+        "cost": 19.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 480,
+        "cost": 19.0
+      }
+    },
+    {
+      "seed": 6002,
+      "all": {
+        "downtime": 12,
+        "data_loss": 1,
+        "plan_steps": 1224,
+        "cost": 21.0
+      },
+      "all_pruned": {
+        "downtime": 12,
+        "data_loss": 1,
+        "plan_steps": 1224,
+        "cost": 21.0
+      }
+    },
+    {
+      "seed": 6003,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 240,
+        "cost": 10.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 240,
+        "cost": 10.0
+      }
+    },
+    {
+      "seed": 6004,
+      "all": {
+        "downtime": 3,
+        "data_loss": 15,
+        "plan_steps": 888,
+        "cost": 16.0
+      },
+      "all_pruned": {
+        "downtime": 3,
+        "data_loss": 15,
+        "plan_steps": 888,
+        "cost": 16.0
+      }
+    },
+    {
+      "seed": 6005,
+      "all": {
+        "downtime": 17,
+        "data_loss": 17,
+        "plan_steps": 1896,
+        "cost": 25.0
+      },
+      "all_pruned": {
+        "downtime": 17,
+        "data_loss": 17,
+        "plan_steps": 1896,
+        "cost": 25.0
+      }
+    },
+    {
+      "seed": 6006,
+      "all": {
+        "downtime": 2,
+        "data_loss": 0,
+        "plan_steps": 480,
+        "cost": 15.0
+      },
+      "all_pruned": {
+        "downtime": 2,
+        "data_loss": 0,
+        "plan_steps": 456,
+        "cost": 14.0
+      }
+    },
+    {
+      "seed": 6007,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 360,
+        "cost": 15.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 336,
+        "cost": 14.0
+      }
+    },
+    {
+      "seed": 6008,
+      "all": {
+        "downtime": 3,
+        "data_loss": 0,
+        "plan_steps": 456,
+        "cost": 10.0
+      },
+      "all_pruned": {
+        "downtime": 3,
+        "data_loss": 0,
+        "plan_steps": 456,
+        "cost": 10.0
+      }
+    },
+    {
+      "seed": 6009,
+      "all": {
+        "downtime": 3,
+        "data_loss": 0,
+        "plan_steps": 720,
+        "cost": 18.0
+      },
+      "all_pruned": {
+        "downtime": 3,
+        "data_loss": 0,
+        "plan_steps": 720,
+        "cost": 18.0
+      }
+    },
+    {
+      "seed": 6010,
+      "all": {
+        "downtime": 1,
+        "data_loss": 0,
+        "plan_steps": 312,
+        "cost": 13.0
+      },
+      "all_pruned": {
+        "downtime": 1,
+        "data_loss": 0,
+        "plan_steps": 288,
+        "cost": 12.0
+      }
+    },
+    {
+      "seed": 6011,
+      "all": {
+        "downtime": 8,
+        "data_loss": 4,
+        "plan_steps": 1368,
+        "cost": 32.0
+      },
+      "all_pruned": {
+        "downtime": 8,
+        "data_loss": 4,
+        "plan_steps": 1344,
+        "cost": 31.0
+      }
+    },
+    {
+      "seed": 6012,
+      "all": {
+        "downtime": 1,
+        "data_loss": 0,
+        "plan_steps": 552,
+        "cost": 15.0
+      },
+      "all_pruned": {
+        "downtime": 1,
+        "data_loss": 0,
+        "plan_steps": 552,
+        "cost": 15.0
+      }
+    },
+    {
+      "seed": 6013,
+      "all": {
+        "downtime": 4,
+        "data_loss": 0,
+        "plan_steps": 792,
+        "cost": 16.0
+      },
+      "all_pruned": {
+        "downtime": 4,
+        "data_loss": 0,
+        "plan_steps": 792,
+        "cost": 16.0
+      }
+    },
+    {
+      "seed": 6014,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 408,
+        "cost": 17.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 408,
+        "cost": 17.0
+      }
+    },
+    {
+      "seed": 6015,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 144,
+        "cost": 6.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 144,
+        "cost": 6.0
+      }
+    },
+    {
+      "seed": 6016,
+      "all": {
+        "downtime": 6,
+        "data_loss": 0,
+        "plan_steps": 1416,
+        "cost": 27.0
+      },
+      "all_pruned": {
+        "downtime": 6,
+        "data_loss": 0,
+        "plan_steps": 1416,
+        "cost": 27.0
+      }
+    },
+    {
+      "seed": 6017,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 360,
+        "cost": 15.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 360,
+        "cost": 15.0
+      }
+    },
+    {
+      "seed": 6018,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 360,
+        "cost": 12.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 360,
+        "cost": 12.0
+      }
+    },
+    {
+      "seed": 6019,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 96,
+        "cost": 4.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 96,
+        "cost": 4.0
+      }
+    },
+    {
+      "seed": 6020,
+      "all": {
+        "downtime": 3,
+        "data_loss": 0,
+        "plan_steps": 1176,
+        "cost": 21.0
+      },
+      "all_pruned": {
+        "downtime": 3,
+        "data_loss": 0,
+        "plan_steps": 888,
+        "cost": 19.0
+      }
+    },
+    {
+      "seed": 6021,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 144,
+        "cost": 6.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 144,
+        "cost": 6.0
+      }
+    },
+    {
+      "seed": 6022,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 144,
+        "cost": 6.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 144,
+        "cost": 6.0
+      }
+    },
+    {
+      "seed": 6023,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 240,
+        "cost": 10.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 216,
+        "cost": 9.0
+      }
+    },
+    {
+      "seed": 6024,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 192,
+        "cost": 8.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 192,
+        "cost": 8.0
+      }
+    },
+    {
+      "seed": 6025,
+      "all": {
+        "downtime": 2,
+        "data_loss": 9,
+        "plan_steps": 888,
+        "cost": 21.0
+      },
+      "all_pruned": {
+        "downtime": 2,
+        "data_loss": 9,
+        "plan_steps": 672,
+        "cost": 20.0
+      }
+    },
+    {
+      "seed": 6026,
+      "all": {
+        "downtime": 7,
+        "data_loss": 32,
+        "plan_steps": 1008,
+        "cost": 13.0
+      },
+      "all_pruned": {
+        "downtime": 7,
+        "data_loss": 32,
+        "plan_steps": 1008,
+        "cost": 13.0
+      }
+    },
+    {
+      "seed": 6027,
+      "all": {
+        "downtime": 2,
+        "data_loss": 19,
+        "plan_steps": 888,
+        "cost": 19.0
+      },
+      "all_pruned": {
+        "downtime": 2,
+        "data_loss": 19,
+        "plan_steps": 888,
+        "cost": 19.0
+      }
+    },
+    {
+      "seed": 6028,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 624,
+        "cost": 19.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 600,
+        "cost": 18.0
+      }
+    },
+    {
+      "seed": 6029,
+      "all": {
+        "downtime": 4,
+        "data_loss": 0,
+        "plan_steps": 600,
+        "cost": 14.0
+      },
+      "all_pruned": {
+        "downtime": 4,
+        "data_loss": 0,
+        "plan_steps": 600,
+        "cost": 14.0
+      }
+    },
+    {
+      "seed": 6030,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 432,
+        "cost": 12.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 432,
+        "cost": 12.0
+      }
+    },
+    {
+      "seed": 6031,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 336,
+        "cost": 10.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 336,
+        "cost": 10.0
+      }
+    },
+    {
+      "seed": 6032,
+      "all": {
+        "downtime": 13,
+        "data_loss": 28,
+        "plan_steps": 2040,
+        "cost": 32.0
+      },
+      "all_pruned": {
+        "downtime": 13,
+        "data_loss": 28,
+        "plan_steps": 2040,
+        "cost": 32.0
+      }
+    },
+    {
+      "seed": 6033,
+      "all": {
+        "downtime": 9,
+        "data_loss": 0,
+        "plan_steps": 1200,
+        "cost": 26.0
+      },
+      "all_pruned": {
+        "downtime": 9,
+        "data_loss": 0,
+        "plan_steps": 1200,
+        "cost": 26.0
+      }
+    },
+    {
+      "seed": 6034,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 432,
+        "cost": 14.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 432,
+        "cost": 14.0
+      }
+    },
+    {
+      "seed": 6035,
+      "all": {
+        "downtime": 1,
+        "data_loss": 11,
+        "plan_steps": 240,
+        "cost": 12.0
+      },
+      "all_pruned": {
+        "downtime": 1,
+        "data_loss": 11,
+        "plan_steps": 240,
+        "cost": 12.0
+      }
+    },
+    {
+      "seed": 6036,
+      "all": {
+        "downtime": 1,
+        "data_loss": 11,
+        "plan_steps": 888,
+        "cost": 21.0
+      },
+      "all_pruned": {
+        "downtime": 1,
+        "data_loss": 11,
+        "plan_steps": 864,
+        "cost": 20.0
+      }
+    },
+    {
+      "seed": 6037,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 360,
+        "cost": 15.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 240,
+        "cost": 10.0
+      }
+    },
+    {
+      "seed": 6038,
+      "all": {
+        "downtime": 2,
+        "data_loss": 0,
+        "plan_steps": 600,
+        "cost": 15.0
+      },
+      "all_pruned": {
+        "downtime": 2,
+        "data_loss": 0,
+        "plan_steps": 600,
+        "cost": 15.0
+      }
+    },
+    {
+      "seed": 6039,
+      "all": {
+        "downtime": 1,
+        "data_loss": 0,
+        "plan_steps": 360,
+        "cost": 13.0
+      },
+      "all_pruned": {
+        "downtime": 1,
+        "data_loss": 0,
+        "plan_steps": 360,
+        "cost": 13.0
+      }
+    },
+    {
+      "seed": 6040,
+      "all": {
+        "downtime": 3,
+        "data_loss": 0,
+        "plan_steps": 1032,
+        "cost": 25.0
+      },
+      "all_pruned": {
+        "downtime": 3,
+        "data_loss": 0,
+        "plan_steps": 1032,
+        "cost": 25.0
+      }
+    },
+    {
+      "seed": 6041,
+      "all": {
+        "downtime": 5,
+        "data_loss": 0,
+        "plan_steps": 672,
+        "cost": 12.0
+      },
+      "all_pruned": {
+        "downtime": 5,
+        "data_loss": 0,
+        "plan_steps": 672,
+        "cost": 12.0
+      }
+    },
+    {
+      "seed": 6042,
+      "all": {
+        "downtime": 7,
+        "data_loss": 0,
+        "plan_steps": 936,
+        "cost": 15.0
+      },
+      "all_pruned": {
+        "downtime": 7,
+        "data_loss": 0,
+        "plan_steps": 936,
+        "cost": 15.0
+      }
+    },
+    {
+      "seed": 6043,
+      "all": {
+        "downtime": 6,
+        "data_loss": 0,
+        "plan_steps": 1200,
+        "cost": 22.0
+      },
+      "all_pruned": {
+        "downtime": 6,
+        "data_loss": 0,
+        "plan_steps": 1008,
+        "cost": 21.0
+      }
+    },
+    {
+      "seed": 6044,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 432,
+        "cost": 10.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 432,
+        "cost": 10.0
+      }
+    },
+    {
+      "seed": 6045,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 432,
+        "cost": 13.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 432,
+        "cost": 12.0
+      }
+    },
+    {
+      "seed": 6046,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 264,
+        "cost": 11.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 240,
+        "cost": 10.0
+      }
+    },
+    {
+      "seed": 6047,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 264,
+        "cost": 11.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 216,
+        "cost": 9.0
+      }
+    },
+    {
+      "seed": 6048,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 864,
+        "cost": 18.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 864,
+        "cost": 18.0
+      }
+    },
+    {
+      "seed": 6049,
+      "all": {
+        "downtime": 7,
+        "data_loss": 1,
+        "plan_steps": 1152,
+        "cost": 21.0
+      },
+      "all_pruned": {
+        "downtime": 7,
+        "data_loss": 1,
+        "plan_steps": 1104,
+        "cost": 19.0
+      }
+    },
+    {
+      "seed": 6050,
+      "all": {
+        "downtime": 2,
+        "data_loss": 0,
+        "plan_steps": 600,
+        "cost": 19.0
+      },
+      "all_pruned": {
+        "downtime": 2,
+        "data_loss": 0,
+        "plan_steps": 600,
+        "cost": 19.0
+      }
+    },
+    {
+      "seed": 6051,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 240,
+        "cost": 10.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 240,
+        "cost": 10.0
+      }
+    },
+    {
+      "seed": 6052,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 384,
+        "cost": 9.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 360,
+        "cost": 8.0
+      }
+    },
+    {
+      "seed": 6053,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 576,
+        "cost": 14.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 552,
+        "cost": 13.0
+      }
+    },
+    {
+      "seed": 6054,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 528,
+        "cost": 15.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 528,
+        "cost": 15.0
+      }
+    },
+    {
+      "seed": 6055,
+      "all": {
+        "downtime": 2,
+        "data_loss": 0,
+        "plan_steps": 432,
+        "cost": 10.0
+      },
+      "all_pruned": {
+        "downtime": 2,
+        "data_loss": 0,
+        "plan_steps": 432,
+        "cost": 10.0
+      }
+    },
+    {
+      "seed": 6056,
+      "all": {
+        "downtime": 4,
+        "data_loss": 0,
+        "plan_steps": 936,
+        "cost": 16.0
+      },
+      "all_pruned": {
+        "downtime": 4,
+        "data_loss": 0,
+        "plan_steps": 984,
+        "cost": 15.0
+      }
+    },
+    {
+      "seed": 6057,
+      "all": {
+        "downtime": 4,
+        "data_loss": 0,
+        "plan_steps": 1584,
+        "cost": 26.0
+      },
+      "all_pruned": {
+        "downtime": 4,
+        "data_loss": 0,
+        "plan_steps": 1368,
+        "cost": 25.0
+      }
+    },
+    {
+      "seed": 6058,
+      "all": {
+        "downtime": 7,
+        "data_loss": 0,
+        "plan_steps": 1128,
+        "cost": 16.0
+      },
+      "all_pruned": {
+        "downtime": 7,
+        "data_loss": 0,
+        "plan_steps": 1200,
+        "cost": 14.0
+      }
+    },
+    {
+      "seed": 6059,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 120,
+        "cost": 5.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 120,
+        "cost": 5.0
+      }
+    },
+    {
+      "seed": 6060,
+      "all": {
+        "downtime": 3,
+        "data_loss": 0,
+        "plan_steps": 192,
+        "cost": 8.0
+      },
+      "all_pruned": {
+        "downtime": 3,
+        "data_loss": 0,
+        "plan_steps": 192,
+        "cost": 8.0
+      }
+    },
+    {
+      "seed": 6061,
+      "all": {
+        "downtime": 6,
+        "data_loss": 4,
+        "plan_steps": 1416,
+        "cost": 21.0
+      },
+      "all_pruned": {
+        "downtime": 6,
+        "data_loss": 4,
+        "plan_steps": 1416,
+        "cost": 21.0
+      }
+    },
+    {
+      "seed": 6062,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 480,
+        "cost": 15.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 456,
+        "cost": 14.0
+      }
+    },
+    {
+      "seed": 6063,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 576,
+        "cost": 17.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 528,
+        "cost": 15.0
+      }
+    },
+    {
+      "seed": 6064,
+      "all": {
+        "downtime": 1,
+        "data_loss": 0,
+        "plan_steps": 288,
+        "cost": 12.0
+      },
+      "all_pruned": {
+        "downtime": 1,
+        "data_loss": 0,
+        "plan_steps": 288,
+        "cost": 12.0
+      }
+    },
+    {
+      "seed": 6065,
+      "all": {
+        "downtime": 9,
+        "data_loss": 17,
+        "plan_steps": 1608,
+        "cost": 28.0
+      },
+      "all_pruned": {
+        "downtime": 9,
+        "data_loss": 17,
+        "plan_steps": 1608,
+        "cost": 27.0
+      }
+    },
+    {
+      "seed": 6066,
+      "all": {
+        "downtime": 6,
+        "data_loss": 0,
+        "plan_steps": 624,
+        "cost": 16.0
+      },
+      "all_pruned": {
+        "downtime": 6,
+        "data_loss": 0,
+        "plan_steps": 600,
+        "cost": 15.0
+      }
+    },
+    {
+      "seed": 6067,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 360,
+        "cost": 15.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 336,
+        "cost": 14.0
+      }
+    },
+    {
+      "seed": 6068,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 288,
+        "cost": 12.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 264,
+        "cost": 11.0
+      }
+    },
+    {
+      "seed": 6069,
+      "all": {
+        "downtime": 5,
+        "data_loss": 0,
+        "plan_steps": 696,
+        "cost": 15.0
+      },
+      "all_pruned": {
+        "downtime": 5,
+        "data_loss": 0,
+        "plan_steps": 696,
+        "cost": 15.0
+      }
+    },
+    {
+      "seed": 6070,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 216,
+        "cost": 9.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 192,
+        "cost": 8.0
+      }
+    },
+    {
+      "seed": 6071,
+      "all": {
+        "downtime": 3,
+        "data_loss": 0,
+        "plan_steps": 792,
+        "cost": 17.0
+      },
+      "all_pruned": {
+        "downtime": 3,
+        "data_loss": 0,
+        "plan_steps": 792,
+        "cost": 17.0
+      }
+    },
+    {
+      "seed": 6072,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 144,
+        "cost": 6.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 144,
+        "cost": 6.0
+      }
+    },
+    {
+      "seed": 6073,
+      "all": {
+        "downtime": 13,
+        "data_loss": 0,
+        "plan_steps": 1656,
+        "cost": 16.0
+      },
+      "all_pruned": {
+        "downtime": 13,
+        "data_loss": 0,
+        "plan_steps": 1320,
+        "cost": 15.0
+      }
+    },
+    {
+      "seed": 6074,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 408,
+        "cost": 11.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 408,
+        "cost": 11.0
+      }
+    },
+    {
+      "seed": 6075,
+      "all": {
+        "downtime": 17,
+        "data_loss": 23,
+        "plan_steps": 2760,
+        "cost": 33.0
+      },
+      "all_pruned": {
+        "downtime": 17,
+        "data_loss": 23,
+        "plan_steps": 2592,
+        "cost": 32.0
+      }
+    },
+    {
+      "seed": 6076,
+      "all": {
+        "downtime": 6,
+        "data_loss": 0,
+        "plan_steps": 864,
+        "cost": 19.0
+      },
+      "all_pruned": {
+        "downtime": 6,
+        "data_loss": 0,
+        "plan_steps": 864,
+        "cost": 19.0
+      }
+    },
+    {
+      "seed": 6077,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 360,
+        "cost": 12.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 336,
+        "cost": 11.0
+      }
+    },
+    {
+      "seed": 6078,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 960,
+        "cost": 20.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 960,
+        "cost": 20.0
+      }
+    },
+    {
+      "seed": 6079,
+      "all": {
+        "downtime": 3,
+        "data_loss": 0,
+        "plan_steps": 336,
+        "cost": 14.0
+      },
+      "all_pruned": {
+        "downtime": 3,
+        "data_loss": 0,
+        "plan_steps": 336,
+        "cost": 14.0
+      }
+    },
+    {
+      "seed": 6080,
+      "all": {
+        "downtime": 10,
+        "data_loss": 0,
+        "plan_steps": 1848,
+        "cost": 20.0
+      },
+      "all_pruned": {
+        "downtime": 10,
+        "data_loss": 0,
+        "plan_steps": 1848,
+        "cost": 20.0
+      }
+    },
+    {
+      "seed": 6081,
+      "all": {
+        "downtime": 6,
+        "data_loss": 0,
+        "plan_steps": 648,
+        "cost": 12.0
+      },
+      "all_pruned": {
+        "downtime": 5,
+        "data_loss": 0,
+        "plan_steps": 552,
+        "cost": 11.0
+      }
+    },
+    {
+      "seed": 6082,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 504,
+        "cost": 13.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 480,
+        "cost": 12.0
+      }
+    },
+    {
+      "seed": 6083,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 528,
+        "cost": 16.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 600,
+        "cost": 14.0
+      }
+    },
+    {
+      "seed": 6084,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 408,
+        "cost": 17.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 384,
+        "cost": 16.0
+      }
+    },
+    {
+      "seed": 6085,
+      "all": {
+        "downtime": 10,
+        "data_loss": 0,
+        "plan_steps": 1032,
+        "cost": 23.0
+      },
+      "all_pruned": {
+        "downtime": 10,
+        "data_loss": 0,
+        "plan_steps": 1032,
+        "cost": 23.0
+      }
+    },
+    {
+      "seed": 6086,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 264,
+        "cost": 11.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 264,
+        "cost": 11.0
+      }
+    },
+    {
+      "seed": 6087,
+      "all": {
+        "downtime": 11,
+        "data_loss": 30,
+        "plan_steps": 1560,
+        "cost": 24.0
+      },
+      "all_pruned": {
+        "downtime": 24,
+        "data_loss": 29,
+        "plan_steps": 2208,
+        "cost": 22.0
+      }
+    },
+    {
+      "seed": 6088,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 144,
+        "cost": 6.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 144,
+        "cost": 6.0
+      }
+    },
+    {
+      "seed": 6089,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 264,
+        "cost": 10.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 264,
+        "cost": 10.0
+      }
+    },
+    {
+      "seed": 6090,
+      "all": {
+        "downtime": 12,
+        "data_loss": 10,
+        "plan_steps": 1632,
+        "cost": 22.0
+      },
+      "all_pruned": {
+        "downtime": 12,
+        "data_loss": 10,
+        "plan_steps": 1608,
+        "cost": 21.0
+      }
+    },
+    {
+      "seed": 6091,
+      "all": {
+        "downtime": 2,
+        "data_loss": 0,
+        "plan_steps": 384,
+        "cost": 10.0
+      },
+      "all_pruned": {
+        "downtime": 2,
+        "data_loss": 0,
+        "plan_steps": 384,
+        "cost": 10.0
+      }
+    },
+    {
+      "seed": 6092,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 336,
+        "cost": 13.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 336,
+        "cost": 13.0
+      }
+    },
+    {
+      "seed": 6093,
+      "all": {
+        "downtime": 2,
+        "data_loss": 0,
+        "plan_steps": 600,
+        "cost": 16.0
+      },
+      "all_pruned": {
+        "downtime": 2,
+        "data_loss": 0,
+        "plan_steps": 600,
+        "cost": 16.0
+      }
+    },
+    {
+      "seed": 6094,
+      "all": {
+        "downtime": 3,
+        "data_loss": 0,
+        "plan_steps": 552,
+        "cost": 12.0
+      },
+      "all_pruned": {
+        "downtime": 3,
+        "data_loss": 0,
+        "plan_steps": 552,
+        "cost": 12.0
+      }
+    },
+    {
+      "seed": 6095,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 288,
+        "cost": 8.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 288,
+        "cost": 8.0
+      }
+    },
+    {
+      "seed": 6096,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 120,
+        "cost": 5.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 96,
+        "cost": 4.0
+      }
+    },
+    {
+      "seed": 6097,
+      "all": {
+        "downtime": 6,
+        "data_loss": 28,
+        "plan_steps": 1224,
+        "cost": 31.0
+      },
+      "all_pruned": {
+        "downtime": 6,
+        "data_loss": 28,
+        "plan_steps": 1224,
+        "cost": 31.0
+      }
+    },
+    {
+      "seed": 6098,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 384,
+        "cost": 13.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 336,
+        "cost": 11.0
+      }
+    },
+    {
+      "seed": 6099,
+      "all": {
+        "downtime": 10,
+        "data_loss": 14,
+        "plan_steps": 1296,
+        "cost": 24.0
+      },
+      "all_pruned": {
+        "downtime": 10,
+        "data_loss": 14,
+        "plan_steps": 1344,
+        "cost": 23.0
+      }
+    },
+    {
+      "seed": 6100,
+      "all": {
+        "downtime": 11,
+        "data_loss": 22,
+        "plan_steps": 1920,
+        "cost": 31.0
+      },
+      "all_pruned": {
+        "downtime": 11,
+        "data_loss": 22,
+        "plan_steps": 1920,
+        "cost": 31.0
+      }
+    },
+    {
+      "seed": 6101,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 240,
+        "cost": 10.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 240,
+        "cost": 10.0
+      }
+    },
+    {
+      "seed": 6102,
+      "all": {
+        "downtime": 6,
+        "data_loss": 0,
+        "plan_steps": 1128,
+        "cost": 22.0
+      },
+      "all_pruned": {
+        "downtime": 6,
+        "data_loss": 0,
+        "plan_steps": 984,
+        "cost": 19.0
+      }
+    },
+    {
+      "seed": 6103,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 504,
+        "cost": 18.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 504,
+        "cost": 18.0
+      }
+    },
+    {
+      "seed": 6104,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 1200,
+        "cost": 25.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 1200,
+        "cost": 25.0
+      }
+    },
+    {
+      "seed": 6105,
+      "all": {
+        "downtime": 2,
+        "data_loss": 0,
+        "plan_steps": 720,
+        "cost": 15.0
+      },
+      "all_pruned": {
+        "downtime": 2,
+        "data_loss": 0,
+        "plan_steps": 720,
+        "cost": 15.0
+      }
+    },
+    {
+      "seed": 6106,
+      "all": {
+        "downtime": 9,
+        "data_loss": 0,
+        "plan_steps": 888,
+        "cost": 18.0
+      },
+      "all_pruned": {
+        "downtime": 9,
+        "data_loss": 0,
+        "plan_steps": 888,
+        "cost": 18.0
+      }
+    },
+    {
+      "seed": 6107,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 240,
+        "cost": 10.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 240,
+        "cost": 10.0
+      }
+    },
+    {
+      "seed": 6108,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 480,
+        "cost": 19.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 432,
+        "cost": 18.0
+      }
+    },
+    {
+      "seed": 6109,
+      "all": {
+        "downtime": 3,
+        "data_loss": 0,
+        "plan_steps": 864,
+        "cost": 19.0
+      },
+      "all_pruned": {
+        "downtime": 3,
+        "data_loss": 0,
+        "plan_steps": 864,
+        "cost": 19.0
+      }
+    },
+    {
+      "seed": 6110,
+      "all": {
+        "downtime": 16,
+        "data_loss": 5,
+        "plan_steps": 1680,
+        "cost": 25.0
+      },
+      "all_pruned": {
+        "downtime": 16,
+        "data_loss": 5,
+        "plan_steps": 1416,
+        "cost": 24.0
+      }
+    },
+    {
+      "seed": 6111,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 216,
+        "cost": 9.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 192,
+        "cost": 8.0
+      }
+    },
+    {
+      "seed": 6112,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 600,
+        "cost": 16.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 576,
+        "cost": 15.0
+      }
+    },
+    {
+      "seed": 6113,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 216,
+        "cost": 9.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 216,
+        "cost": 9.0
+      }
+    },
+    {
+      "seed": 6114,
+      "all": {
+        "downtime": 1,
+        "data_loss": 0,
+        "plan_steps": 696,
+        "cost": 17.0
+      },
+      "all_pruned": {
+        "downtime": 1,
+        "data_loss": 0,
+        "plan_steps": 600,
+        "cost": 15.0
+      }
+    },
+    {
+      "seed": 6115,
+      "all": {
+        "downtime": 19,
+        "data_loss": 21,
+        "plan_steps": 2496,
+        "cost": 30.0
+      },
+      "all_pruned": {
+        "downtime": 19,
+        "data_loss": 21,
+        "plan_steps": 2496,
+        "cost": 30.0
+      }
+    },
+    {
+      "seed": 6116,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 672,
+        "cost": 16.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 720,
+        "cost": 15.0
+      }
+    },
+    {
+      "seed": 6117,
+      "all": {
+        "downtime": 2,
+        "data_loss": 0,
+        "plan_steps": 888,
+        "cost": 28.0
+      },
+      "all_pruned": {
+        "downtime": 2,
+        "data_loss": 0,
+        "plan_steps": 864,
+        "cost": 27.0
+      }
+    },
+    {
+      "seed": 6118,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 696,
+        "cost": 16.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 672,
+        "cost": 15.0
+      }
+    },
+    {
+      "seed": 6119,
+      "all": {
+        "downtime": 2,
+        "data_loss": 0,
+        "plan_steps": 1152,
+        "cost": 30.0
+      },
+      "all_pruned": {
+        "downtime": 2,
+        "data_loss": 0,
+        "plan_steps": 1152,
+        "cost": 30.0
+      }
+    },
+    {
+      "seed": 6120,
+      "all": {
+        "downtime": 4,
+        "data_loss": 0,
+        "plan_steps": 984,
+        "cost": 22.0
+      },
+      "all_pruned": {
+        "downtime": 4,
+        "data_loss": 0,
+        "plan_steps": 960,
+        "cost": 21.0
+      }
+    },
+    {
+      "seed": 6121,
+      "all": {
+        "downtime": 8,
+        "data_loss": 14,
+        "plan_steps": 1296,
+        "cost": 31.0
+      },
+      "all_pruned": {
+        "downtime": 8,
+        "data_loss": 14,
+        "plan_steps": 1296,
+        "cost": 31.0
+      }
+    },
+    {
+      "seed": 6122,
+      "all": {
+        "downtime": 2,
+        "data_loss": 7,
+        "plan_steps": 264,
+        "cost": 13.0
+      },
+      "all_pruned": {
+        "downtime": 2,
+        "data_loss": 7,
+        "plan_steps": 264,
+        "cost": 13.0
+      }
+    },
+    {
+      "seed": 6123,
+      "all": {
+        "downtime": 3,
+        "data_loss": 0,
+        "plan_steps": 1440,
+        "cost": 30.0
+      },
+      "all_pruned": {
+        "downtime": 3,
+        "data_loss": 0,
+        "plan_steps": 1296,
+        "cost": 29.0
+      }
+    },
+    {
+      "seed": 6124,
+      "all": {
+        "downtime": 3,
+        "data_loss": 3,
+        "plan_steps": 264,
+        "cost": 13.0
+      },
+      "all_pruned": {
+        "downtime": 3,
+        "data_loss": 3,
+        "plan_steps": 240,
+        "cost": 12.0
+      }
+    },
+    {
+      "seed": 6125,
+      "all": {
+        "downtime": 3,
+        "data_loss": 0,
+        "plan_steps": 816,
+        "cost": 14.0
+      },
+      "all_pruned": {
+        "downtime": 3,
+        "data_loss": 0,
+        "plan_steps": 816,
+        "cost": 14.0
+      }
+    },
+    {
+      "seed": 6126,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 144,
+        "cost": 6.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 144,
+        "cost": 6.0
+      }
+    },
+    {
+      "seed": 6127,
+      "all": {
+        "downtime": 2,
+        "data_loss": 0,
+        "plan_steps": 624,
+        "cost": 14.0
+      },
+      "all_pruned": {
+        "downtime": 2,
+        "data_loss": 0,
+        "plan_steps": 624,
+        "cost": 14.0
+      }
+    },
+    {
+      "seed": 6128,
+      "all": {
+        "downtime": 3,
+        "data_loss": 0,
+        "plan_steps": 480,
+        "cost": 15.0
+      },
+      "all_pruned": {
+        "downtime": 3,
+        "data_loss": 0,
+        "plan_steps": 432,
+        "cost": 13.0
+      }
+    },
+    {
+      "seed": 6129,
+      "all": {
+        "downtime": 6,
+        "data_loss": 12,
+        "plan_steps": 768,
+        "cost": 19.0
+      },
+      "all_pruned": {
+        "downtime": 6,
+        "data_loss": 12,
+        "plan_steps": 768,
+        "cost": 19.0
+      }
+    },
+    {
+      "seed": 6130,
+      "all": {
+        "downtime": 7,
+        "data_loss": 0,
+        "plan_steps": 840,
+        "cost": 18.0
+      },
+      "all_pruned": {
+        "downtime": 7,
+        "data_loss": 0,
+        "plan_steps": 840,
+        "cost": 18.0
+      }
+    },
+    {
+      "seed": 6131,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 264,
+        "cost": 11.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 216,
+        "cost": 9.0
+      }
+    },
+    {
+      "seed": 6132,
+      "all": {
+        "downtime": 1,
+        "data_loss": 0,
+        "plan_steps": 432,
+        "cost": 14.0
+      },
+      "all_pruned": {
+        "downtime": 1,
+        "data_loss": 0,
+        "plan_steps": 432,
+        "cost": 14.0
+      }
+    },
+    {
+      "seed": 6133,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 360,
+        "cost": 10.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 360,
+        "cost": 10.0
+      }
+    },
+    {
+      "seed": 6134,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 216,
+        "cost": 9.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 216,
+        "cost": 9.0
+      }
+    },
+    {
+      "seed": 6135,
+      "all": {
+        "downtime": 3,
+        "data_loss": 0,
+        "plan_steps": 504,
+        "cost": 8.0
+      },
+      "all_pruned": {
+        "downtime": 3,
+        "data_loss": 0,
+        "plan_steps": 504,
+        "cost": 8.0
+      }
+    },
+    {
+      "seed": 6136,
+      "all": {
+        "downtime": 4,
+        "data_loss": 0,
+        "plan_steps": 888,
+        "cost": 19.0
+      },
+      "all_pruned": {
+        "downtime": 4,
+        "data_loss": 0,
+        "plan_steps": 864,
+        "cost": 18.0
+      }
+    },
+    {
+      "seed": 6137,
+      "all": {
+        "downtime": 2,
+        "data_loss": 0,
+        "plan_steps": 744,
+        "cost": 20.0
+      },
+      "all_pruned": {
+        "downtime": 2,
+        "data_loss": 0,
+        "plan_steps": 744,
+        "cost": 20.0
+      }
+    },
+    {
+      "seed": 6138,
+      "all": {
+        "downtime": 3,
+        "data_loss": 0,
+        "plan_steps": 600,
+        "cost": 16.0
+      },
+      "all_pruned": {
+        "downtime": 3,
+        "data_loss": 0,
+        "plan_steps": 528,
+        "cost": 15.0
+      }
+    },
+    {
+      "seed": 6139,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 288,
+        "cost": 12.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 264,
+        "cost": 11.0
+      }
+    },
+    {
+      "seed": 6140,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 288,
+        "cost": 9.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 264,
+        "cost": 8.0
+      }
+    },
+    {
+      "seed": 6141,
+      "all": {
+        "downtime": 11,
+        "data_loss": 27,
+        "plan_steps": 1680,
+        "cost": 30.0
+      },
+      "all_pruned": {
+        "downtime": 11,
+        "data_loss": 14,
+        "plan_steps": 1992,
+        "cost": 25.0
+      }
+    },
+    {
+      "seed": 6142,
+      "all": {
+        "downtime": 6,
+        "data_loss": 0,
+        "plan_steps": 960,
+        "cost": 18.0
+      },
+      "all_pruned": {
+        "downtime": 6,
+        "data_loss": 0,
+        "plan_steps": 936,
+        "cost": 17.0
+      }
+    },
+    {
+      "seed": 6143,
+      "all": {
+        "downtime": 5,
+        "data_loss": 1,
+        "plan_steps": 768,
+        "cost": 22.0
+      },
+      "all_pruned": {
+        "downtime": 5,
+        "data_loss": 1,
+        "plan_steps": 768,
+        "cost": 21.0
+      }
+    },
+    {
+      "seed": 6144,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 168,
+        "cost": 7.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 168,
+        "cost": 7.0
+      }
+    },
+    {
+      "seed": 6145,
+      "all": {
+        "downtime": 14,
+        "data_loss": 22,
+        "plan_steps": 2760,
+        "cost": 30.0
+      },
+      "all_pruned": {
+        "downtime": 14,
+        "data_loss": 22,
+        "plan_steps": 2760,
+        "cost": 30.0
+      }
+    },
+    {
+      "seed": 6146,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 192,
+        "cost": 8.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 192,
+        "cost": 8.0
+      }
+    },
+    {
+      "seed": 6147,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 864,
+        "cost": 19.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 792,
+        "cost": 16.0
+      }
+    },
+    {
+      "seed": 6148,
+      "all": {
+        "downtime": 2,
+        "data_loss": 0,
+        "plan_steps": 888,
+        "cost": 22.0
+      },
+      "all_pruned": {
+        "downtime": 2,
+        "data_loss": 0,
+        "plan_steps": 888,
+        "cost": 22.0
+      }
+    },
+    {
+      "seed": 6149,
+      "all": {
+        "downtime": 1,
+        "data_loss": 0,
+        "plan_steps": 768,
+        "cost": 20.0
+      },
+      "all_pruned": {
+        "downtime": 1,
+        "data_loss": 0,
+        "plan_steps": 768,
+        "cost": 20.0
+      }
+    },
+    {
+      "seed": 6150,
+      "all": {
+        "downtime": 3,
+        "data_loss": 0,
+        "plan_steps": 960,
+        "cost": 18.0
+      },
+      "all_pruned": {
+        "downtime": 3,
+        "data_loss": 0,
+        "plan_steps": 960,
+        "cost": 18.0
+      }
+    },
+    {
+      "seed": 6151,
+      "all": {
+        "downtime": 1,
+        "data_loss": 0,
+        "plan_steps": 912,
+        "cost": 16.0
+      },
+      "all_pruned": {
+        "downtime": 1,
+        "data_loss": 0,
+        "plan_steps": 840,
+        "cost": 15.0
+      }
+    },
+    {
+      "seed": 6152,
+      "all": {
+        "downtime": 3,
+        "data_loss": 8,
+        "plan_steps": 528,
+        "cost": 12.0
+      },
+      "all_pruned": {
+        "downtime": 3,
+        "data_loss": 8,
+        "plan_steps": 600,
+        "cost": 11.0
+      }
+    },
+    {
+      "seed": 6153,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 120,
+        "cost": 5.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 96,
+        "cost": 4.0
+      }
+    },
+    {
+      "seed": 6154,
+      "all": {
+        "downtime": 14,
+        "data_loss": 0,
+        "plan_steps": 1200,
+        "cost": 19.0
+      },
+      "all_pruned": {
+        "downtime": 14,
+        "data_loss": 0,
+        "plan_steps": 1176,
+        "cost": 18.0
+      }
+    },
+    {
+      "seed": 6155,
+      "all": {
+        "downtime": 8,
+        "data_loss": 7,
+        "plan_steps": 1224,
+        "cost": 27.0
+      },
+      "all_pruned": {
+        "downtime": 8,
+        "data_loss": 7,
+        "plan_steps": 1224,
+        "cost": 27.0
+      }
+    },
+    {
+      "seed": 6156,
+      "all": {
+        "downtime": 4,
+        "data_loss": 14,
+        "plan_steps": 528,
+        "cost": 18.0
+      },
+      "all_pruned": {
+        "downtime": 3,
+        "data_loss": 14,
+        "plan_steps": 480,
+        "cost": 17.0
+      }
+    },
+    {
+      "seed": 6157,
+      "all": {
+        "downtime": 1,
+        "data_loss": 0,
+        "plan_steps": 552,
+        "cost": 12.0
+      },
+      "all_pruned": {
+        "downtime": 1,
+        "data_loss": 0,
+        "plan_steps": 552,
+        "cost": 12.0
+      }
+    },
+    {
+      "seed": 6158,
+      "all": {
+        "downtime": 1,
+        "data_loss": 0,
+        "plan_steps": 264,
+        "cost": 11.0
+      },
+      "all_pruned": {
+        "downtime": 1,
+        "data_loss": 0,
+        "plan_steps": 264,
+        "cost": 11.0
+      }
+    },
+    {
+      "seed": 6159,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 264,
+        "cost": 11.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 240,
+        "cost": 10.0
+      }
+    },
+    {
+      "seed": 6160,
+      "all": {
+        "downtime": 10,
+        "data_loss": 13,
+        "plan_steps": 1560,
+        "cost": 34.0
+      },
+      "all_pruned": {
+        "downtime": 10,
+        "data_loss": 13,
+        "plan_steps": 1536,
+        "cost": 33.0
+      }
+    },
+    {
+      "seed": 6161,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 216,
+        "cost": 9.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 216,
+        "cost": 9.0
+      }
+    },
+    {
+      "seed": 6162,
+      "all": {
+        "downtime": 17,
+        "data_loss": 0,
+        "plan_steps": 2352,
+        "cost": 25.0
+      },
+      "all_pruned": {
+        "downtime": 17,
+        "data_loss": 0,
+        "plan_steps": 2088,
+        "cost": 24.0
+      }
+    },
+    {
+      "seed": 6163,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 264,
+        "cost": 11.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 264,
+        "cost": 11.0
+      }
+    },
+    {
+      "seed": 6164,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 576,
+        "cost": 18.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 528,
+        "cost": 17.0
+      }
+    },
+    {
+      "seed": 6165,
+      "all": {
+        "downtime": 5,
+        "data_loss": 0,
+        "plan_steps": 696,
+        "cost": 17.0
+      },
+      "all_pruned": {
+        "downtime": 5,
+        "data_loss": 0,
+        "plan_steps": 672,
+        "cost": 16.0
+      }
+    },
+    {
+      "seed": 6166,
+      "all": {
+        "downtime": 4,
+        "data_loss": 0,
+        "plan_steps": 840,
+        "cost": 18.0
+      },
+      "all_pruned": {
+        "downtime": 4,
+        "data_loss": 0,
+        "plan_steps": 816,
+        "cost": 17.0
+      }
+    },
+    {
+      "seed": 6167,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 240,
+        "cost": 10.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 216,
+        "cost": 9.0
+      }
+    },
+    {
+      "seed": 6168,
+      "all": {
+        "downtime": 5,
+        "data_loss": 0,
+        "plan_steps": 1344,
+        "cost": 27.0
+      },
+      "all_pruned": {
+        "downtime": 5,
+        "data_loss": 0,
+        "plan_steps": 1344,
+        "cost": 27.0
+      }
+    },
+    {
+      "seed": 6169,
+      "all": {
+        "downtime": 1,
+        "data_loss": 0,
+        "plan_steps": 504,
+        "cost": 16.0
+      },
+      "all_pruned": {
+        "downtime": 1,
+        "data_loss": 0,
+        "plan_steps": 480,
+        "cost": 15.0
+      }
+    },
+    {
+      "seed": 6170,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 432,
+        "cost": 10.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 408,
+        "cost": 9.0
+      }
+    },
+    {
+      "seed": 6171,
+      "all": {
+        "downtime": 3,
+        "data_loss": 4,
+        "plan_steps": 552,
+        "cost": 16.0
+      },
+      "all_pruned": {
+        "downtime": 3,
+        "data_loss": 4,
+        "plan_steps": 528,
+        "cost": 15.0
+      }
+    },
+    {
+      "seed": 6172,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 432,
+        "cost": 14.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 432,
+        "cost": 14.0
+      }
+    },
+    {
+      "seed": 6173,
+      "all": {
+        "downtime": 1,
+        "data_loss": 0,
+        "plan_steps": 1056,
+        "cost": 24.0
+      },
+      "all_pruned": {
+        "downtime": 1,
+        "data_loss": 0,
+        "plan_steps": 1056,
+        "cost": 24.0
+      }
+    },
+    {
+      "seed": 6174,
+      "all": {
+        "downtime": 2,
+        "data_loss": 9,
+        "plan_steps": 408,
+        "cost": 14.0
+      },
+      "all_pruned": {
+        "downtime": 2,
+        "data_loss": 9,
+        "plan_steps": 408,
+        "cost": 14.0
+      }
+    },
+    {
+      "seed": 6175,
+      "all": {
+        "downtime": 5,
+        "data_loss": 0,
+        "plan_steps": 600,
+        "cost": 11.0
+      },
+      "all_pruned": {
+        "downtime": 5,
+        "data_loss": 0,
+        "plan_steps": 600,
+        "cost": 11.0
+      }
+    },
+    {
+      "seed": 6176,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 312,
+        "cost": 13.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 312,
+        "cost": 13.0
+      }
+    },
+    {
+      "seed": 6177,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 240,
+        "cost": 10.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 240,
+        "cost": 10.0
+      }
+    },
+    {
+      "seed": 6178,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 216,
+        "cost": 8.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 192,
+        "cost": 7.0
+      }
+    },
+    {
+      "seed": 6179,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 504,
+        "cost": 15.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 480,
+        "cost": 13.0
+      }
+    },
+    {
+      "seed": 6180,
+      "all": {
+        "downtime": 10,
+        "data_loss": 17,
+        "plan_steps": 1176,
+        "cost": 17.0
+      },
+      "all_pruned": {
+        "downtime": 10,
+        "data_loss": 17,
+        "plan_steps": 1176,
+        "cost": 17.0
+      }
+    },
+    {
+      "seed": 6181,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 192,
+        "cost": 8.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 192,
+        "cost": 8.0
+      }
+    },
+    {
+      "seed": 6182,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 264,
+        "cost": 11.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 240,
+        "cost": 10.0
+      }
+    },
+    {
+      "seed": 6183,
+      "all": {
+        "downtime": 1,
+        "data_loss": 19,
+        "plan_steps": 504,
+        "cost": 17.0
+      },
+      "all_pruned": {
+        "downtime": 1,
+        "data_loss": 19,
+        "plan_steps": 504,
+        "cost": 17.0
+      }
+    },
+    {
+      "seed": 6184,
+      "all": {
+        "downtime": 1,
+        "data_loss": 0,
+        "plan_steps": 792,
+        "cost": 20.0
+      },
+      "all_pruned": {
+        "downtime": 1,
+        "data_loss": 0,
+        "plan_steps": 768,
+        "cost": 19.0
+      }
+    },
+    {
+      "seed": 6185,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 360,
+        "cost": 15.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 312,
+        "cost": 13.0
+      }
+    },
+    {
+      "seed": 6186,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 408,
+        "cost": 13.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 384,
+        "cost": 12.0
+      }
+    },
+    {
+      "seed": 6187,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 216,
+        "cost": 9.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 216,
+        "cost": 9.0
+      }
+    },
+    {
+      "seed": 6188,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 72,
+        "cost": 3.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 48,
+        "cost": 2.0
+      }
+    },
+    {
+      "seed": 6189,
+      "all": {
+        "downtime": 6,
+        "data_loss": 0,
+        "plan_steps": 1560,
+        "cost": 34.0
+      },
+      "all_pruned": {
+        "downtime": 6,
+        "data_loss": 0,
+        "plan_steps": 1512,
+        "cost": 32.0
+      }
+    },
+    {
+      "seed": 6190,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 144,
+        "cost": 6.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 144,
+        "cost": 6.0
+      }
+    },
+    {
+      "seed": 6191,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 432,
+        "cost": 12.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 432,
+        "cost": 12.0
+      }
+    },
+    {
+      "seed": 6192,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 192,
+        "cost": 8.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 192,
+        "cost": 8.0
+      }
+    },
+    {
+      "seed": 6193,
+      "all": {
+        "downtime": 2,
+        "data_loss": 0,
+        "plan_steps": 888,
+        "cost": 15.0
+      },
+      "all_pruned": {
+        "downtime": 3,
+        "data_loss": 0,
+        "plan_steps": 864,
+        "cost": 14.0
+      }
+    },
+    {
+      "seed": 6194,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 120,
+        "cost": 5.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 120,
+        "cost": 5.0
+      }
+    },
+    {
+      "seed": 6195,
+      "all": {
+        "downtime": 1,
+        "data_loss": 0,
+        "plan_steps": 408,
+        "cost": 10.0
+      },
+      "all_pruned": {
+        "downtime": 1,
+        "data_loss": 0,
+        "plan_steps": 408,
+        "cost": 10.0
+      }
+    },
+    {
+      "seed": 6196,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 96,
+        "cost": 4.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 96,
+        "cost": 4.0
+      }
+    },
+    {
+      "seed": 6197,
+      "all": {
+        "downtime": 3,
+        "data_loss": 1,
+        "plan_steps": 432,
+        "cost": 13.0
+      },
+      "all_pruned": {
+        "downtime": 3,
+        "data_loss": 1,
+        "plan_steps": 432,
+        "cost": 13.0
+      }
+    },
+    {
+      "seed": 6198,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 384,
+        "cost": 16.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 360,
+        "cost": 15.0
+      }
+    },
+    {
+      "seed": 6199,
+      "all": {
+        "downtime": 1,
+        "data_loss": 0,
+        "plan_steps": 456,
+        "cost": 12.0
+      },
+      "all_pruned": {
+        "downtime": 1,
+        "data_loss": 0,
+        "plan_steps": 456,
+        "cost": 12.0
+      }
+    },
+    {
+      "seed": 6200,
+      "all": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 408,
+        "cost": 14.0
+      },
+      "all_pruned": {
+        "downtime": 0,
+        "data_loss": 0,
+        "plan_steps": 408,
+        "cost": 14.0
+      }
+    }
+  ]
+}

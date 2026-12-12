@@ -1,0 +1,10 @@
+archives parsed: 132; with serial mapped: 121
+intermediate RPT counts by cell number (archive suffix):
+      mean  min  max
+cell                
+1     6.32  5.0  8.0
+2     6.32  5.0  8.0
+3     6.32  5.0  8.0
+4     0.00  0.0  0.0
+5     0.00  0.0  0.0
+6     0.00  0.0  0.0

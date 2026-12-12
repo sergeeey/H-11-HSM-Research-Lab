@@ -1,0 +1,1738 @@
+{
+  "seeds": [
+    1,
+    3
+  ],
+  "n": 3,
+  "horizon": 60,
+  "cells": {
+    "baseline/runbook": {
+      "downtime": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "outages": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "rto_mean": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_loss_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_lost_events": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "trap_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "recovered_outage_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "mech_preserved_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "cost": {
+        "mean": 3.0,
+        "ci95": 2.9939494540378155
+      },
+      "false_warning_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "compute_ms_per_step": {
+        "mean": 0.01823999975588069,
+        "ci95": 0.0012913930116012196
+      },
+      "paired_diff_vs_runbook": {
+        "downtime": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "data_loss_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "cost": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "trap_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        }
+      }
+    },
+    "baseline/runbook_reorg": {
+      "downtime": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "outages": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "rto_mean": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_loss_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_lost_events": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "trap_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "recovered_outage_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "mech_preserved_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "cost": {
+        "mean": 3.0,
+        "ci95": 2.9939494540378155
+      },
+      "false_warning_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "compute_ms_per_step": {
+        "mean": 0.019838333213960547,
+        "ci95": 0.00047191038528232777
+      },
+      "paired_diff_vs_runbook": {
+        "downtime": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "data_loss_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "cost": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "trap_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        }
+      }
+    },
+    "baseline/optimizer": {
+      "downtime": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "outages": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "rto_mean": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_loss_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_lost_events": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "trap_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "recovered_outage_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "mech_preserved_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "cost": {
+        "mean": 3.0,
+        "ci95": 2.9939494540378155
+      },
+      "false_warning_frac": {
+        "mean": 0.3333333333333333,
+        "ci95": 0.6533333333333333
+      },
+      "compute_ms_per_step": {
+        "mean": 0.18721277746307252,
+        "ci95": 0.26703569359274076
+      },
+      "paired_diff_vs_runbook": {
+        "downtime": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "data_loss_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "cost": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "trap_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        }
+      }
+    },
+    "baseline/optimizer_reorg": {
+      "downtime": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "outages": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "rto_mean": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_loss_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_lost_events": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "trap_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "recovered_outage_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "mech_preserved_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "cost": {
+        "mean": 3.0,
+        "ci95": 2.9939494540378155
+      },
+      "false_warning_frac": {
+        "mean": 0.3333333333333333,
+        "ci95": 0.6533333333333333
+      },
+      "compute_ms_per_step": {
+        "mean": 0.19963277825607093,
+        "ci95": 0.28394720226755155
+      },
+      "paired_diff_vs_runbook": {
+        "downtime": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "data_loss_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "cost": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "trap_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        }
+      }
+    },
+    "baseline/optimizer_pruned": {
+      "downtime": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "outages": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "rto_mean": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_loss_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_lost_events": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "trap_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "recovered_outage_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "mech_preserved_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "cost": {
+        "mean": 2.6666666666666665,
+        "ci95": 2.35562683330314
+      },
+      "false_warning_frac": {
+        "mean": 0.3333333333333333,
+        "ci95": 0.6533333333333333
+      },
+      "compute_ms_per_step": {
+        "mean": 0.18349055478918472,
+        "ci95": 0.2445952474297306
+      },
+      "paired_diff_vs_runbook": {
+        "downtime": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "data_loss_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "cost": {
+          "mean_diff_vs_runbook": -0.3333333333333333,
+          "ci95": 0.6533333333333333
+        },
+        "trap_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        }
+      }
+    },
+    "baseline/optimizer_reorg_r1": {
+      "downtime": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "outages": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "rto_mean": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_loss_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_lost_events": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "trap_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "recovered_outage_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "mech_preserved_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "cost": {
+        "mean": 3.0,
+        "ci95": 2.9939494540378155
+      },
+      "false_warning_frac": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "compute_ms_per_step": {
+        "mean": 0.19945055537391454,
+        "ci95": 0.28614670454478863
+      },
+      "paired_diff_vs_runbook": {
+        "downtime": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "data_loss_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "cost": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "trap_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        }
+      }
+    },
+    "baseline/optimizer_hsm_order_reorg": {
+      "downtime": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "outages": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "rto_mean": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_loss_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_lost_events": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "trap_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "recovered_outage_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "mech_preserved_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "cost": {
+        "mean": 3.0,
+        "ci95": 2.9939494540378155
+      },
+      "false_warning_frac": {
+        "mean": 0.3333333333333333,
+        "ci95": 0.6533333333333333
+      },
+      "compute_ms_per_step": {
+        "mean": 0.19641000019166513,
+        "ci95": 0.27773162811120783
+      },
+      "paired_diff_vs_runbook": {
+        "downtime": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "data_loss_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "cost": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "trap_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        }
+      }
+    },
+    "baseline/hsm": {
+      "downtime": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "outages": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "rto_mean": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_loss_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_lost_events": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "trap_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "recovered_outage_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "mech_preserved_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "cost": {
+        "mean": 3.0,
+        "ci95": 2.9939494540378155
+      },
+      "false_warning_frac": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "compute_ms_per_step": {
+        "mean": 0.03693111106662804,
+        "ci95": 0.0026535957448457883
+      },
+      "paired_diff_vs_runbook": {
+        "downtime": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "data_loss_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "cost": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "trap_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        }
+      }
+    },
+    "baseline/hsm_noreorg": {
+      "downtime": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "outages": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "rto_mean": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_loss_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_lost_events": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "trap_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "recovered_outage_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "mech_preserved_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "cost": {
+        "mean": 3.0,
+        "ci95": 2.9939494540378155
+      },
+      "false_warning_frac": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "compute_ms_per_step": {
+        "mean": 0.03433833343377854,
+        "ci95": 0.002495893050659474
+      },
+      "paired_diff_vs_runbook": {
+        "downtime": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "data_loss_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "cost": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "trap_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        }
+      }
+    },
+    "stress/runbook": {
+      "downtime": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "outages": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "rto_mean": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_loss_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_lost_events": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "trap_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "recovered_outage_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "mech_preserved_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "cost": {
+        "mean": 7.666666666666667,
+        "ci95": 2.6133333333333333
+      },
+      "false_warning_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "compute_ms_per_step": {
+        "mean": 0.01767333362497286,
+        "ci95": 0.0006664675019518902
+      },
+      "paired_diff_vs_runbook": {
+        "downtime": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "data_loss_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "cost": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "trap_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        }
+      }
+    },
+    "stress/runbook_reorg": {
+      "downtime": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "outages": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "rto_mean": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_loss_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_lost_events": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "trap_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "recovered_outage_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "mech_preserved_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "cost": {
+        "mean": 7.666666666666667,
+        "ci95": 2.6133333333333333
+      },
+      "false_warning_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "compute_ms_per_step": {
+        "mean": 0.020152778112484764,
+        "ci95": 0.0012655214796717283
+      },
+      "paired_diff_vs_runbook": {
+        "downtime": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "data_loss_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "cost": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "trap_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        }
+      }
+    },
+    "stress/optimizer": {
+      "downtime": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "outages": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "rto_mean": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_loss_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_lost_events": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "trap_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "recovered_outage_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "mech_preserved_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "cost": {
+        "mean": 7.666666666666667,
+        "ci95": 2.6133333333333333
+      },
+      "false_warning_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "compute_ms_per_step": {
+        "mean": 0.41638722193763694,
+        "ci95": 0.3889764552329662
+      },
+      "paired_diff_vs_runbook": {
+        "downtime": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "data_loss_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "cost": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "trap_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        }
+      }
+    },
+    "stress/optimizer_reorg": {
+      "downtime": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "outages": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "rto_mean": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_loss_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_lost_events": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "trap_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "recovered_outage_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "mech_preserved_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "cost": {
+        "mean": 7.666666666666667,
+        "ci95": 2.6133333333333333
+      },
+      "false_warning_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "compute_ms_per_step": {
+        "mean": 0.4265555558959022,
+        "ci95": 0.4121126201139426
+      },
+      "paired_diff_vs_runbook": {
+        "downtime": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "data_loss_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "cost": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "trap_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        }
+      }
+    },
+    "stress/optimizer_pruned": {
+      "downtime": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "outages": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "rto_mean": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_loss_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_lost_events": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "trap_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "recovered_outage_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "mech_preserved_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "cost": {
+        "mean": 7.333333333333333,
+        "ci95": 2.35562683330314
+      },
+      "false_warning_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "compute_ms_per_step": {
+        "mean": 0.45839388921093716,
+        "ci95": 0.4244486051167934
+      },
+      "paired_diff_vs_runbook": {
+        "downtime": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "data_loss_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "cost": {
+          "mean_diff_vs_runbook": -0.3333333333333333,
+          "ci95": 0.6533333333333333
+        },
+        "trap_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        }
+      }
+    },
+    "stress/optimizer_reorg_r1": {
+      "downtime": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "outages": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "rto_mean": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_loss_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_lost_events": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "trap_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "recovered_outage_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "mech_preserved_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "cost": {
+        "mean": 7.666666666666667,
+        "ci95": 2.6133333333333333
+      },
+      "false_warning_frac": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "compute_ms_per_step": {
+        "mean": 0.4388755548764796,
+        "ci95": 0.4226738600781149
+      },
+      "paired_diff_vs_runbook": {
+        "downtime": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "data_loss_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "cost": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "trap_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        }
+      }
+    },
+    "stress/optimizer_hsm_order_reorg": {
+      "downtime": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "outages": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "rto_mean": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_loss_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_lost_events": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "trap_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "recovered_outage_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "mech_preserved_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "cost": {
+        "mean": 7.666666666666667,
+        "ci95": 2.6133333333333333
+      },
+      "false_warning_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "compute_ms_per_step": {
+        "mean": 0.4376205553449431,
+        "ci95": 0.41716879121006695
+      },
+      "paired_diff_vs_runbook": {
+        "downtime": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "data_loss_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "cost": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "trap_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        }
+      }
+    },
+    "stress/hsm": {
+      "downtime": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "outages": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "rto_mean": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_loss_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_lost_events": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "trap_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "recovered_outage_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "mech_preserved_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "cost": {
+        "mean": 7.666666666666667,
+        "ci95": 2.6133333333333333
+      },
+      "false_warning_frac": {
+        "mean": 0.3333333333333333,
+        "ci95": 0.6533333333333333
+      },
+      "compute_ms_per_step": {
+        "mean": 0.042606110380600304,
+        "ci95": 0.005029692464287327
+      },
+      "paired_diff_vs_runbook": {
+        "downtime": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "data_loss_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "cost": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "trap_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        }
+      }
+    },
+    "stress/hsm_noreorg": {
+      "downtime": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "outages": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "rto_mean": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_loss_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_lost_events": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "trap_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "recovered_outage_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "mech_preserved_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "cost": {
+        "mean": 7.666666666666667,
+        "ci95": 2.6133333333333333
+      },
+      "false_warning_frac": {
+        "mean": 0.3333333333333333,
+        "ci95": 0.6533333333333333
+      },
+      "compute_ms_per_step": {
+        "mean": 0.03955499980495208,
+        "ci95": 0.005379938452978991
+      },
+      "paired_diff_vs_runbook": {
+        "downtime": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "data_loss_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "cost": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "trap_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        }
+      }
+    },
+    "mech_fragile/runbook": {
+      "downtime": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "outages": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "rto_mean": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_loss_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_lost_events": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "trap_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "recovered_outage_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "mech_preserved_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "cost": {
+        "mean": 7.333333333333333,
+        "ci95": 2.6133333333333333
+      },
+      "false_warning_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "compute_ms_per_step": {
+        "mean": 0.017246111949336614,
+        "ci95": 0.0003337625676572634
+      },
+      "paired_diff_vs_runbook": {
+        "downtime": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "data_loss_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "cost": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "trap_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        }
+      }
+    },
+    "mech_fragile/runbook_reorg": {
+      "downtime": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "outages": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "rto_mean": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_loss_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_lost_events": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "trap_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "recovered_outage_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "mech_preserved_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "cost": {
+        "mean": 7.333333333333333,
+        "ci95": 2.6133333333333333
+      },
+      "false_warning_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "compute_ms_per_step": {
+        "mean": 0.01950333373517626,
+        "ci95": 0.0005243513141601482
+      },
+      "paired_diff_vs_runbook": {
+        "downtime": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "data_loss_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "cost": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "trap_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        }
+      }
+    },
+    "mech_fragile/optimizer": {
+      "downtime": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "outages": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "rto_mean": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_loss_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_lost_events": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "trap_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "recovered_outage_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "mech_preserved_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "cost": {
+        "mean": 7.333333333333333,
+        "ci95": 2.6133333333333333
+      },
+      "false_warning_frac": {
+        "mean": 0.6666666666666666,
+        "ci95": 0.6533333333333333
+      },
+      "compute_ms_per_step": {
+        "mean": 0.3137266665160294,
+        "ci95": 0.2720811388648536
+      },
+      "paired_diff_vs_runbook": {
+        "downtime": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "data_loss_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "cost": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "trap_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        }
+      }
+    },
+    "mech_fragile/optimizer_reorg": {
+      "downtime": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "outages": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "rto_mean": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_loss_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_lost_events": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "trap_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "recovered_outage_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "mech_preserved_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "cost": {
+        "mean": 7.333333333333333,
+        "ci95": 2.6133333333333333
+      },
+      "false_warning_frac": {
+        "mean": 0.6666666666666666,
+        "ci95": 0.6533333333333333
+      },
+      "compute_ms_per_step": {
+        "mean": 0.32279499977852943,
+        "ci95": 0.26928181330614664
+      },
+      "paired_diff_vs_runbook": {
+        "downtime": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "data_loss_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "cost": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "trap_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        }
+      }
+    },
+    "mech_fragile/optimizer_pruned": {
+      "downtime": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "outages": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "rto_mean": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_loss_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_lost_events": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "trap_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "recovered_outage_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "mech_preserved_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "cost": {
+        "mean": 7.0,
+        "ci95": 1.96
+      },
+      "false_warning_frac": {
+        "mean": 0.6666666666666666,
+        "ci95": 0.6533333333333333
+      },
+      "compute_ms_per_step": {
+        "mean": 0.32359666656702757,
+        "ci95": 0.25898963061122443
+      },
+      "paired_diff_vs_runbook": {
+        "downtime": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "data_loss_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "cost": {
+          "mean_diff_vs_runbook": -0.3333333333333333,
+          "ci95": 0.6533333333333333
+        },
+        "trap_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        }
+      }
+    },
+    "mech_fragile/optimizer_reorg_r1": {
+      "downtime": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "outages": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "rto_mean": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_loss_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_lost_events": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "trap_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "recovered_outage_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "mech_preserved_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "cost": {
+        "mean": 7.333333333333333,
+        "ci95": 2.6133333333333333
+      },
+      "false_warning_frac": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "compute_ms_per_step": {
+        "mean": 0.3303794450605185,
+        "ci95": 0.2919704453323544
+      },
+      "paired_diff_vs_runbook": {
+        "downtime": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "data_loss_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "cost": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "trap_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        }
+      }
+    },
+    "mech_fragile/optimizer_hsm_order_reorg": {
+      "downtime": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "outages": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "rto_mean": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_loss_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_lost_events": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "trap_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "recovered_outage_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "mech_preserved_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "cost": {
+        "mean": 7.333333333333333,
+        "ci95": 2.6133333333333333
+      },
+      "false_warning_frac": {
+        "mean": 0.6666666666666666,
+        "ci95": 0.6533333333333333
+      },
+      "compute_ms_per_step": {
+        "mean": 0.32249777763758575,
+        "ci95": 0.272167568232632
+      },
+      "paired_diff_vs_runbook": {
+        "downtime": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "data_loss_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "cost": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "trap_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        }
+      }
+    },
+    "mech_fragile/hsm": {
+      "downtime": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "outages": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "rto_mean": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_loss_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_lost_events": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "trap_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "recovered_outage_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "mech_preserved_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "cost": {
+        "mean": 7.333333333333333,
+        "ci95": 2.6133333333333333
+      },
+      "false_warning_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "compute_ms_per_step": {
+        "mean": 0.037175555917201564,
+        "ci95": 0.0024078101978801596
+      },
+      "paired_diff_vs_runbook": {
+        "downtime": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "data_loss_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "cost": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "trap_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        }
+      }
+    },
+    "mech_fragile/hsm_noreorg": {
+      "downtime": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "outages": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "rto_mean": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_loss_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "data_lost_events": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "trap_steps": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "recovered_outage_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "mech_preserved_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "cost": {
+        "mean": 7.333333333333333,
+        "ci95": 2.6133333333333333
+      },
+      "false_warning_frac": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "compute_ms_per_step": {
+        "mean": 0.03522999985660944,
+        "ci95": 0.0025809484709633074
+      },
+      "paired_diff_vs_runbook": {
+        "downtime": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "data_loss_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "cost": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        },
+        "trap_steps": {
+          "mean_diff_vs_runbook": 0.0,
+          "ci95": 0.0
+        }
+      }
+    }
+  }
+}

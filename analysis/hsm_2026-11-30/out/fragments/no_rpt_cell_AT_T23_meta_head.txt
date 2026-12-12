@@ -1,0 +1,6 @@
+Laboratory identifier: SIE
+Internal cell serial: S017
+Testpoint: k02noCU
+Measurement start date: 04.10.2022
+Measurement device used: BaSyTec X50.X.13.13.0864
+Test channel: CH05

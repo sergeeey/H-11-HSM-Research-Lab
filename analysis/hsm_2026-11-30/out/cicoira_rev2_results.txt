@@ -1,0 +1,41 @@
+== threshold 0.4: events=16, contaminated windows=0
+              count  median     min
+series                             
+Fig 3a_pair1      4  0.9962  0.9650
+Fig 3a_pair2      4  1.1149  0.9387
+Fig 3a_pair3      4  0.9953  0.9642
+Fig 3b            4  0.9918  0.9607
+  Fig 3a_pair1: slope per cycle -0.0158 (n=4)
+  Fig 3a_pair2: slope per cycle -0.0567 (n=4)
+  Fig 3a_pair3: slope per cycle -0.0149 (n=4)
+  Fig 3b: slope per cycle -0.0157 (n=4)
+  forecast targets n=12: persistence RMSE=0.0578, leave-series-out mean RMSE=0.0631
+
+== threshold 0.5: events=16, contaminated windows=0
+              count  median     min
+series                             
+Fig 3a_pair1      4  0.9962  0.9650
+Fig 3a_pair2      4  1.1149  0.9387
+Fig 3a_pair3      4  0.9953  0.9642
+Fig 3b            4  0.9918  0.9607
+  Fig 3a_pair1: slope per cycle -0.0158 (n=4)
+  Fig 3a_pair2: slope per cycle -0.0567 (n=4)
+  Fig 3a_pair3: slope per cycle -0.0149 (n=4)
+  Fig 3b: slope per cycle -0.0157 (n=4)
+  forecast targets n=12: persistence RMSE=0.0578, leave-series-out mean RMSE=0.0631
+
+== threshold 0.6: events=16, contaminated windows=0
+              count  median     min
+series                             
+Fig 3a_pair1      4  0.9962  0.9650
+Fig 3a_pair2      4  1.1149  0.9387
+Fig 3a_pair3      4  0.9953  0.9642
+Fig 3b            4  0.9918  0.9607
+  Fig 3a_pair1: slope per cycle -0.0158 (n=4)
+  Fig 3a_pair2: slope per cycle -0.0567 (n=4)
+  Fig 3a_pair3: slope per cycle -0.0149 (n=4)
+  Fig 3b: slope per cycle -0.0157 (n=4)
+  forecast targets n=12: persistence RMSE=0.0578, leave-series-out mean RMSE=0.0631
+
+Scope: electrical recovery only. Mechanical repeated-damage data are absent; joint claim (C3) not tested.
+Caveat: 4 cycles per series; slopes are descriptive, not a monotonic-decline proof.

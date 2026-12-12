@@ -1,0 +1,25 @@
+behaviours: 13212; complete rows: 13212
+== Repertoire (fraction of behaviours with expected performance >= threshold)
+threshold_m5s    0.25    0.50    1.00
+step                                 
+INIT           0.9873  0.9574  0.7802
+T1             0.9774  0.9339  0.6622
+T2             0.9727  0.9195  0.5491
+T3             0.9689  0.9102  0.4781
+T4             0.9591  0.8850  0.2987
+T5             0.9507  0.8616  0.2172
+T6             0.9350  0.8098  0.1318
+Final          0.9351  0.8105  0.1334
+
+threshold 0.5: survival (INIT->Final) = 0.847; acquired = 0; lost = 1941
+threshold 0.5: intermediate dips (available at some T, not in INIT or Final) = 0
+
+F2: best INIT behaviour (row 5519, INIT=2.140) -> Final=1.150, rank percentile (top = 2.22 %)
+F2 rule (top 1 %): not confirmed for this map
+
+F1 monotone non-increase at all thresholds?
+  thr 0.25: INIT->Final 13044 -> 12354; monotone non-increase across steps: False
+  thr 0.5: INIT->Final 12649 -> 10708; monotone non-increase across steps: False
+  thr 1.0: INIT->Final 10308 -> 1762; monotone non-increase across steps: False
+
+Caveat: ExpectedPerformance is model-predicted, not measured; no undamaged control map in this file.

@@ -1,0 +1,45 @@
+{
+  "rows": [
+    {
+      "n": 17,
+      "damaged": 3,
+      "damage_frac": 0.2,
+      "trap_check_ms": 0.014,
+      "decision_s_prune_False": 0.006,
+      "plan_steps_prune_False": 72,
+      "decision_s_prune_True": 0.005,
+      "plan_steps_prune_True": 72
+    },
+    {
+      "n": 50,
+      "damaged": 10,
+      "damage_frac": 0.2,
+      "trap_check_ms": 0.012,
+      "decision_s_prune_False": 0.042,
+      "plan_steps_prune_False": 240,
+      "decision_s_prune_True": 0.025,
+      "plan_steps_prune_True": 144
+    },
+    {
+      "n": 200,
+      "damaged": 4,
+      "damage_frac": 0.02,
+      "trap_check_ms": 0.007,
+      "decision_s_prune_False": 0.046,
+      "plan_steps_prune_False": 96,
+      "decision_s_prune_True": 0.011,
+      "plan_steps_prune_True": 24
+    },
+    {
+      "n": 1000,
+      "damaged": 20,
+      "damage_frac": 0.02,
+      "trap_check_ms": 0.047,
+      "decision_s_prune_False": 1.646,
+      "plan_steps_prune_False": 480,
+      "decision_s_prune_True": 0.228,
+      "plan_steps_prune_True": 72
+    }
+  ],
+  "note": "k=all eligible; single decision per setting"
+}

@@ -1,0 +1,1 @@
+p_in=0.1 p_out=0.04 power=0.20 fpr=0.00 z_sbm_mean=0.92 z_null_mean=-0.25

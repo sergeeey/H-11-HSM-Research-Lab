@@ -1,0 +1,39 @@
+== Observed shock/control log ratios (BCP) at each day, mean over parents by history
+day                     28     29     30     32     34
+Temperature treatment                                 
+25°C pulses            0.0  0.101  0.041  0.208  0.100
+35°C Pulses            0.0  0.191  0.249  0.277  0.443
+Control                0.0  0.063  0.042 -0.014 -0.003
+
+== Per-parent metrics
+    history  replicate  R_res_d29  R_rec_auc  R_end_d34  parent_bcp28  parent_abu28
+25°C pulses          1     0.1376     0.7944     0.1599    19252.2624       2091580
+25°C pulses          2     0.0799     1.3376     0.0653    27011.5008       3069060
+25°C pulses          3     0.0129     0.1218     0.0413    27986.8497       3076300
+25°C pulses          4     0.1754     0.5938     0.1317    30908.3705       2292580
+35°C Pulses          1        NaN        NaN        NaN    16342.2245       1587880
+35°C Pulses          2     0.0286     1.4538     0.5488    16158.3219       1687800
+35°C Pulses          3     0.2450     1.5841     0.4378    13070.5547       1365360
+35°C Pulses          4     0.3554     1.5281     0.3416    16415.2152       2109740
+    Control          1     0.1004     0.3326     0.1460    25875.9275       3489900
+    Control          2     0.1629     0.9884     0.2878    30304.5560       2494480
+    Control          3     0.1318     0.5300     0.0878    21798.1849       1251880
+    Control          4     0.0594     0.7881     0.0416    18250.2806       2429340
+
+H-R1 R_res_d29: 35°C - control = +0.0961 (n=3 vs 4), exact two-sided-equivalent p = 0.343
+    R_res_d29: 25°C - control = -0.0122, p = 0.771
+H-R1 R_rec_auc: 35°C - control = +0.8622 (n=3 vs 4), exact two-sided-equivalent p = 0.029
+    R_rec_auc: 25°C - control = +0.0522, p = 0.857
+H-R1 R_end_d34: 35°C - control = +0.3019 (n=3 vs 4), exact two-sided-equivalent p = 0.057
+    R_end_d34: 25°C - control = -0.0413, p = 0.543
+Decision rule (PROTOCOL): H-R1 supported only if R_res difference >= 0.2 AND p <= 0.05.
+
+H-R2 complete parents: 11 of 12
+H-R2 LOPO RMSE: persistence(R_res, unscaled)=0.8957, mean=0.5294, ridge(day28 state)=0.5156
+Decision rule as written (unscaled persistence): ridge <= 0.9 * persistence? True
+Amended strong persistence (LOPO linear on R_res): RMSE=0.5093
+Amended decision: ridge <= 0.9 * best simple baseline? False
+
+Note: one-parent-out here removes one parent (its two daughters are in the same parent row in this metric table).
+
+Enzyme rows (Shock, non-missing, descriptive only): 23

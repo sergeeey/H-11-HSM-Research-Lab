@@ -1,0 +1,18 @@
+== P1 capacity protocol check (step 6 = 1C CCCV discharge after C/2 charge)
+archives with step-6 capacity: ET 132/132, AT 132/132
+Q6 ET median 4.8700 Ah, AT median 4.7378 Ah
+AT < ET in 132/132 archives
+
+== P2 unmapped archives (metadata inconsistency)
+unmapped: 11; arms: {0: 11}; cells: [4, 5, 6]
+
+== mapped with step-6 loss: 121
+loss6 median +0.0283, IQR +0.0197..+0.0372
+groups with both arms: 19; diff median +0.00984, mean +0.01149, positive 19/19
+sign test p = 0.0000; Wilcoxon p = 0.0000
+bootstrap 95% CI of mean diff: +0.00949 .. +0.01374
+
+== P5 same-sample adjusted vs unadjusted (cells with position and loss)
+unadjusted (same sample): rpt_arm = +0.01160 (95% CI +0.00918..+0.01401), n=121
+position-adjusted (same sample): rpt_arm = +0.01141 (95% CI +0.00816..+0.01467), n=121
+

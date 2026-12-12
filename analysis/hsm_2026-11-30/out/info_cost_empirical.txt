@@ -1,0 +1,23 @@
+sample: 121 cells, groups 22, with R_ET 121
+S1 Q2 check: HPPC R_ET is PRELIMINARY (see ERROR_LOG E18); used only as an exploratory feature below.
+complete-feature sample for P-tests: 121
+LOSO RMSE loss22: mean 0.01973; T+SOC 0.01010; T+SOC+arm 0.00914; T+SOC+Q22_ET 0.01021; T+SOC+Q22_ET+R_ET 0.01032
+H-P1: gain of T+SOC+Q22_ET+R_ET over T+SOC: CI -11.1..+4.2 %; P(gain>0) = 0.116
+H-P2: gain of planned arm over T+SOC: CI -1.1..+20.1 %; P(gain>0) = 0.957
+
+H-C1 descriptive: loss22 vs realised RPT Ah discharge within RPT arm (post-AT, NOT a predictor)
+  coefficient -0.001952 per Ah (CI -0.006641..+0.002738), n=66
+
+Counterexample scan (listed, not filtered): high realised C with small loss, low C with large loss (RPT arm, top/bottom 5 %)
+               archive  RPT_Ah_dis   loss22
+47630722_TP_k09_03.zip  107.207052 0.037244
+47630728_TP_k09_02.zip  107.094113 0.036819
+47630716_TP_k09_01.zip  107.066989 0.036733
+47630773_TP_k11_01.zip  104.835030 0.073490
+47630755_TP_k11_02.zip  104.547039 0.072775
+               archive  RPT_Ah_dis   loss22
+47628277_TP_k04_01.zip   45.846684 0.007268
+47628247_TP_k04_03.zip   45.997116 0.010534
+47628253_TP_k04_02.zip   46.266106 0.007286
+47628244_TP_k05_03.zip   56.090466 0.021557
+47628256_TP_k05_01.zip   56.470630 0.021347

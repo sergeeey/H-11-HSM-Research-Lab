@@ -1,0 +1,16 @@
+sample (mapped, loss6): 121; arm RPT 66, no-RPT 55
+
+== P3 elapsed calendar time (AT date - ET date), days
+  arm no-RPT: median 397 d, IQR 357..418, n=55
+  arm RPT: median 376 d, IQR 370..397, n=66
+  Mann-Whitney p = nan
+
+== P4 RPT throughput (all CU/exCU files of the archive) and recharge proxy
+  arm no-RPT: RPT files median 0, Ah discharge median 0.00, Wh median 0.0, RPT hours median 0.0
+  arm RPT: RPT files median 6, Ah discharge median 69.31, Wh median 518.4, RPT hours median 170.1
+  recharges to reference OCV (no-RPT arm) are described in the paper but have no data files: not counted.
+
+== P6 resistance validity (pulse counts ET vs AT must match within 1)
+  archives with matching pulse counts: 31/121 (ET npulse median 149, AT 144)
+  resistance by this step-detector is NOT validated: pulse counts are far from HPPC design (Table 2) in most archives.
+  -> R analysis marked BLOCKED pending exact HPPC step identification from Table 2.

@@ -1,0 +1,137 @@
+{
+  "method": "paired differences; episodes clustered by topology (50 clusters x 4 episodes); t(0.975, df=49) = 2.0096; naive CI kept for comparison only",
+  "kall_k_all": {
+    "G1_n50": {
+      "contrast": "hsm - optimizer_all (k = all eligible), downtime",
+      "clustered": {
+        "mean": 3.85,
+        "ci95_cluster": 1.027,
+        "clusters": 50,
+        "episodes": 200
+      },
+      "naive": {
+        "mean": 3.85,
+        "ci95_naive": 0.988
+      }
+    },
+    "G2_n50": {
+      "contrast": "hsm - optimizer_all (k = all eligible), downtime",
+      "clustered": {
+        "mean": 3.83,
+        "ci95_cluster": 0.998,
+        "clusters": 50,
+        "episodes": 200
+      },
+      "naive": {
+        "mean": 3.83,
+        "ci95_naive": 0.945
+      }
+    }
+  },
+  "k4_transfer": {
+    "G1_n17": {
+      "runbook_reorg-optimizer_reorg:downtime": {
+        "clustered": {
+          "mean": 1.125,
+          "ci95_cluster": 0.463,
+          "clusters": 50,
+          "episodes": 200
+        },
+        "naive": {
+          "mean": 1.125,
+          "ci95_naive": 0.432
+        }
+      },
+      "hsm-optimizer_reorg:downtime": {
+        "clustered": {
+          "mean": 0.955,
+          "ci95_cluster": 0.437,
+          "clusters": 50,
+          "episodes": 200
+        },
+        "naive": {
+          "mean": 0.955,
+          "ci95_naive": 0.426
+        }
+      }
+    },
+    "G1_n50": {
+      "runbook_reorg-optimizer_reorg:downtime": {
+        "clustered": {
+          "mean": 3.215,
+          "ci95_cluster": 1.141,
+          "clusters": 50,
+          "episodes": 200
+        },
+        "naive": {
+          "mean": 3.215,
+          "ci95_naive": 1.212
+        }
+      },
+      "hsm-optimizer_reorg:downtime": {
+        "clustered": {
+          "mean": -2.405,
+          "ci95_cluster": 1.778,
+          "clusters": 50,
+          "episodes": 200
+        },
+        "naive": {
+          "mean": -2.405,
+          "ci95_naive": 1.76
+        }
+      }
+    },
+    "G2_n17": {
+      "runbook_reorg-optimizer_reorg:downtime": {
+        "clustered": {
+          "mean": 1.125,
+          "ci95_cluster": 0.463,
+          "clusters": 50,
+          "episodes": 200
+        },
+        "naive": {
+          "mean": 1.125,
+          "ci95_naive": 0.432
+        }
+      },
+      "hsm-optimizer_reorg:downtime": {
+        "clustered": {
+          "mean": 0.955,
+          "ci95_cluster": 0.437,
+          "clusters": 50,
+          "episodes": 200
+        },
+        "naive": {
+          "mean": 0.955,
+          "ci95_naive": 0.426
+        }
+      }
+    },
+    "G2_n50": {
+      "runbook_reorg-optimizer_reorg:downtime": {
+        "clustered": {
+          "mean": 3.51,
+          "ci95_cluster": 1.129,
+          "clusters": 50,
+          "episodes": 200
+        },
+        "naive": {
+          "mean": 3.51,
+          "ci95_naive": 1.164
+        }
+      },
+      "hsm-optimizer_reorg:downtime": {
+        "clustered": {
+          "mean": -2.275,
+          "ci95_cluster": 1.88,
+          "clusters": 50,
+          "episodes": 200
+        },
+        "naive": {
+          "mean": -2.275,
+          "ci95_naive": 1.837
+        }
+      }
+    }
+  }
+}

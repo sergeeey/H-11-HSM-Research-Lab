@@ -1,0 +1,108 @@
+{
+  "reference_n17": {
+    "S1": {
+      "f": 1,
+      "subsets": 17,
+      "exact": true,
+      "S": 1.0
+    },
+    "S2": {
+      "f": 2,
+      "subsets": 136,
+      "exact": true,
+      "S": 1.0
+    },
+    "S3": {
+      "f": 3,
+      "subsets": 680,
+      "exact": true,
+      "S": 1.0
+    }
+  },
+  "candidate_B_n17": {
+    "S1": {
+      "f": 1,
+      "subsets": 17,
+      "exact": true,
+      "S": 1.0
+    },
+    "S2": {
+      "f": 2,
+      "subsets": 136,
+      "exact": true,
+      "S": 1.0
+    },
+    "S3": {
+      "f": 3,
+      "subsets": 680,
+      "exact": true,
+      "S": 1.0
+    }
+  },
+  "G2_n50_base": {
+    "S1": {
+      "f": 1,
+      "subsets": 50,
+      "exact": true,
+      "S": 1.0
+    },
+    "S2": {
+      "f": 2,
+      "subsets": 1225,
+      "exact": true,
+      "S": 1.0
+    },
+    "S3": {
+      "f": 3,
+      "subsets": 19600,
+      "exact": true,
+      "S": 1.0
+    }
+  },
+  "G2_n50_climb_best": {
+    "S1": {
+      "f": 1,
+      "subsets": 50,
+      "exact": true,
+      "S": 1.0
+    },
+    "S2": {
+      "f": 2,
+      "subsets": 1225,
+      "exact": true,
+      "S": 1.0
+    },
+    "S3": {
+      "f": 3,
+      "subsets": 19600,
+      "exact": true,
+      "S": 1.0
+    }
+  },
+  "G2_n50_climb_trace": [
+    {
+      "restart": 0,
+      "S2": 1.0
+    },
+    {
+      "restart": 1,
+      "S2": 1.0
+    },
+    {
+      "restart": 2,
+      "S2": 1.0
+    },
+    {
+      "restart": 3,
+      "S2": 1.0
+    },
+    {
+      "restart": 4,
+      "S2": 1.0
+    },
+    {
+      "restart": 5,
+      "S2": 1.0
+    }
+  ]
+}

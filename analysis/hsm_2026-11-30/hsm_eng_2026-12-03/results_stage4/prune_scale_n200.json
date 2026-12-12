@@ -1,0 +1,19 @@
+{
+  "label": "STAGE 4 scale check; full candidate set k = all; NOT confirmatory (feasibility horizon 60)",
+  "result": {
+    "n": 200,
+    "episodes": 30,
+    "horizon": 60,
+    "decisions": 1800,
+    "first_action_differs_frac": 0.7056,
+    "lost_reference_action_frac": 0.7017,
+    "downtime_pruned_minus_ref_mean": -0.2,
+    "downtime_pruned_minus_ref_ci95_naive": 0.331,
+    "episode_seconds_ref_median": 6.753,
+    "episode_seconds_pruned_median": 0.248,
+    "decision_seconds_ref_total": 649.88,
+    "decision_seconds_pruned_total": 208.17,
+    "peak_mem_mb_one_episode": 0.1,
+    "wall_seconds_total": 1082.6
+  }
+}

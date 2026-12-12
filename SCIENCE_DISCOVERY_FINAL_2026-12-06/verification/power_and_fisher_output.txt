@@ -1,0 +1,29 @@
+== 1. Exact Fisher two-sided p (n = 2 and n = 4 per arm)
+[[2,0],[0,2]] (both successes vs both failures) p = 0.3333
+[[2,0],[1,1]] (as in RESULTS_v3 4a)          p = 1.0000
+[[0,4],[1,3]] (T2c strict: F 0/4 vs N 1/4)   p = 1.0000
+[[0,4],[0,4]] (no difference)                 p = 1.0000
+[[4,0],[0,4]] (complete separation, n=4)      p = 0.0286
+
+== 2. MDE, two independent arms, baseline 0.5, alpha 0.05 two-sided, power 0.8
+n per arm =   2: MDE (absolute) = undetectable (no effect inside the range)
+n per arm =   3: MDE (absolute) = undetectable (no effect inside the range)
+n per arm =   4: MDE (absolute) = undetectable (no effect inside the range)
+n per arm =   8: MDE (absolute) = undetectable (no effect inside the range)
+n per arm =  20: MDE (absolute) = 0.395
+n per arm =  50: MDE (absolute) = 0.267
+reference: n required for 50% -> 20% = 38.5 (protocol table: 39)
+
+== 3. Reference detector (calibration_v21_R1, calibration_T2c_R1)
+T2 contrast p_in .12 / p_out .03 (R1): power 0.95 (SE 0.034), FPR 0.07 (SE 0.040), N_graphs=40
+T2c contrast p_in .11 / p_out .0325: power 0.75 (SE 0.068), FPR 0.12 (SE 0.051), N_graphs=40
+T2c FPR: 5/40 null graphs flagged; one-sided exact P(X>=5 | p=0.05) = 0.0480
+T2 R1 FPR: 3/40 flagged; P(X>=3 | p=0.05) = 0.3233
+
+== 4. T5-R1 endpoint 3 under the stated noise (sd 0.02 relative, tolerance 5%)
+P(|obs/true - 1| <= 5%) for one measurement = 0.9876
+P(all three held-out points within 5%) = 0.9632
+
+== 5. T5-R1 residual chi-square (Sigma z^2, z = (obs/true - 1)/0.02)
+r2: Sigma z^2 = 4.1, n = 8, P(chi2_8 >= 4.1) = 0.8480
+r1: Sigma z^2 = 22.1, n = 9, P(chi2_9 >= 22.1) = 0.0086

@@ -1,0 +1,15 @@
+{
+  "label": "EXPLORATORY (not confirmatory)",
+  "seeds": [
+    8001,
+    8401
+  ],
+  "n_instances": 400,
+  "gap_greedy_unblock_mean": 0.5325,
+  "frac_greedy_unblock_suboptimal": 0.1225,
+  "frac_greedy_runbook_suboptimal": 0.1575,
+  "frac_greedy_mech_suboptimal": 0.13,
+  "frac_prune_changes_opt": 0.0,
+  "instances_with_pruned_open": 206,
+  "counterexamples": []
+}

@@ -1,0 +1,4032 @@
+{
+  "family": "G1",
+  "n": 50,
+  "diffs": {
+    "runbook_reorg-optimizer_reorg:downtime": {
+      "mean": 3.215,
+      "ci95": 1.212
+    },
+    "runbook_reorg-optimizer_reorg:data_loss": {
+      "mean": -0.04,
+      "ci95": 0.676
+    },
+    "runbook_reorg-optimizer_reorg:cost": {
+      "mean": -0.315,
+      "ci95": 0.263
+    },
+    "hsm-optimizer_reorg:downtime": {
+      "mean": -2.405,
+      "ci95": 1.76
+    },
+    "hsm-optimizer_reorg:data_loss": {
+      "mean": 0.305,
+      "ci95": 0.668
+    },
+    "hsm-optimizer_reorg:cost": {
+      "mean": -0.065,
+      "ci95": 0.289
+    }
+  },
+  "rows": [
+    {
+      "episode": 6001,
+      "topo_seed": 5001,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 38.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 38.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 38.0
+      }
+    },
+    {
+      "episode": 6002,
+      "topo_seed": 5002,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 17,
+        "data_loss": 15,
+        "cost": 68.0
+      },
+      "optimizer_reorg": {
+        "downtime": 5,
+        "data_loss": 15,
+        "cost": 69.0
+      },
+      "hsm": {
+        "downtime": 17,
+        "data_loss": 15,
+        "cost": 68.0
+      }
+    },
+    {
+      "episode": 6003,
+      "topo_seed": 5003,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 11,
+        "data_loss": 17,
+        "cost": 54.0
+      },
+      "optimizer_reorg": {
+        "downtime": 2,
+        "data_loss": 3,
+        "cost": 53.0
+      },
+      "hsm": {
+        "downtime": 11,
+        "data_loss": 17,
+        "cost": 54.0
+      }
+    },
+    {
+      "episode": 6004,
+      "topo_seed": 5004,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 29.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 29.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 29.0
+      }
+    },
+    {
+      "episode": 6005,
+      "topo_seed": 5005,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 52.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 51.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 52.0
+      }
+    },
+    {
+      "episode": 6006,
+      "topo_seed": 5006,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 14,
+        "cost": 38.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 14,
+        "cost": 38.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 14,
+        "cost": 38.0
+      }
+    },
+    {
+      "episode": 6007,
+      "topo_seed": 5007,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 47.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 47.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 47.0
+      }
+    },
+    {
+      "episode": 6008,
+      "topo_seed": 5008,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 8,
+        "data_loss": 0,
+        "cost": 53.0
+      },
+      "optimizer_reorg": {
+        "downtime": 4,
+        "data_loss": 0,
+        "cost": 53.0
+      },
+      "hsm": {
+        "downtime": 8,
+        "data_loss": 0,
+        "cost": 53.0
+      }
+    },
+    {
+      "episode": 6009,
+      "topo_seed": 5009,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 18,
+        "data_loss": 0,
+        "cost": 75.0
+      },
+      "optimizer_reorg": {
+        "downtime": 2,
+        "data_loss": 0,
+        "cost": 75.0
+      },
+      "hsm": {
+        "downtime": 18,
+        "data_loss": 0,
+        "cost": 75.0
+      }
+    },
+    {
+      "episode": 6010,
+      "topo_seed": 5010,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 24.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 24.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 24.0
+      }
+    },
+    {
+      "episode": 6011,
+      "topo_seed": 5011,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 43.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 43.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 43.0
+      }
+    },
+    {
+      "episode": 6012,
+      "topo_seed": 5012,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 8,
+        "data_loss": 0,
+        "cost": 68.0
+      },
+      "optimizer_reorg": {
+        "downtime": 5,
+        "data_loss": 0,
+        "cost": 68.0
+      },
+      "hsm": {
+        "downtime": 8,
+        "data_loss": 0,
+        "cost": 68.0
+      }
+    },
+    {
+      "episode": 6013,
+      "topo_seed": 5013,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 34.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 34.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 34.0
+      }
+    },
+    {
+      "episode": 6014,
+      "topo_seed": 5014,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 35.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 35.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 35.0
+      }
+    },
+    {
+      "episode": 6015,
+      "topo_seed": 5015,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 53.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 53.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 53.0
+      }
+    },
+    {
+      "episode": 6016,
+      "topo_seed": 5016,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 48.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 48.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 48.0
+      }
+    },
+    {
+      "episode": 6017,
+      "topo_seed": 5017,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 26.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 26.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 26.0
+      }
+    },
+    {
+      "episode": 6018,
+      "topo_seed": 5018,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 47.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 48.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 47.0
+      }
+    },
+    {
+      "episode": 6019,
+      "topo_seed": 5019,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 34.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 34.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 34.0
+      }
+    },
+    {
+      "episode": 6020,
+      "topo_seed": 5020,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 35.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 35.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 35.0
+      }
+    },
+    {
+      "episode": 6021,
+      "topo_seed": 5021,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 40.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 40.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 40.0
+      }
+    },
+    {
+      "episode": 6022,
+      "topo_seed": 5022,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 12,
+        "data_loss": 0,
+        "cost": 73.0
+      },
+      "optimizer_reorg": {
+        "downtime": 9,
+        "data_loss": 0,
+        "cost": 75.0
+      },
+      "hsm": {
+        "downtime": 12,
+        "data_loss": 0,
+        "cost": 74.0
+      }
+    },
+    {
+      "episode": 6023,
+      "topo_seed": 5023,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 39.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 39.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 39.0
+      }
+    },
+    {
+      "episode": 6024,
+      "topo_seed": 5024,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 13,
+        "data_loss": 0,
+        "cost": 54.0
+      },
+      "optimizer_reorg": {
+        "downtime": 4,
+        "data_loss": 0,
+        "cost": 61.0
+      },
+      "hsm": {
+        "downtime": 13,
+        "data_loss": 0,
+        "cost": 54.0
+      }
+    },
+    {
+      "episode": 6025,
+      "topo_seed": 5025,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 36.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 36.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 36.0
+      }
+    },
+    {
+      "episode": 6026,
+      "topo_seed": 5026,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 32.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 32.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 32.0
+      }
+    },
+    {
+      "episode": 6027,
+      "topo_seed": 5027,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 18,
+        "data_loss": 18,
+        "cost": 78.0
+      },
+      "optimizer_reorg": {
+        "downtime": 14,
+        "data_loss": 27,
+        "cost": 87.0
+      },
+      "hsm": {
+        "downtime": 18,
+        "data_loss": 18,
+        "cost": 79.0
+      }
+    },
+    {
+      "episode": 6028,
+      "topo_seed": 5028,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 2,
+        "data_loss": 0,
+        "cost": 69.0
+      },
+      "optimizer_reorg": {
+        "downtime": 2,
+        "data_loss": 0,
+        "cost": 70.0
+      },
+      "hsm": {
+        "downtime": 2,
+        "data_loss": 0,
+        "cost": 69.0
+      }
+    },
+    {
+      "episode": 6029,
+      "topo_seed": 5029,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 43.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 43.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 43.0
+      }
+    },
+    {
+      "episode": 6030,
+      "topo_seed": 5030,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 21,
+        "data_loss": 0,
+        "cost": 53.0
+      },
+      "optimizer_reorg": {
+        "downtime": 12,
+        "data_loss": 0,
+        "cost": 49.0
+      },
+      "hsm": {
+        "downtime": 19,
+        "data_loss": 0,
+        "cost": 54.0
+      }
+    },
+    {
+      "episode": 6031,
+      "topo_seed": 5031,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 23,
+        "data_loss": 19,
+        "cost": 93.0
+      },
+      "optimizer_reorg": {
+        "downtime": 6,
+        "data_loss": 37,
+        "cost": 94.0
+      },
+      "hsm": {
+        "downtime": 34,
+        "data_loss": 41,
+        "cost": 95.0
+      }
+    },
+    {
+      "episode": 6032,
+      "topo_seed": 5032,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 10,
+        "data_loss": 0,
+        "cost": 65.0
+      },
+      "optimizer_reorg": {
+        "downtime": 3,
+        "data_loss": 0,
+        "cost": 65.0
+      },
+      "hsm": {
+        "downtime": 10,
+        "data_loss": 0,
+        "cost": 65.0
+      }
+    },
+    {
+      "episode": 6033,
+      "topo_seed": 5033,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 8,
+        "data_loss": 0,
+        "cost": 78.0
+      },
+      "optimizer_reorg": {
+        "downtime": 14,
+        "data_loss": 0,
+        "cost": 80.0
+      },
+      "hsm": {
+        "downtime": 8,
+        "data_loss": 0,
+        "cost": 78.0
+      }
+    },
+    {
+      "episode": 6034,
+      "topo_seed": 5034,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 13,
+        "data_loss": 11,
+        "cost": 62.0
+      },
+      "optimizer_reorg": {
+        "downtime": 8,
+        "data_loss": 11,
+        "cost": 62.0
+      },
+      "hsm": {
+        "downtime": 13,
+        "data_loss": 11,
+        "cost": 62.0
+      }
+    },
+    {
+      "episode": 6035,
+      "topo_seed": 5035,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 38.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 38.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 38.0
+      }
+    },
+    {
+      "episode": 6036,
+      "topo_seed": 5036,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 62,
+        "data_loss": 0,
+        "cost": 62.0
+      },
+      "optimizer_reorg": {
+        "downtime": 58,
+        "data_loss": 0,
+        "cost": 62.0
+      },
+      "hsm": {
+        "downtime": 12,
+        "data_loss": 0,
+        "cost": 62.0
+      }
+    },
+    {
+      "episode": 6037,
+      "topo_seed": 5037,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 7,
+        "data_loss": 4,
+        "cost": 59.0
+      },
+      "optimizer_reorg": {
+        "downtime": 4,
+        "data_loss": 10,
+        "cost": 57.0
+      },
+      "hsm": {
+        "downtime": 11,
+        "data_loss": 0,
+        "cost": 59.0
+      }
+    },
+    {
+      "episode": 6038,
+      "topo_seed": 5038,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 37.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 37.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 37.0
+      }
+    },
+    {
+      "episode": 6039,
+      "topo_seed": 5039,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 9,
+        "data_loss": 0,
+        "cost": 42.0
+      },
+      "optimizer_reorg": {
+        "downtime": 3,
+        "data_loss": 0,
+        "cost": 42.0
+      },
+      "hsm": {
+        "downtime": 9,
+        "data_loss": 0,
+        "cost": 42.0
+      }
+    },
+    {
+      "episode": 6040,
+      "topo_seed": 5040,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 41.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 41.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 41.0
+      }
+    },
+    {
+      "episode": 6041,
+      "topo_seed": 5041,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 13,
+        "data_loss": 0,
+        "cost": 73.0
+      },
+      "optimizer_reorg": {
+        "downtime": 6,
+        "data_loss": 0,
+        "cost": 76.0
+      },
+      "hsm": {
+        "downtime": 13,
+        "data_loss": 0,
+        "cost": 74.0
+      }
+    },
+    {
+      "episode": 6042,
+      "topo_seed": 5042,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 28.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 28.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 28.0
+      }
+    },
+    {
+      "episode": 6043,
+      "topo_seed": 5043,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 39.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 39.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 39.0
+      }
+    },
+    {
+      "episode": 6044,
+      "topo_seed": 5044,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 33.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 33.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 33.0
+      }
+    },
+    {
+      "episode": 6045,
+      "topo_seed": 5045,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 41.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 41.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 41.0
+      }
+    },
+    {
+      "episode": 6046,
+      "topo_seed": 5046,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 16,
+        "data_loss": 0,
+        "cost": 35.0
+      },
+      "optimizer_reorg": {
+        "downtime": 10,
+        "data_loss": 0,
+        "cost": 35.0
+      },
+      "hsm": {
+        "downtime": 16,
+        "data_loss": 0,
+        "cost": 35.0
+      }
+    },
+    {
+      "episode": 6047,
+      "topo_seed": 5047,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 34,
+        "data_loss": 0,
+        "cost": 101.0
+      },
+      "optimizer_reorg": {
+        "downtime": 14,
+        "data_loss": 0,
+        "cost": 104.0
+      },
+      "hsm": {
+        "downtime": 34,
+        "data_loss": 0,
+        "cost": 101.0
+      }
+    },
+    {
+      "episode": 6048,
+      "topo_seed": 5048,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 12,
+        "data_loss": 0,
+        "cost": 78.0
+      },
+      "optimizer_reorg": {
+        "downtime": 7,
+        "data_loss": 0,
+        "cost": 76.0
+      },
+      "hsm": {
+        "downtime": 12,
+        "data_loss": 0,
+        "cost": 78.0
+      }
+    },
+    {
+      "episode": 6049,
+      "topo_seed": 5049,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 36.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 36.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 36.0
+      }
+    },
+    {
+      "episode": 6050,
+      "topo_seed": 5050,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 42.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 42.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 42.0
+      }
+    },
+    {
+      "episode": 6051,
+      "topo_seed": 5001,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 2,
+        "data_loss": 14,
+        "cost": 65.0
+      },
+      "optimizer_reorg": {
+        "downtime": 2,
+        "data_loss": 14,
+        "cost": 64.0
+      },
+      "hsm": {
+        "downtime": 2,
+        "data_loss": 14,
+        "cost": 65.0
+      }
+    },
+    {
+      "episode": 6052,
+      "topo_seed": 5002,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 29.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 29.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 29.0
+      }
+    },
+    {
+      "episode": 6053,
+      "topo_seed": 5003,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 64,
+        "data_loss": 0,
+        "cost": 72.0
+      },
+      "optimizer_reorg": {
+        "downtime": 47,
+        "data_loss": 0,
+        "cost": 72.0
+      },
+      "hsm": {
+        "downtime": 18,
+        "data_loss": 0,
+        "cost": 71.0
+      }
+    },
+    {
+      "episode": 6054,
+      "topo_seed": 5004,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 39.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 8,
+        "cost": 41.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 39.0
+      }
+    },
+    {
+      "episode": 6055,
+      "topo_seed": 5005,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 80,
+        "data_loss": 0,
+        "cost": 72.0
+      },
+      "optimizer_reorg": {
+        "downtime": 26,
+        "data_loss": 0,
+        "cost": 74.0
+      },
+      "hsm": {
+        "downtime": 12,
+        "data_loss": 0,
+        "cost": 73.0
+      }
+    },
+    {
+      "episode": 6056,
+      "topo_seed": 5006,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 41.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 41.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 41.0
+      }
+    },
+    {
+      "episode": 6057,
+      "topo_seed": 5007,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 80,
+        "data_loss": 16,
+        "cost": 58.0
+      },
+      "optimizer_reorg": {
+        "downtime": 77,
+        "data_loss": 29,
+        "cost": 63.0
+      },
+      "hsm": {
+        "downtime": 36,
+        "data_loss": 27,
+        "cost": 67.0
+      }
+    },
+    {
+      "episode": 6058,
+      "topo_seed": 5008,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 4,
+        "data_loss": 0,
+        "cost": 34.0
+      },
+      "optimizer_reorg": {
+        "downtime": 4,
+        "data_loss": 0,
+        "cost": 34.0
+      },
+      "hsm": {
+        "downtime": 4,
+        "data_loss": 0,
+        "cost": 34.0
+      }
+    },
+    {
+      "episode": 6059,
+      "topo_seed": 5009,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 8,
+        "data_loss": 0,
+        "cost": 43.0
+      },
+      "optimizer_reorg": {
+        "downtime": 8,
+        "data_loss": 0,
+        "cost": 43.0
+      },
+      "hsm": {
+        "downtime": 8,
+        "data_loss": 0,
+        "cost": 43.0
+      }
+    },
+    {
+      "episode": 6060,
+      "topo_seed": 5010,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 1,
+        "data_loss": 0,
+        "cost": 39.0
+      },
+      "optimizer_reorg": {
+        "downtime": 1,
+        "data_loss": 0,
+        "cost": 39.0
+      },
+      "hsm": {
+        "downtime": 1,
+        "data_loss": 0,
+        "cost": 39.0
+      }
+    },
+    {
+      "episode": 6061,
+      "topo_seed": 5011,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 38.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 36.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 38.0
+      }
+    },
+    {
+      "episode": 6062,
+      "topo_seed": 5012,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 43.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 43.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 43.0
+      }
+    },
+    {
+      "episode": 6063,
+      "topo_seed": 5013,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 52.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 52.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 52.0
+      }
+    },
+    {
+      "episode": 6064,
+      "topo_seed": 5014,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 38.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 5,
+        "cost": 38.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 38.0
+      }
+    },
+    {
+      "episode": 6065,
+      "topo_seed": 5015,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 11,
+        "data_loss": 15,
+        "cost": 61.0
+      },
+      "optimizer_reorg": {
+        "downtime": 5,
+        "data_loss": 15,
+        "cost": 61.0
+      },
+      "hsm": {
+        "downtime": 11,
+        "data_loss": 15,
+        "cost": 61.0
+      }
+    },
+    {
+      "episode": 6066,
+      "topo_seed": 5016,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 32.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 32.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 32.0
+      }
+    },
+    {
+      "episode": 6067,
+      "topo_seed": 5017,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 47.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 47.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 47.0
+      }
+    },
+    {
+      "episode": 6068,
+      "topo_seed": 5018,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 67,
+        "data_loss": 26,
+        "cost": 75.0
+      },
+      "optimizer_reorg": {
+        "downtime": 61,
+        "data_loss": 45,
+        "cost": 77.0
+      },
+      "hsm": {
+        "downtime": 38,
+        "data_loss": 47,
+        "cost": 76.0
+      }
+    },
+    {
+      "episode": 6069,
+      "topo_seed": 5019,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 25,
+        "data_loss": 0,
+        "cost": 67.0
+      },
+      "optimizer_reorg": {
+        "downtime": 25,
+        "data_loss": 0,
+        "cost": 64.0
+      },
+      "hsm": {
+        "downtime": 4,
+        "data_loss": 0,
+        "cost": 68.0
+      }
+    },
+    {
+      "episode": 6070,
+      "topo_seed": 5020,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 41.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 41.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 41.0
+      }
+    },
+    {
+      "episode": 6071,
+      "topo_seed": 5021,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 19.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 19.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 19.0
+      }
+    },
+    {
+      "episode": 6072,
+      "topo_seed": 5022,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 10,
+        "data_loss": 0,
+        "cost": 40.0
+      },
+      "optimizer_reorg": {
+        "downtime": 8,
+        "data_loss": 0,
+        "cost": 39.0
+      },
+      "hsm": {
+        "downtime": 10,
+        "data_loss": 0,
+        "cost": 40.0
+      }
+    },
+    {
+      "episode": 6073,
+      "topo_seed": 5023,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 12,
+        "data_loss": 0,
+        "cost": 50.0
+      },
+      "optimizer_reorg": {
+        "downtime": 4,
+        "data_loss": 0,
+        "cost": 51.0
+      },
+      "hsm": {
+        "downtime": 12,
+        "data_loss": 0,
+        "cost": 50.0
+      }
+    },
+    {
+      "episode": 6074,
+      "topo_seed": 5024,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 12,
+        "cost": 42.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 12,
+        "cost": 42.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 12,
+        "cost": 42.0
+      }
+    },
+    {
+      "episode": 6075,
+      "topo_seed": 5025,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 84,
+        "data_loss": 37,
+        "cost": 83.0
+      },
+      "optimizer_reorg": {
+        "downtime": 84,
+        "data_loss": 37,
+        "cost": 82.0
+      },
+      "hsm": {
+        "downtime": 38,
+        "data_loss": 22,
+        "cost": 85.0
+      }
+    },
+    {
+      "episode": 6076,
+      "topo_seed": 5026,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 34,
+        "data_loss": 0,
+        "cost": 92.0
+      },
+      "optimizer_reorg": {
+        "downtime": 21,
+        "data_loss": 0,
+        "cost": 97.0
+      },
+      "hsm": {
+        "downtime": 20,
+        "data_loss": 0,
+        "cost": 93.0
+      }
+    },
+    {
+      "episode": 6077,
+      "topo_seed": 5027,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 39.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 39.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 39.0
+      }
+    },
+    {
+      "episode": 6078,
+      "topo_seed": 5028,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 29.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 29.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 29.0
+      }
+    },
+    {
+      "episode": 6079,
+      "topo_seed": 5029,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 59,
+        "data_loss": 15,
+        "cost": 66.0
+      },
+      "optimizer_reorg": {
+        "downtime": 55,
+        "data_loss": 17,
+        "cost": 67.0
+      },
+      "hsm": {
+        "downtime": 27,
+        "data_loss": 23,
+        "cost": 67.0
+      }
+    },
+    {
+      "episode": 6080,
+      "topo_seed": 5030,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 56,
+        "data_loss": 23,
+        "cost": 84.0
+      },
+      "optimizer_reorg": {
+        "downtime": 55,
+        "data_loss": 23,
+        "cost": 84.0
+      },
+      "hsm": {
+        "downtime": 23,
+        "data_loss": 22,
+        "cost": 84.0
+      }
+    },
+    {
+      "episode": 6081,
+      "topo_seed": 5031,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 33.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 33.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 33.0
+      }
+    },
+    {
+      "episode": 6082,
+      "topo_seed": 5032,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 36.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 36.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 36.0
+      }
+    },
+    {
+      "episode": 6083,
+      "topo_seed": 5033,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 32.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 32.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 32.0
+      }
+    },
+    {
+      "episode": 6084,
+      "topo_seed": 5034,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 29,
+        "data_loss": 0,
+        "cost": 70.0
+      },
+      "optimizer_reorg": {
+        "downtime": 28,
+        "data_loss": 0,
+        "cost": 70.0
+      },
+      "hsm": {
+        "downtime": 8,
+        "data_loss": 0,
+        "cost": 70.0
+      }
+    },
+    {
+      "episode": 6085,
+      "topo_seed": 5035,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 24,
+        "data_loss": 11,
+        "cost": 66.0
+      },
+      "optimizer_reorg": {
+        "downtime": 14,
+        "data_loss": 11,
+        "cost": 66.0
+      },
+      "hsm": {
+        "downtime": 24,
+        "data_loss": 11,
+        "cost": 64.0
+      }
+    },
+    {
+      "episode": 6086,
+      "topo_seed": 5036,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 10,
+        "data_loss": 16,
+        "cost": 63.0
+      },
+      "optimizer_reorg": {
+        "downtime": 10,
+        "data_loss": 19,
+        "cost": 61.0
+      },
+      "hsm": {
+        "downtime": 10,
+        "data_loss": 16,
+        "cost": 63.0
+      }
+    },
+    {
+      "episode": 6087,
+      "topo_seed": 5037,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 36.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 36.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 36.0
+      }
+    },
+    {
+      "episode": 6088,
+      "topo_seed": 5038,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 35.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 35.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 35.0
+      }
+    },
+    {
+      "episode": 6089,
+      "topo_seed": 5039,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 14,
+        "data_loss": 0,
+        "cost": 64.0
+      },
+      "optimizer_reorg": {
+        "downtime": 4,
+        "data_loss": 1,
+        "cost": 67.0
+      },
+      "hsm": {
+        "downtime": 14,
+        "data_loss": 0,
+        "cost": 64.0
+      }
+    },
+    {
+      "episode": 6090,
+      "topo_seed": 5040,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 18,
+        "data_loss": 0,
+        "cost": 68.0
+      },
+      "optimizer_reorg": {
+        "downtime": 12,
+        "data_loss": 0,
+        "cost": 68.0
+      },
+      "hsm": {
+        "downtime": 7,
+        "data_loss": 0,
+        "cost": 68.0
+      }
+    },
+    {
+      "episode": 6091,
+      "topo_seed": 5041,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 19,
+        "data_loss": 7,
+        "cost": 87.0
+      },
+      "optimizer_reorg": {
+        "downtime": 4,
+        "data_loss": 7,
+        "cost": 87.0
+      },
+      "hsm": {
+        "downtime": 19,
+        "data_loss": 7,
+        "cost": 87.0
+      }
+    },
+    {
+      "episode": 6092,
+      "topo_seed": 5042,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 35.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 35.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 35.0
+      }
+    },
+    {
+      "episode": 6093,
+      "topo_seed": 5043,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 36.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 36.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 36.0
+      }
+    },
+    {
+      "episode": 6094,
+      "topo_seed": 5044,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 26.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 26.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 26.0
+      }
+    },
+    {
+      "episode": 6095,
+      "topo_seed": 5045,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 26.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 26.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 26.0
+      }
+    },
+    {
+      "episode": 6096,
+      "topo_seed": 5046,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 43.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 43.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 43.0
+      }
+    },
+    {
+      "episode": 6097,
+      "topo_seed": 5047,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 35.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 35.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 35.0
+      }
+    },
+    {
+      "episode": 6098,
+      "topo_seed": 5048,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 3,
+        "cost": 58.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 3,
+        "cost": 58.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 2,
+        "cost": 59.0
+      }
+    },
+    {
+      "episode": 6099,
+      "topo_seed": 5049,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 38.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 38.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 38.0
+      }
+    },
+    {
+      "episode": 6100,
+      "topo_seed": 5050,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 40.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 40.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 40.0
+      }
+    },
+    {
+      "episode": 6101,
+      "topo_seed": 5001,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 45.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 45.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 45.0
+      }
+    },
+    {
+      "episode": 6102,
+      "topo_seed": 5002,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 30,
+        "data_loss": 0,
+        "cost": 61.0
+      },
+      "optimizer_reorg": {
+        "downtime": 9,
+        "data_loss": 0,
+        "cost": 62.0
+      },
+      "hsm": {
+        "downtime": 10,
+        "data_loss": 0,
+        "cost": 61.0
+      }
+    },
+    {
+      "episode": 6103,
+      "topo_seed": 5003,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 69,
+        "data_loss": 29,
+        "cost": 79.0
+      },
+      "optimizer_reorg": {
+        "downtime": 67,
+        "data_loss": 29,
+        "cost": 79.0
+      },
+      "hsm": {
+        "downtime": 12,
+        "data_loss": 27,
+        "cost": 81.0
+      }
+    },
+    {
+      "episode": 6104,
+      "topo_seed": 5004,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 18,
+        "data_loss": 17,
+        "cost": 67.0
+      },
+      "optimizer_reorg": {
+        "downtime": 18,
+        "data_loss": 17,
+        "cost": 67.0
+      },
+      "hsm": {
+        "downtime": 18,
+        "data_loss": 17,
+        "cost": 63.0
+      }
+    },
+    {
+      "episode": 6105,
+      "topo_seed": 5005,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 45.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 45.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 45.0
+      }
+    },
+    {
+      "episode": 6106,
+      "topo_seed": 5006,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 16,
+        "data_loss": 11,
+        "cost": 95.0
+      },
+      "optimizer_reorg": {
+        "downtime": 17,
+        "data_loss": 11,
+        "cost": 85.0
+      },
+      "hsm": {
+        "downtime": 16,
+        "data_loss": 11,
+        "cost": 95.0
+      }
+    },
+    {
+      "episode": 6107,
+      "topo_seed": 5007,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 69,
+        "data_loss": 46,
+        "cost": 73.0
+      },
+      "optimizer_reorg": {
+        "downtime": 53,
+        "data_loss": 29,
+        "cost": 75.0
+      },
+      "hsm": {
+        "downtime": 28,
+        "data_loss": 37,
+        "cost": 78.0
+      }
+    },
+    {
+      "episode": 6108,
+      "topo_seed": 5008,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 33.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 33.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 33.0
+      }
+    },
+    {
+      "episode": 6109,
+      "topo_seed": 5009,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 13,
+        "data_loss": 0,
+        "cost": 63.0
+      },
+      "optimizer_reorg": {
+        "downtime": 5,
+        "data_loss": 0,
+        "cost": 65.0
+      },
+      "hsm": {
+        "downtime": 13,
+        "data_loss": 0,
+        "cost": 63.0
+      }
+    },
+    {
+      "episode": 6110,
+      "topo_seed": 5010,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 14,
+        "data_loss": 7,
+        "cost": 90.0
+      },
+      "optimizer_reorg": {
+        "downtime": 14,
+        "data_loss": 7,
+        "cost": 91.0
+      },
+      "hsm": {
+        "downtime": 14,
+        "data_loss": 7,
+        "cost": 90.0
+      }
+    },
+    {
+      "episode": 6111,
+      "topo_seed": 5011,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 53.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 53.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 53.0
+      }
+    },
+    {
+      "episode": 6112,
+      "topo_seed": 5012,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 31.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 31.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 31.0
+      }
+    },
+    {
+      "episode": 6113,
+      "topo_seed": 5013,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 57.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 57.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 57.0
+      }
+    },
+    {
+      "episode": 6114,
+      "topo_seed": 5014,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 43.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 43.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 43.0
+      }
+    },
+    {
+      "episode": 6115,
+      "topo_seed": 5015,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 38.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 38.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 38.0
+      }
+    },
+    {
+      "episode": 6116,
+      "topo_seed": 5016,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 42.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 42.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 42.0
+      }
+    },
+    {
+      "episode": 6117,
+      "topo_seed": 5017,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 28,
+        "data_loss": 0,
+        "cost": 69.0
+      },
+      "optimizer_reorg": {
+        "downtime": 14,
+        "data_loss": 17,
+        "cost": 70.0
+      },
+      "hsm": {
+        "downtime": 34,
+        "data_loss": 17,
+        "cost": 70.0
+      }
+    },
+    {
+      "episode": 6118,
+      "topo_seed": 5018,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 43.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 43.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 43.0
+      }
+    },
+    {
+      "episode": 6119,
+      "topo_seed": 5019,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 39.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 39.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 39.0
+      }
+    },
+    {
+      "episode": 6120,
+      "topo_seed": 5020,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 16,
+        "cost": 31.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 16,
+        "cost": 31.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 16,
+        "cost": 31.0
+      }
+    },
+    {
+      "episode": 6121,
+      "topo_seed": 5021,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 19,
+        "cost": 38.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 19,
+        "cost": 38.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 19,
+        "cost": 38.0
+      }
+    },
+    {
+      "episode": 6122,
+      "topo_seed": 5022,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 27.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 27.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 27.0
+      }
+    },
+    {
+      "episode": 6123,
+      "topo_seed": 5023,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 34,
+        "data_loss": 9,
+        "cost": 69.0
+      },
+      "optimizer_reorg": {
+        "downtime": 34,
+        "data_loss": 0,
+        "cost": 67.0
+      },
+      "hsm": {
+        "downtime": 9,
+        "data_loss": 8,
+        "cost": 72.0
+      }
+    },
+    {
+      "episode": 6124,
+      "topo_seed": 5024,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 39.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 39.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 39.0
+      }
+    },
+    {
+      "episode": 6125,
+      "topo_seed": 5025,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 32,
+        "data_loss": 0,
+        "cost": 70.0
+      },
+      "optimizer_reorg": {
+        "downtime": 31,
+        "data_loss": 0,
+        "cost": 68.0
+      },
+      "hsm": {
+        "downtime": 8,
+        "data_loss": 0,
+        "cost": 70.0
+      }
+    },
+    {
+      "episode": 6126,
+      "topo_seed": 5026,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 61,
+        "data_loss": 13,
+        "cost": 73.0
+      },
+      "optimizer_reorg": {
+        "downtime": 52,
+        "data_loss": 26,
+        "cost": 77.0
+      },
+      "hsm": {
+        "downtime": 13,
+        "data_loss": 13,
+        "cost": 75.0
+      }
+    },
+    {
+      "episode": 6127,
+      "topo_seed": 5027,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 23.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 23.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 23.0
+      }
+    },
+    {
+      "episode": 6128,
+      "topo_seed": 5028,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 41.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 41.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 41.0
+      }
+    },
+    {
+      "episode": 6129,
+      "topo_seed": 5029,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 11,
+        "cost": 34.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 11,
+        "cost": 34.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 11,
+        "cost": 34.0
+      }
+    },
+    {
+      "episode": 6130,
+      "topo_seed": 5030,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 8,
+        "data_loss": 15,
+        "cost": 71.0
+      },
+      "optimizer_reorg": {
+        "downtime": 7,
+        "data_loss": 15,
+        "cost": 72.0
+      },
+      "hsm": {
+        "downtime": 8,
+        "data_loss": 15,
+        "cost": 71.0
+      }
+    },
+    {
+      "episode": 6131,
+      "topo_seed": 5031,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 37.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 37.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 37.0
+      }
+    },
+    {
+      "episode": 6132,
+      "topo_seed": 5032,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 35.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 35.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 35.0
+      }
+    },
+    {
+      "episode": 6133,
+      "topo_seed": 5033,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 35.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 35.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 35.0
+      }
+    },
+    {
+      "episode": 6134,
+      "topo_seed": 5034,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 51.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 51.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 51.0
+      }
+    },
+    {
+      "episode": 6135,
+      "topo_seed": 5035,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 40.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 40.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 40.0
+      }
+    },
+    {
+      "episode": 6136,
+      "topo_seed": 5036,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 40.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 40.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 40.0
+      }
+    },
+    {
+      "episode": 6137,
+      "topo_seed": 5037,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 34.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 34.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 34.0
+      }
+    },
+    {
+      "episode": 6138,
+      "topo_seed": 5038,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 11,
+        "data_loss": 0,
+        "cost": 73.0
+      },
+      "optimizer_reorg": {
+        "downtime": 3,
+        "data_loss": 0,
+        "cost": 74.0
+      },
+      "hsm": {
+        "downtime": 11,
+        "data_loss": 0,
+        "cost": 73.0
+      }
+    },
+    {
+      "episode": 6139,
+      "topo_seed": 5039,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 32,
+        "data_loss": 18,
+        "cost": 54.0
+      },
+      "optimizer_reorg": {
+        "downtime": 32,
+        "data_loss": 6,
+        "cost": 54.0
+      },
+      "hsm": {
+        "downtime": 26,
+        "data_loss": 18,
+        "cost": 52.0
+      }
+    },
+    {
+      "episode": 6140,
+      "topo_seed": 5040,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 46.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 46.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 46.0
+      }
+    },
+    {
+      "episode": 6141,
+      "topo_seed": 5041,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 58,
+        "data_loss": 34,
+        "cost": 66.0
+      },
+      "optimizer_reorg": {
+        "downtime": 58,
+        "data_loss": 34,
+        "cost": 66.0
+      },
+      "hsm": {
+        "downtime": 16,
+        "data_loss": 26,
+        "cost": 74.0
+      }
+    },
+    {
+      "episode": 6142,
+      "topo_seed": 5042,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 46.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 46.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 46.0
+      }
+    },
+    {
+      "episode": 6143,
+      "topo_seed": 5043,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 34.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 34.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 34.0
+      }
+    },
+    {
+      "episode": 6144,
+      "topo_seed": 5044,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 6,
+        "data_loss": 0,
+        "cost": 38.0
+      },
+      "optimizer_reorg": {
+        "downtime": 3,
+        "data_loss": 0,
+        "cost": 38.0
+      },
+      "hsm": {
+        "downtime": 6,
+        "data_loss": 0,
+        "cost": 38.0
+      }
+    },
+    {
+      "episode": 6145,
+      "topo_seed": 5045,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 38.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 38.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 38.0
+      }
+    },
+    {
+      "episode": 6146,
+      "topo_seed": 5046,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 25,
+        "data_loss": 10,
+        "cost": 70.0
+      },
+      "optimizer_reorg": {
+        "downtime": 13,
+        "data_loss": 14,
+        "cost": 77.0
+      },
+      "hsm": {
+        "downtime": 25,
+        "data_loss": 10,
+        "cost": 70.0
+      }
+    },
+    {
+      "episode": 6147,
+      "topo_seed": 5047,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 25,
+        "data_loss": 7,
+        "cost": 62.0
+      },
+      "optimizer_reorg": {
+        "downtime": 13,
+        "data_loss": 7,
+        "cost": 59.0
+      },
+      "hsm": {
+        "downtime": 25,
+        "data_loss": 7,
+        "cost": 62.0
+      }
+    },
+    {
+      "episode": 6148,
+      "topo_seed": 5048,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 5,
+        "data_loss": 0,
+        "cost": 65.0
+      },
+      "optimizer_reorg": {
+        "downtime": 3,
+        "data_loss": 0,
+        "cost": 65.0
+      },
+      "hsm": {
+        "downtime": 5,
+        "data_loss": 0,
+        "cost": 65.0
+      }
+    },
+    {
+      "episode": 6149,
+      "topo_seed": 5049,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 17,
+        "data_loss": 0,
+        "cost": 92.0
+      },
+      "optimizer_reorg": {
+        "downtime": 5,
+        "data_loss": 0,
+        "cost": 92.0
+      },
+      "hsm": {
+        "downtime": 23,
+        "data_loss": 0,
+        "cost": 94.0
+      }
+    },
+    {
+      "episode": 6150,
+      "topo_seed": 5050,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 90,
+        "data_loss": 53,
+        "cost": 98.0
+      },
+      "optimizer_reorg": {
+        "downtime": 80,
+        "data_loss": 53,
+        "cost": 98.0
+      },
+      "hsm": {
+        "downtime": 36,
+        "data_loss": 66,
+        "cost": 98.0
+      }
+    },
+    {
+      "episode": 6151,
+      "topo_seed": 5001,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 146,
+        "data_loss": 63,
+        "cost": 109.0
+      },
+      "optimizer_reorg": {
+        "downtime": 59,
+        "data_loss": 58,
+        "cost": 116.0
+      },
+      "hsm": {
+        "downtime": 43,
+        "data_loss": 43,
+        "cost": 113.0
+      }
+    },
+    {
+      "episode": 6152,
+      "topo_seed": 5002,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 31.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 31.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 31.0
+      }
+    },
+    {
+      "episode": 6153,
+      "topo_seed": 5003,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 26.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 26.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 26.0
+      }
+    },
+    {
+      "episode": 6154,
+      "topo_seed": 5004,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 36.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 36.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 36.0
+      }
+    },
+    {
+      "episode": 6155,
+      "topo_seed": 5005,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 29.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 29.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 29.0
+      }
+    },
+    {
+      "episode": 6156,
+      "topo_seed": 5006,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 8,
+        "data_loss": 0,
+        "cost": 60.0
+      },
+      "optimizer_reorg": {
+        "downtime": 7,
+        "data_loss": 0,
+        "cost": 60.0
+      },
+      "hsm": {
+        "downtime": 8,
+        "data_loss": 0,
+        "cost": 60.0
+      }
+    },
+    {
+      "episode": 6157,
+      "topo_seed": 5007,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 38.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 38.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 38.0
+      }
+    },
+    {
+      "episode": 6158,
+      "topo_seed": 5008,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 37.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 37.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 37.0
+      }
+    },
+    {
+      "episode": 6159,
+      "topo_seed": 5009,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 36,
+        "data_loss": 7,
+        "cost": 90.0
+      },
+      "optimizer_reorg": {
+        "downtime": 34,
+        "data_loss": 16,
+        "cost": 98.0
+      },
+      "hsm": {
+        "downtime": 19,
+        "data_loss": 16,
+        "cost": 87.0
+      }
+    },
+    {
+      "episode": 6160,
+      "topo_seed": 5010,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 49.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 49.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 49.0
+      }
+    },
+    {
+      "episode": 6161,
+      "topo_seed": 5011,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 35.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 35.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 35.0
+      }
+    },
+    {
+      "episode": 6162,
+      "topo_seed": 5012,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 55,
+        "data_loss": 4,
+        "cost": 72.0
+      },
+      "optimizer_reorg": {
+        "downtime": 58,
+        "data_loss": 7,
+        "cost": 74.0
+      },
+      "hsm": {
+        "downtime": 10,
+        "data_loss": 4,
+        "cost": 71.0
+      }
+    },
+    {
+      "episode": 6163,
+      "topo_seed": 5013,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 4,
+        "data_loss": 0,
+        "cost": 70.0
+      },
+      "optimizer_reorg": {
+        "downtime": 3,
+        "data_loss": 0,
+        "cost": 70.0
+      },
+      "hsm": {
+        "downtime": 4,
+        "data_loss": 0,
+        "cost": 70.0
+      }
+    },
+    {
+      "episode": 6164,
+      "topo_seed": 5014,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 33.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 33.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 33.0
+      }
+    },
+    {
+      "episode": 6165,
+      "topo_seed": 5015,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 20,
+        "data_loss": 0,
+        "cost": 67.0
+      },
+      "optimizer_reorg": {
+        "downtime": 7,
+        "data_loss": 0,
+        "cost": 65.0
+      },
+      "hsm": {
+        "downtime": 20,
+        "data_loss": 0,
+        "cost": 67.0
+      }
+    },
+    {
+      "episode": 6166,
+      "topo_seed": 5016,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 13,
+        "data_loss": 0,
+        "cost": 53.0
+      },
+      "optimizer_reorg": {
+        "downtime": 6,
+        "data_loss": 0,
+        "cost": 53.0
+      },
+      "hsm": {
+        "downtime": 13,
+        "data_loss": 0,
+        "cost": 53.0
+      }
+    },
+    {
+      "episode": 6167,
+      "topo_seed": 5017,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 73,
+        "data_loss": 36,
+        "cost": 77.0
+      },
+      "optimizer_reorg": {
+        "downtime": 63,
+        "data_loss": 0,
+        "cost": 73.0
+      },
+      "hsm": {
+        "downtime": 15,
+        "data_loss": 36,
+        "cost": 78.0
+      }
+    },
+    {
+      "episode": 6168,
+      "topo_seed": 5018,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 28,
+        "data_loss": 23,
+        "cost": 57.0
+      },
+      "optimizer_reorg": {
+        "downtime": 28,
+        "data_loss": 23,
+        "cost": 57.0
+      },
+      "hsm": {
+        "downtime": 21,
+        "data_loss": 23,
+        "cost": 56.0
+      }
+    },
+    {
+      "episode": 6169,
+      "topo_seed": 5019,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 63,
+        "data_loss": 25,
+        "cost": 78.0
+      },
+      "optimizer_reorg": {
+        "downtime": 57,
+        "data_loss": 22,
+        "cost": 79.0
+      },
+      "hsm": {
+        "downtime": 23,
+        "data_loss": 18,
+        "cost": 82.0
+      }
+    },
+    {
+      "episode": 6170,
+      "topo_seed": 5020,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 1,
+        "data_loss": 0,
+        "cost": 49.0
+      },
+      "optimizer_reorg": {
+        "downtime": 1,
+        "data_loss": 0,
+        "cost": 51.0
+      },
+      "hsm": {
+        "downtime": 1,
+        "data_loss": 0,
+        "cost": 49.0
+      }
+    },
+    {
+      "episode": 6171,
+      "topo_seed": 5021,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 38.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 38.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 38.0
+      }
+    },
+    {
+      "episode": 6172,
+      "topo_seed": 5022,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 8,
+        "data_loss": 0,
+        "cost": 60.0
+      },
+      "optimizer_reorg": {
+        "downtime": 3,
+        "data_loss": 0,
+        "cost": 58.0
+      },
+      "hsm": {
+        "downtime": 8,
+        "data_loss": 0,
+        "cost": 57.0
+      }
+    },
+    {
+      "episode": 6173,
+      "topo_seed": 5023,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 36.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 36.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 36.0
+      }
+    },
+    {
+      "episode": 6174,
+      "topo_seed": 5024,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 14,
+        "data_loss": 0,
+        "cost": 87.0
+      },
+      "optimizer_reorg": {
+        "downtime": 9,
+        "data_loss": 0,
+        "cost": 88.0
+      },
+      "hsm": {
+        "downtime": 14,
+        "data_loss": 0,
+        "cost": 87.0
+      }
+    },
+    {
+      "episode": 6175,
+      "topo_seed": 5025,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 34.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 34.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 34.0
+      }
+    },
+    {
+      "episode": 6176,
+      "topo_seed": 5026,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 39.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 39.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 39.0
+      }
+    },
+    {
+      "episode": 6177,
+      "topo_seed": 5027,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 32.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 32.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 32.0
+      }
+    },
+    {
+      "episode": 6178,
+      "topo_seed": 5028,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 42.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 42.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 42.0
+      }
+    },
+    {
+      "episode": 6179,
+      "topo_seed": 5029,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 5,
+        "cost": 44.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 5,
+        "cost": 44.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 5,
+        "cost": 44.0
+      }
+    },
+    {
+      "episode": 6180,
+      "topo_seed": 5030,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 7,
+        "data_loss": 0,
+        "cost": 28.0
+      },
+      "optimizer_reorg": {
+        "downtime": 1,
+        "data_loss": 0,
+        "cost": 29.0
+      },
+      "hsm": {
+        "downtime": 7,
+        "data_loss": 0,
+        "cost": 28.0
+      }
+    },
+    {
+      "episode": 6181,
+      "topo_seed": 5031,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 37.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 37.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 37.0
+      }
+    },
+    {
+      "episode": 6182,
+      "topo_seed": 5032,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 4,
+        "data_loss": 0,
+        "cost": 60.0
+      },
+      "optimizer_reorg": {
+        "downtime": 4,
+        "data_loss": 0,
+        "cost": 59.0
+      },
+      "hsm": {
+        "downtime": 4,
+        "data_loss": 0,
+        "cost": 60.0
+      }
+    },
+    {
+      "episode": 6183,
+      "topo_seed": 5033,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 57.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 57.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 57.0
+      }
+    },
+    {
+      "episode": 6184,
+      "topo_seed": 5034,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 45.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 45.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 45.0
+      }
+    },
+    {
+      "episode": 6185,
+      "topo_seed": 5035,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 40.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 40.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 40.0
+      }
+    },
+    {
+      "episode": 6186,
+      "topo_seed": 5036,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 33.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 33.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 33.0
+      }
+    },
+    {
+      "episode": 6187,
+      "topo_seed": 5037,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 1,
+        "data_loss": 0,
+        "cost": 66.0
+      },
+      "optimizer_reorg": {
+        "downtime": 1,
+        "data_loss": 0,
+        "cost": 68.0
+      },
+      "hsm": {
+        "downtime": 1,
+        "data_loss": 0,
+        "cost": 66.0
+      }
+    },
+    {
+      "episode": 6188,
+      "topo_seed": 5038,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 17,
+        "cost": 35.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 17,
+        "cost": 35.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 17,
+        "cost": 35.0
+      }
+    },
+    {
+      "episode": 6189,
+      "topo_seed": 5039,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 103,
+        "data_loss": 84,
+        "cost": 105.0
+      },
+      "optimizer_reorg": {
+        "downtime": 95,
+        "data_loss": 54,
+        "cost": 103.0
+      },
+      "hsm": {
+        "downtime": 53,
+        "data_loss": 85,
+        "cost": 106.0
+      }
+    },
+    {
+      "episode": 6190,
+      "topo_seed": 5040,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 44.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 44.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 44.0
+      }
+    },
+    {
+      "episode": 6191,
+      "topo_seed": 5041,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 41.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 41.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 41.0
+      }
+    },
+    {
+      "episode": 6192,
+      "topo_seed": 5042,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 8,
+        "cost": 55.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 8,
+        "cost": 55.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 8,
+        "cost": 55.0
+      }
+    },
+    {
+      "episode": 6193,
+      "topo_seed": 5043,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 63,
+        "data_loss": 0,
+        "cost": 60.0
+      },
+      "optimizer_reorg": {
+        "downtime": 33,
+        "data_loss": 0,
+        "cost": 62.0
+      },
+      "hsm": {
+        "downtime": 6,
+        "data_loss": 0,
+        "cost": 61.0
+      }
+    },
+    {
+      "episode": 6194,
+      "topo_seed": 5044,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 9,
+        "data_loss": 0,
+        "cost": 74.0
+      },
+      "optimizer_reorg": {
+        "downtime": 4,
+        "data_loss": 1,
+        "cost": 80.0
+      },
+      "hsm": {
+        "downtime": 9,
+        "data_loss": 0,
+        "cost": 74.0
+      }
+    },
+    {
+      "episode": 6195,
+      "topo_seed": 5045,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 86,
+        "data_loss": 42,
+        "cost": 61.0
+      },
+      "optimizer_reorg": {
+        "downtime": 55,
+        "data_loss": 35,
+        "cost": 69.0
+      },
+      "hsm": {
+        "downtime": 46,
+        "data_loss": 42,
+        "cost": 64.0
+      }
+    },
+    {
+      "episode": 6196,
+      "topo_seed": 5046,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 37.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 37.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 37.0
+      }
+    },
+    {
+      "episode": 6197,
+      "topo_seed": 5047,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 38.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 38.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 38.0
+      }
+    },
+    {
+      "episode": 6198,
+      "topo_seed": 5048,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 45.0
+      },
+      "optimizer_reorg": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 45.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "data_loss": 0,
+        "cost": 45.0
+      }
+    },
+    {
+      "episode": 6199,
+      "topo_seed": 5049,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 1,
+        "data_loss": 0,
+        "cost": 50.0
+      },
+      "optimizer_reorg": {
+        "downtime": 1,
+        "data_loss": 0,
+        "cost": 50.0
+      },
+      "hsm": {
+        "downtime": 1,
+        "data_loss": 0,
+        "cost": 50.0
+      }
+    },
+    {
+      "episode": 6200,
+      "topo_seed": 5050,
+      "hash": "5eef6e45ee956d91",
+      "runbook_reorg": {
+        "downtime": 16,
+        "data_loss": 18,
+        "cost": 40.0
+      },
+      "optimizer_reorg": {
+        "downtime": 16,
+        "data_loss": 28,
+        "cost": 40.0
+      },
+      "hsm": {
+        "downtime": 16,
+        "data_loss": 53,
+        "cost": 47.0
+      }
+    }
+  ]
+}

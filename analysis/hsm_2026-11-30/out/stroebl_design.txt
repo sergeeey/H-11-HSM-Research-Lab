@@ -1,0 +1,26 @@
+calendar cells (type k): 132 of 279
+ amb_temp_tp sampling  stage  cells         tp_values                 soc_values
+          10       FF      1     18         [1, 2, 3]           [0.05, 0.5, 1.0]
+          10       FF      2     12            [1, 2]                 [0.2, 0.8]
+          23       FF      1     18         [4, 5, 6]           [0.05, 0.5, 1.0]
+          23       FF      2      6               [3]                      [0.2]
+          23   manual      2     12            [8, 9]                [0.65, 0.9]
+          23       pi      2     24      [4, 5, 6, 7]                      [0.8]
+          45       FF      1     30 [7, 8, 9, 10, 11] [0.05, 0.2, 0.5, 0.8, 1.0]
+          45   manual      2     12          [10, 11]                [0.65, 0.9]
+
+Identifiability of sampling regime within temperature (shared SOC levels):
+ temp_C          regimes shared_soc_levels  identifiable
+     10             [FF]                []         False
+     23 [FF, manual, pi]                []         False
+     45     [FF, manual]                []         False
+
+Stage vs sampling (cells):
+stage      1   2
+sampling        
+FF        66  18
+manual     0  24
+pi         0  24
+
+Temperatures with an identifiable regime comparison: 0 of 3
+Conclusion: no temperature offers a matched comparison of sampling regimes; causal effect of diagnostics NOT identifiable from this design

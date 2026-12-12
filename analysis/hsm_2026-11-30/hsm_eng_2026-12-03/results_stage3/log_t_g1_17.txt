@@ -1,0 +1,36 @@
+0 0.1
+20 1.8
+40 3.5
+60 5.2
+80 7.1
+100 8.9
+120 11.1
+140 12.9
+160 14.8
+180 16.7
+{
+  "runbook_reorg-optimizer_reorg:downtime": {
+    "mean": 1.125,
+    "ci95": 0.432
+  },
+  "runbook_reorg-optimizer_reorg:data_loss": {
+    "mean": -0.43,
+    "ci95": 0.386
+  },
+  "runbook_reorg-optimizer_reorg:cost": {
+    "mean": -0.12,
+    "ci95": 0.073
+  },
+  "hsm-optimizer_reorg:downtime": {
+    "mean": 0.955,
+    "ci95": 0.426
+  },
+  "hsm-optimizer_reorg:data_loss": {
+    "mean": -0.425,
+    "ci95": 0.384
+  },
+  "hsm-optimizer_reorg:cost": {
+    "mean": -0.105,
+    "ci95": 0.071
+  }
+}

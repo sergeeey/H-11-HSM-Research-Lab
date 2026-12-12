@@ -1,0 +1,8 @@
+Калибровка T2c (протокол v3, раздел 4), детектор R1
+SBM: sizes=[60, 50, 30, 20], p_in=0.11, p_out=0.0325, graphs=40, seed=20261211
+null: Chung-Lu with SBM degrees, graphs=40
+rewirings per graph=50, detector=max Louvain Q (5 seeds, same for observed and null)
+z SBM: mean=2.50, median=2.49
+z null: mean=-0.18, median=-0.36
+POWER at 5% (one-sided) = 0.75 (SE 0.07)
+FPR on null = 0.12 (SE 0.05)

@@ -1,0 +1,21 @@
+Pigeonhole check: pairs C(30,2) = 435 ; sums in [0,200] distinct values = 399
+T4v3_F_r1 list#0: n=30 distinct=30 min=0 max=1802 sidon=True in[0,2173]=True in[0,200]=False
+T4v3_F_r2 list#0: n=30 distinct=30 min=0 max=1160 sidon=True in[0,2173]=True in[0,200]=False
+T4v3_F_r3 list#0: n=30 distinct=30 min=0 max=1802 sidon=True in[0,2173]=True in[0,200]=False
+T4v3_F_r3 list#1: n=30 distinct=30 min=0 max=1802 sidon=True in[0,2173]=True in[0,200]=False
+T4v3_F_r4 list#0: n=30 distinct=30 min=0 max=1160 sidon=True in[0,2173]=True in[0,200]=False
+T4v3_GF_r1 list#0: n=30 distinct=30 min=0 max=1802 sidon=True in[0,2173]=True in[0,200]=False
+T4v3_GF_r1 list#1: n=30 distinct=30 min=1 max=890 sidon=True in[0,2173]=True in[0,200]=False
+T4v3_GF_r1 list#2: n=30 distinct=30 min=0 max=1160 sidon=True in[0,2173]=True in[0,200]=False
+T4v3_GF_r2 list#0: n=30 distinct=30 min=0 max=1802 sidon=True in[0,2173]=True in[0,200]=False
+T4v3_GF_r2 list#1: n=30 distinct=30 min=0 max=1802 sidon=True in[0,2173]=True in[0,200]=False
+T4v3_GF_r2 list#2: n=30 distinct=30 min=0 max=1160 sidon=True in[0,2173]=True in[0,200]=False
+T4v3_GF_r3 list#0: n=30 distinct=30 min=0 max=1802 sidon=True in[0,2173]=True in[0,200]=False
+T4v3_GF_r4 list#0: n=30 distinct=30 min=0 max=1802 sidon=True in[0,2173]=True in[0,200]=False
+T4v3_GF_r4 list#1: n=30 distinct=30 min=0 max=1802 sidon=True in[0,2173]=True in[0,200]=False
+T4v3_N_r1 list#0: n=30 distinct=30 min=0 max=1802 sidon=True in[0,2173]=True in[0,200]=False
+T4v3_N_r1 list#1: n=30 distinct=30 min=0 max=1802 sidon=True in[0,2173]=True in[0,200]=False
+T4v3_N_r2 list#0: n=30 distinct=30 min=0 max=1802 sidon=True in[0,2173]=True in[0,200]=False
+T4v3_N_r3 list#0: n=30 distinct=30 min=0 max=1802 sidon=True in[0,2173]=True in[0,200]=False
+T4v3_N_r3 list#1: n=30 distinct=30 min=0 max=1802 sidon=True in[0,2173]=True in[0,200]=False
+T4v3_N_r4 list#0: n=30 distinct=30 min=0 max=1160 sidon=True in[0,2173]=True in[0,200]=False

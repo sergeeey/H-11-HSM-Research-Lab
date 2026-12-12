@@ -1,0 +1,17 @@
+== Events detected (threshold 50 % of baseline, protocol)
+              n_events  base_A  rec_median  rec_min  min_ratio_median
+series                                                               
+Fig 3a_pair1         4     0.0      0.9912   0.9639            0.0102
+Fig 3a_pair2         4     0.0      1.0958   0.9349            0.0989
+Fig 3a_pair3         4     0.0      0.9925   0.9612            0.0564
+Fig 3b               4     0.0      0.9869   0.9597            0.0032
+
+Fig 3a_pair1: slope of recovery_ratio per cycle = -0.0173 (n cycles=4)
+Fig 3a_pair2: slope of recovery_ratio per cycle = -0.0582 (n cycles=4)
+Fig 3a_pair3: slope of recovery_ratio per cycle = -0.0188 (n cycles=4)
+Fig 3b: slope of recovery_ratio per cycle = -0.0172 (n cycles=4)
+One-step persistence RMSE = 0.0566 (n=12)
+Mean-baseline RMSE (pooled mean of all cycles, in-sample) = 0.0516
+
+Mechanical repeated-damage data: NOT PRESENT in this archive (Fig 2 and Fig 6 are single-series).
+Joint mechanical+electrical claim (C3): NOT TESTED.

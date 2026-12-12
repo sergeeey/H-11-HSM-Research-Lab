@@ -1,0 +1,63 @@
+rho_c = 0.052631579, ln(1/p) = 2.9957323
+
+== (1) saturation check, b=1, linear rho=0.03 (level x*=qb/(1-q(1+rho)) ~ 44) ==
+   imm_sub n=  48  E=5.1924463e+17  lnE=40.791152
+   imm_sub n=  72  E=8.0863446e+17  lnE=41.234123
+   imm_sub n=  96  E=8.1277362e+17  lnE=41.239229
+   imm_sub n= 120  E=8.1277899e+17  lnE=41.239236
+      dlnE/dn [48->72] = 0.0184572
+      dlnE/dn [72->96] = 0.000212736
+      dlnE/dn [96->120] = 2.75181e-7
+
+== (2) sublinear k=sqrt(X), b=1, rho=0.5 (predicted level x* ~ 125) ==
+   sqrt n=  48  E=1.3260685e+31  lnE=71.662356
+   sqrt n=  96  E=1.6822031e+40  lnE=92.623508
+   sqrt n= 144  E=8.296682e+41  lnE=96.521844
+      dlnE/dn [48->96] = 0.436691
+      dlnE/dn [96->144] = 0.0812153
+
+== (3) critical linear with immigration b=1 (rho = rho_c) ==
+   imm_crit n=  48  E=3.6102643e+22  lnE=51.940653
+   imm_crit n=  64  E=9.565054e+24  lnE=57.520158
+   imm_crit n=  80  E=7.4742324e+26  lnE=61.878674
+   imm_crit n=  96  E=2.670529e+28  lnE=65.454659
+      dlnE/dn [48->64] = 0.348719
+      dlnE/dn [64->80] = 0.272407
+      dlnE/dn [80->96] = 0.223499
+
+== (4) critical linear, no immigration b=0: linear growth in n? ==
+   lin_crit n=  48  E=973.07416  lnE=6.8804603
+   lin_crit n=  96  E=1942.6237  lnE=7.5717948
+   lin_crit n= 144  E=2910.1884  lnE=7.9759731
+      dlnE/dn [48->96] = 0.0144028
+      dlnE/dn [96->144] = 0.00842038
+
+== (5) supercritical linear, b=0: rate r(rho) (universal bound ln(1/p) = 2.9957) ==
+   sup rho=0.1 n=  24  E=14776752.0  lnE=16.508566
+   sup rho=0.1 n=  36  E=2.474643e+10  lnE=23.931947
+   sup rho=0.1 n=  48  E=4.6032928e+13  lnE=31.460378
+   sup rho=0.1 n=  60  E=9.0282691e+16  lnE=39.041722
+      dlnE/dn [24->36] = 0.618615
+      dlnE/dn [36->48] = 0.627369
+      dlnE/dn [48->60] = 0.631779
+   sup rho=0.3 n=  24  E=1.4270793e+18  lnE=41.802162
+   sup rho=0.3 n=  36  E=1.6397712e+27  lnE=62.664354
+   sup rho=0.3 n=  48  E=1.9180029e+36  lnE=83.544348
+   sup rho=0.3 n=  60  E=2.2527926e+45  lnE=104.4285
+      dlnE/dn [24->36] = 1.73852
+      dlnE/dn [36->48] = 1.74
+      dlnE/dn [48->60] = 1.74035
+   sup rho=1.0 n=  24  E=4.8987629e+30  lnE=70.666536
+   sup rho=1.0 n=  36  E=1.0842505e+46  lnE=105.9998
+   sup rho=1.0 n=  48  E=2.3997878e+61  lnE=141.33307
+   sup rho=1.0 n=  60  E=5.3045935e+76  lnE=176.66504
+      dlnE/dn [24->36] = 2.94444
+      dlnE/dn [36->48] = 2.94444
+      dlnE/dn [48->60] = 2.94433
+
+== (6) common-cause cap: s=0.01, supercritical rho=0.1, b=1 (bound E <= 1/s = 100) ==
+   cc n=  24  E=100.0  lnE=4.6051702
+   cc n=  48  E=100.0  lnE=4.6051702
+   cc n=  72  E=100.0  lnE=4.6051702
+      dlnE/dn [24->48] = 2.86295e-19
+      dlnE/dn [48->72] = 6.96985e-30

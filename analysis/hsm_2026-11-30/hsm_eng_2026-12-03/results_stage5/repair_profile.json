@@ -1,0 +1,380 @@
+{
+  "K2_m2": {
+    "dedicated": {
+      "N": 8,
+      "arcs": 8,
+      "profile": {
+        "f0": {
+          "subsets": 1,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 0.0,
+          "service_restored_frac": 1.0
+        },
+        "f1": {
+          "subsets": 8,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 1.0,
+          "service_restored_frac": 1.0
+        },
+        "f2": {
+          "subsets": 28,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 1.0,
+          "service_restored_frac": 1.0
+        },
+        "f3": {
+          "subsets": 56,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 1.5,
+          "service_restored_frac": 1.0
+        },
+        "f4": {
+          "subsets": 70,
+          "full_recovery_frac": 0.9857,
+          "mean_t_full_recovered": 2.217,
+          "service_restored_frac": 1.0
+        },
+        "f5": {
+          "subsets": 56,
+          "full_recovery_frac": 0.9286,
+          "mean_t_full_recovered": 2.462,
+          "service_restored_frac": 1.0
+        },
+        "f6": {
+          "subsets": 28,
+          "full_recovery_frac": 0.7857,
+          "mean_t_full_recovered": 2.727,
+          "service_restored_frac": 0.9286
+        },
+        "f7": {
+          "subsets": 8,
+          "full_recovery_frac": 0.5,
+          "mean_t_full_recovered": 3.0,
+          "service_restored_frac": 0.5
+        },
+        "f8": {
+          "subsets": 1,
+          "full_recovery_frac": 0.0,
+          "mean_t_full_recovered": null,
+          "service_restored_frac": 0.0
+        }
+      }
+    },
+    "self_repair": {
+      "N": 4,
+      "arcs": 8,
+      "profile": {
+        "f0": {
+          "subsets": 1,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 0.0,
+          "service_restored_frac": 1.0
+        },
+        "f1": {
+          "subsets": 4,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 1.0,
+          "service_restored_frac": 1.0
+        },
+        "f2": {
+          "subsets": 6,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 1.0,
+          "service_restored_frac": 1.0
+        },
+        "f3": {
+          "subsets": 4,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 2.0,
+          "service_restored_frac": 1.0
+        },
+        "f4": {
+          "subsets": 1,
+          "full_recovery_frac": 0.0,
+          "mean_t_full_recovered": null,
+          "service_restored_frac": 0.0
+        }
+      }
+    },
+    "self_repair_N2": {
+      "N": 8,
+      "arcs": 16,
+      "profile": {
+        "f0": {
+          "subsets": 1,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 0.0,
+          "service_restored_frac": 1.0
+        },
+        "f1": {
+          "subsets": 8,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 1.0,
+          "service_restored_frac": 1.0
+        },
+        "f2": {
+          "subsets": 28,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 1.0,
+          "service_restored_frac": 1.0
+        },
+        "f3": {
+          "subsets": 56,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 1.0,
+          "service_restored_frac": 1.0
+        },
+        "f4": {
+          "subsets": 70,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 1.0,
+          "service_restored_frac": 1.0
+        },
+        "f5": {
+          "subsets": 56,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 2.0,
+          "service_restored_frac": 1.0
+        },
+        "f6": {
+          "subsets": 28,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 2.0,
+          "service_restored_frac": 1.0
+        },
+        "f7": {
+          "subsets": 8,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 3.0,
+          "service_restored_frac": 1.0
+        },
+        "f8": {
+          "subsets": 1,
+          "full_recovery_frac": 0.0,
+          "mean_t_full_recovered": null,
+          "service_restored_frac": 0.0
+        }
+      }
+    },
+    "seconds": 0.02
+  },
+  "K3_m2": {
+    "dedicated": {
+      "N": 12,
+      "arcs": 12,
+      "profile": {
+        "f0": {
+          "subsets": 1,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 0.0,
+          "service_restored_frac": 1.0
+        },
+        "f1": {
+          "subsets": 12,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 1.0,
+          "service_restored_frac": 1.0
+        },
+        "f2": {
+          "subsets": 66,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 1.0,
+          "service_restored_frac": 1.0
+        },
+        "f3": {
+          "subsets": 220,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 1.0,
+          "service_restored_frac": 1.0
+        },
+        "f4": {
+          "subsets": 495,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 1.273,
+          "service_restored_frac": 1.0
+        },
+        "f5": {
+          "subsets": 792,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 1.886,
+          "service_restored_frac": 1.0
+        },
+        "f6": {
+          "subsets": 924,
+          "full_recovery_frac": 0.9989,
+          "mean_t_full_recovered": 2.038,
+          "service_restored_frac": 1.0
+        },
+        "f7": {
+          "subsets": 792,
+          "full_recovery_frac": 0.9924,
+          "mean_t_full_recovered": 2.496,
+          "service_restored_frac": 1.0
+        },
+        "f8": {
+          "subsets": 495,
+          "full_recovery_frac": 0.9697,
+          "mean_t_full_recovered": 2.969,
+          "service_restored_frac": 0.9939
+        },
+        "f9": {
+          "subsets": 220,
+          "full_recovery_frac": 0.9091,
+          "mean_t_full_recovered": 3.35,
+          "service_restored_frac": 0.9455
+        },
+        "f10": {
+          "subsets": 66,
+          "full_recovery_frac": 0.7727,
+          "mean_t_full_recovered": 3.706,
+          "service_restored_frac": 0.7727
+        },
+        "f11": {
+          "subsets": 12,
+          "full_recovery_frac": 0.5,
+          "mean_t_full_recovered": 4.0,
+          "service_restored_frac": 0.5
+        },
+        "f12": {
+          "subsets": 1,
+          "full_recovery_frac": 0.0,
+          "mean_t_full_recovered": null,
+          "service_restored_frac": 0.0
+        }
+      }
+    },
+    "self_repair": {
+      "N": 6,
+      "arcs": 12,
+      "profile": {
+        "f0": {
+          "subsets": 1,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 0.0,
+          "service_restored_frac": 1.0
+        },
+        "f1": {
+          "subsets": 6,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 1.0,
+          "service_restored_frac": 1.0
+        },
+        "f2": {
+          "subsets": 15,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 1.0,
+          "service_restored_frac": 1.0
+        },
+        "f3": {
+          "subsets": 20,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 1.0,
+          "service_restored_frac": 1.0
+        },
+        "f4": {
+          "subsets": 15,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 2.0,
+          "service_restored_frac": 1.0
+        },
+        "f5": {
+          "subsets": 6,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 3.0,
+          "service_restored_frac": 1.0
+        },
+        "f6": {
+          "subsets": 1,
+          "full_recovery_frac": 0.0,
+          "mean_t_full_recovered": null,
+          "service_restored_frac": 0.0
+        }
+      }
+    },
+    "self_repair_N2": {
+      "N": 12,
+      "arcs": 24,
+      "profile": {
+        "f0": {
+          "subsets": 1,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 0.0,
+          "service_restored_frac": 1.0
+        },
+        "f1": {
+          "subsets": 12,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 1.0,
+          "service_restored_frac": 1.0
+        },
+        "f2": {
+          "subsets": 66,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 1.0,
+          "service_restored_frac": 1.0
+        },
+        "f3": {
+          "subsets": 220,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 1.0,
+          "service_restored_frac": 1.0
+        },
+        "f4": {
+          "subsets": 495,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 1.0,
+          "service_restored_frac": 1.0
+        },
+        "f5": {
+          "subsets": 792,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 1.0,
+          "service_restored_frac": 1.0
+        },
+        "f6": {
+          "subsets": 924,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 1.0,
+          "service_restored_frac": 1.0
+        },
+        "f7": {
+          "subsets": 792,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 2.0,
+          "service_restored_frac": 1.0
+        },
+        "f8": {
+          "subsets": 495,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 2.0,
+          "service_restored_frac": 1.0
+        },
+        "f9": {
+          "subsets": 220,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 2.0,
+          "service_restored_frac": 1.0
+        },
+        "f10": {
+          "subsets": 66,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 3.0,
+          "service_restored_frac": 1.0
+        },
+        "f11": {
+          "subsets": 12,
+          "full_recovery_frac": 1.0,
+          "mean_t_full_recovered": 4.0,
+          "service_restored_frac": 1.0
+        },
+        "f12": {
+          "subsets": 1,
+          "full_recovery_frac": 0.0,
+          "mean_t_full_recovered": null,
+          "service_restored_frac": 0.0
+        }
+      }
+    },
+    "seconds": 2.59
+  }
+}

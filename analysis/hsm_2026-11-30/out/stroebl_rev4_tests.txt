@@ -1,0 +1,2 @@
+elapsed days MWU p=0.2436; diff of medians +21 d (no-RPT minus RPT)
+R_AT/R_ET MWU p=0.0001878; medians RPT 1.0532 vs no-RPT 1.0327

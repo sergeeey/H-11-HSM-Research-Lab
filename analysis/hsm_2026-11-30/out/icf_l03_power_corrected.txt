@@ -1,0 +1,4 @@
+p1=0.50 p2=0.40 (|diff|=0.10): n per arm = 388
+p1=0.50 p2=0.30 (|diff|=0.20): n per arm = 93
+p1=0.80 p2=0.70 (|diff|=0.10): n per arm = 294
+p1=0.80 p2=0.60 (|diff|=0.20): n per arm = 82

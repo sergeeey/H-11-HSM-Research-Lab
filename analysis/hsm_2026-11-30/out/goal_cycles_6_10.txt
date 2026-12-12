@@ -1,0 +1,15 @@
+Cycle 6 sympy: delta - (p*a*r - (1-p)*q*(1-a*r)) simplifies to 0 (0 means identity holds)
+Cycle 6 sympy: sign threshold p* = q*(a*r - 1)/(a*q*r - a*r - q)
+Cycle 7 Zenodo: implied SE(log HR) = 0.0973; implied total events ~ 423 for 120 vehicles (~3.5 failures per vehicle). Record gives no event counts: claim not checkable from metadata.
+Cycle 8 ICF-L01 limit a=r=1: diagnostic minus no-diagnostic = 0 on 121 grid points: False
+Cycle 9 p* grid (diagnosis net-positive only if prior damage p > p*):
+  q=0.05, a*r=0.25: p*=0.1304
+  q=0.05, a*r=0.50: p*=0.0476
+  q=0.05, a*r=0.90: p*=0.0055
+  q=0.10, a*r=0.25: p*=0.2308
+  q=0.10, a*r=0.50: p*=0.0909
+  q=0.10, a*r=0.90: p*=0.0110
+  q=0.25, a*r=0.25: p*=0.4286
+  q=0.25, a*r=0.50: p*=0.2000
+  q=0.25, a*r=0.90: p*=0.0270
+Cycle 10 Blackwell base (no state change), 3000 random problems: violations of VOI>=0 = 0, worst = 0.00e+00

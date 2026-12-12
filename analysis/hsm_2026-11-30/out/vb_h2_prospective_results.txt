@@ -1,0 +1,11 @@
+prospective rows: 239 (first flight of each session dropped), sessions 8
+  mean                                   LOSO RMSE = 0.30155 m
+  persistence (prev_track)               LOSO RMSE = 0.08929 m
+  prev_track OLS                         LOSO RMSE = 0.08673 m
+  prev_track + dose                      LOSO RMSE = 0.08616 m
+  prev_track + dose + prev_E_per_s       LOSO RMSE = 0.08595 m
+  prev_track + prev_E_per_s (no dose)    LOSO RMSE = 0.08687 m
+energy increment over prev_track + dose: -0.24 % RMSE (rule: <= -5 % to count)
+collinearity check corr(P_mean, E_per_s) = 1.0000
+
+Note: DragonFly only (track error available). HoverFly has no position data, so no H2 there.

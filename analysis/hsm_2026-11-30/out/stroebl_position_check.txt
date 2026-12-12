@@ -1,0 +1,12 @@
+cells with loss and position: 121; positions missing: 0
+vert     NA  bottom  middle  top
+rpt_arm                         
+0        16      16       3   20
+1        30      17       9   10
+horiz    NA  left  mittig  right
+rpt_arm                         
+0        12     9      13     21
+1        21    26      11      8
+
+loss ~ C(group) + rpt_arm: rpt_arm = +0.01204 (95% CI +0.00598..+0.01809), n=121
+loss ~ C(group) + rpt_arm + C(vert) + C(horiz): rpt_arm = +0.00776 (95% CI +0.00387..+0.01165), n=73

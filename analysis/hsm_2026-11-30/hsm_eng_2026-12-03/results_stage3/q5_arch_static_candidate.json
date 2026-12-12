@@ -1,0 +1,51 @@
+{
+  "C2": {
+    "A": 0.9935,
+    "B": 1.0
+  },
+  "C3": {
+    "A": 0.9796,
+    "B": 0.9988
+  },
+  "label": "E81 candidate, post-hoc by origin; not a confirmatory search result",
+  "baseline": {
+    "runbook": {
+      "mean_downtime_A": 4.51,
+      "mean_downtime_B": 4.04,
+      "diff_B_minus_A": -0.47,
+      "ci95": 0.921
+    },
+    "runbook_reorg": {
+      "mean_downtime_A": 4.04,
+      "mean_downtime_B": 4.04,
+      "diff_B_minus_A": 0.0,
+      "ci95": 0.0
+    },
+    "optimizer_reorg": {
+      "mean_downtime_A": 2.915,
+      "mean_downtime_B": 2.915,
+      "diff_B_minus_A": 0.0,
+      "ci95": 0.0
+    }
+  },
+  "mech_fragile": {
+    "runbook": {
+      "mean_downtime_A": 16.18,
+      "mean_downtime_B": 4.43,
+      "diff_B_minus_A": -11.75,
+      "ci95": 4.386
+    },
+    "runbook_reorg": {
+      "mean_downtime_A": 5.28,
+      "mean_downtime_B": 4.43,
+      "diff_B_minus_A": -0.85,
+      "ci95": 1.092
+    },
+    "optimizer_reorg": {
+      "mean_downtime_A": 3.865,
+      "mean_downtime_B": 3.035,
+      "diff_B_minus_A": -0.83,
+      "ci95": 1.094
+    }
+  }
+}

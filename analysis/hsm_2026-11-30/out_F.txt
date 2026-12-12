@@ -1,0 +1,14 @@
+
+== p=0.05, b=1: local exponent kappa between consecutive n ==
+   candidates: b/p=20.0, b/(-ln q)=19.4957
+   n=96: E=2.670529e+28
+   n=128: E=7.6920375e+30  kappa(96->128)=19.6852
+   n=160: E=6.3030899e+32  kappa(128->160)=19.7452
+   n=192: E=2.3225005e+34  kappa(160->192)=19.7825
+
+== p=0.10, b=1: local exponent kappa between consecutive n ==
+   candidates: b/p=10.0, b/(-ln q)=9.49122
+   n=96: E=1.5153366e+16
+   n=128: E=2.5571282e+17  kappa(96->128)=9.82276
+   n=160: E=2.3033375e+18  kappa(128->160)=9.85043
+   n=192: E=1.3924539e+19  kappa(160->192)=9.86879

@@ -1,0 +1,109 @@
+p=0.05, q=0.95, rho_c = p/q = 0.05263157895, ln(1/p) = 2.9957323
+
+== none_b0: b=0, rho=0.0, kind=none; predicted: log n? (no repair: pure decay) ==
+   n=  6  E=48.264528  lnE=3.8766969
+   n= 10  E=57.602362  lnE=4.0535636
+   n= 14  E=63.891567  lnE=4.1571874
+   n= 18  E=68.639669  lnE=4.2288706
+   n= 24  E=74.115045  lnE=4.3056185
+   n= 30  E=78.385173  lnE=4.3616348
+   n= 36  E=81.886061  lnE=4.4053288
+   n= 42  E=84.852991  lnE=4.4409202
+   n= 48  E=87.427487  lnE=4.4708097
+   local: dlnE/dn = 0.00498158 (exp. regime -> 2.99573),  dlnE/dln n = 0.223839 (power-law exponent)
+
+== sat_b1_none: b=1, rho=0.0, kind=none; predicted: saturation (constant repair) ==
+   n=  6  E=10577232.0  lnE=16.174214
+   n= 10  E=7.1287013e+9  lnE=22.687395
+   n= 14  E=3.6100015e+11  lnE=26.612144
+   n= 18  E=2.8968857e+12  lnE=28.694657
+   n= 24  E=7.547349e+12  lnE=29.652217
+   n= 30  E=8.0508726e+12  lnE=29.716802
+   n= 36  E=8.0544961e+12  lnE=29.717252
+   n= 42  E=8.054498e+12  lnE=29.717252
+   n= 48  E=8.054498e+12  lnE=29.717252
+   local: dlnE/dn = 1.85654e-12 (exp. regime -> 2.99573),  dlnE/dln n = 8.34206e-11 (power-law exponent)
+
+== lin_sub_b0: b=0, rho=0.03, kind=lin; predicted: log n (subcritical) ==
+   n=  6  E=74.428313  lnE=4.3098364
+   n= 10  E=96.214873  lnE=4.566584
+   n= 14  E=111.01955  lnE=4.7097063
+   n= 18  E=122.20216  lnE=4.8056767
+   n= 24  E=135.0933  lnE=4.9059657
+   n= 30  E=145.14272  lnE=4.9777175
+   n= 36  E=153.37925  lnE=5.0329136
+   n= 42  E=160.35801  lnE=5.0774089
+   n= 48  E=166.41276  lnE=5.1144712
+   local: dlnE/dn = 0.00617705 (exp. regime -> 2.99573),  dlnE/dln n = 0.277555 (power-law exponent)
+
+== lin_crit_b0: b=0, rho=0.0526316, kind=lin; predicted: polynomial (critical) ==
+   n=  6  E=120.98776  lnE=4.7956894
+   n= 10  E=202.30282  lnE=5.3097657
+   n= 14  E=283.64211  lnE=5.6477133
+   n= 18  E=364.94267  lnE=5.8997403
+   n= 24  E=486.78943  lnE=6.1878316
+   n= 30  E=608.51144  lnE=6.4110157
+   n= 36  E=730.12275  lnE=6.5932127
+   n= 42  E=851.63909  lnE=6.7471628
+   n= 48  E=973.07416  lnE=6.8804603
+   local: dlnE/dn = 0.0222162 (exp. regime -> 2.99573),  dlnE/dln n = 0.998248 (power-law exponent)
+
+== lin_sup_b0: b=0, rho=0.1, kind=lin; predicted: exponential, rate ln(1/p) ==
+   n=  6  E=473.1862  lnE=6.159489
+   n= 10  E=3910.9222  lnE=8.2715285
+   n= 14  E=37316.368  lnE=10.527187
+   n= 18  E=392600.26  lnE=12.880547
+   n= 24  E=14776752.0  lnE=16.508566
+   n= 30  E=5.933415e+8  lnE=20.201281
+   n= 36  E=2.474643e+10  lnE=23.931947
+   n= 42  E=1.0580501e+12  lnE=27.687449
+   n= 48  E=4.6032928e+13  lnE=31.460378
+   local: dlnE/dn = 0.628822 (exp. regime -> 2.99573),  dlnE/dln n = 28.255 (power-law exponent)
+
+== imm_sub_b1: b=1, rho=0.03, kind=lin; predicted: saturation ==
+   n=  6  E=11915938.0  lnE=16.293387
+   n= 10  E=1.3305507e+10  lnE=23.311444
+   n= 14  E=1.8187907e+12  lnE=28.229193
+   n= 18  E=6.4566702e+13  lnE=31.79872
+   n= 24  E=2.588009e+15  lnE=35.489665
+   n= 30  E=2.7690077e+16  lnE=37.859851
+   n= 36  E=1.2421949e+17  lnE=39.360826
+   n= 42  E=3.0945562e+17  lnE=40.273591
+   n= 48  E=5.1924463e+17  lnE=40.791152
+   local: dlnE/dn = 0.0862601 (exp. regime -> 2.99573),  dlnE/dln n = 3.87595 (power-law exponent)
+
+== imm_crit_b1: b=1, rho=0.0526316, kind=lin; predicted: exponential (drift qb>0 at criticality) ==
+   n=  6  E=12980929.0  lnE=16.378992
+   n= 10  E=2.0217425e+10  lnE=23.729811
+   n= 14  E=4.9572462e+12  lnE=29.231872
+   n= 18  E=3.9329204e+14  lnE=33.605574
+   n= 24  E=7.2242335e+16  lnE=38.818803
+   n= 30  E=4.6106473e+18  lnE=42.9749
+   n= 36  E=1.4520473e+20  lnE=46.424676
+   n= 42  E=2.7637872e+21  lnE=49.370889
+   n= 48  E=3.6102643e+22  lnE=51.940653
+   local: dlnE/dn = 0.428294 (exp. regime -> 2.99573),  dlnE/dln n = 19.2446 (power-law exponent)
+
+== imm_sup_b1: b=1, rho=0.1, kind=lin; predicted: exponential ==
+   n=  6  E=15360057.0  lnE=16.547281
+   n= 10  E=4.3643203e+10  lnE=24.499313
+   n= 14  E=2.7994828e+13  lnE=30.963041
+   n= 18  E=7.6609264e+15  lnE=36.574909
+   n= 24  E=1.3053735e+19  lnE=44.015606
+   n= 30  E=1.0538283e+22  lnE=50.709302
+   n= 36  E=5.2085497e+24  lnE=56.912344
+   n= 42  E=1.8206603e+27  lnE=62.768997
+   n= 48  E=4.9199672e+29  lnE=68.36827
+   local: dlnE/dn = 0.933212 (exp. regime -> 2.99573),  dlnE/dln n = 41.9323 (power-law exponent)
+
+== sqrt_b1: b=1, rho=0.5, kind=sqrt; predicted: saturation (sublinear repair) ==
+   n=  6  E=25607906.0  lnE=17.058412
+   n= 10  E=2.0580536e+11  lnE=26.050197
+   n= 14  E=3.9757898e+14  lnE=33.616415
+   n= 18  E=2.2828934e+17  lnE=39.96939
+   n= 24  E=1.0772403e+21  lnE=48.428689
+   n= 30  E=1.2222029e+24  lnE=55.462697
+   n= 36  E=5.7778381e+26  lnE=61.621242
+   n= 42  E=1.1669909e+29  lnE=66.929396
+   n= 48  E=1.3260685e+31  lnE=71.662356
+   local: dlnE/dn = 0.788827 (exp. regime -> 2.99573),  dlnE/dln n = 35.4446 (power-law exponent)

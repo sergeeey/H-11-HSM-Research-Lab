@@ -1,0 +1,8 @@
+{'name': 'reference', 'C2': 1.0, 'C3': 1.0, 'mean_downtime': 10.73}
+{'name': 'search_best', 'C2': 1.0, 'C3': 1.0, 'mean_downtime': 10.73}
+{'name': 'rand17', 'C2': 1.0, 'C3': 1.0, 'mean_downtime': 10.73}
+{'name': 'rand37', 'C2': 1.0, 'C3': 1.0, 'mean_downtime': 10.73}
+{'name': 'rand57', 'C2': 0.9992, 'C3': 0.9977, 'mean_downtime': 10.73}
+{'name': 'rand77', 'C2': 1.0, 'C3': 1.0, 'mean_downtime': 10.73}
+{'name': 'rand97', 'C2': 1.0, 'C3': 1.0, 'mean_downtime': 10.73}
+{'spearman_C2_vs_downtime_random': 0.6127, 'spearman_C2_ci95': [0.4012, 0.7703], 'C2_range_random': [0.9992, 1.0], 'spearman_C3_vs_downtime_random': 0.6127, 'spearman_C3_ci95': [0.4012, 0.7703], 'C3_range_random': [0.9977, 1.0]}

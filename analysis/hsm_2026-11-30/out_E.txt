@@ -1,0 +1,25 @@
+== E1: critical linear repair with immigration: local exponent d lnE / d ln n ==
+  p=0.05, b=1: predicted kappa=1/(-ln q)=19.4957
+    n 32->48: E=3.61026e+22  local kappa=19.1125
+    n 48->64: E=9.56505e+24  local kappa=19.3947
+    n 64->80: E=7.47423e+26  local kappa=19.5323
+  p=0.10, b=1: predicted kappa=1/(-ln q)=9.49122
+    n 32->48: E=1.76204e+13  local kappa=9.62204
+    n 48->64: E=2.87931e+14  local kappa=9.71095
+    n 64->80: E=2.54187e+15  local kappa=9.76023
+  p=0.05, b=2: predicted kappa=1/(-ln q)=19.4957
+    n 32->48: E=2.20877e+34  local kappa=36.3117
+    n 48->64: E=1.11592e+39  local kappa=37.6463
+    n 64->80: E=5.73713e+42  local kappa=38.2939
+
+== E2: budget dominance: uniform random repairs <= B vs central B ==
+  B=1 n=12: E_central=6.6364037e+10  E_uniform=115052.62  dominated (E_uniform <= E_central): True
+  B=1 n=16: E_central=1.2413939e+12  E_uniform=135178.03  dominated (E_uniform <= E_central): True
+  B=1 n=20: E_central=4.92775e+12  E_uniform=136447.29  dominated (E_uniform <= E_central): True
+  B=2 n=12: E_central=2.4490407e+14  E_uniform=35664473.0  dominated (E_uniform <= E_central): True
+  B=2 n=16: E_central=3.9758882e+17  E_uniform=2.3164833e+8  dominated (E_uniform <= E_central): True
+  B=2 n=20: E_central=1.2822314e+20  E_uniform=6.1255728e+8  dominated (E_uniform <= E_central): True
+
+== E3: sublinear k=sqrt(X), b=1, rho=0.5 at larger n ==
+  n=144: E=8.296682e+41 lnE=96.521844
+  n=192: E=8.5976377e+41 lnE=96.557476  dlnE/dn=0.000742329

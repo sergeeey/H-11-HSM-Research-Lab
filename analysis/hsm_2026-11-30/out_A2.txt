@@ -1,0 +1,18 @@
+K=260, b=1, p=0.05, predicted slope 1/(-ln q) = 19.49572575
+  slope 10->20: 1913.366
+  slope 20->40: 58.43827
+  slope 40->80: 29.309347
+  slope 80->120: 24.051159
+  slope 120->160: 22.499791
+  h_x - ln(x)/(-ln q) (should tend to a constant):
+    x=  10: h=8.05449800036e+12  intercept=8.05449800031e+12
+    x=  20: h=8.05449800169e+12  intercept=8.05449800163e+12
+    x=  40: h=8.05449800173e+12  intercept=8.05449800165e+12
+    x=  80: h=8.05449800175e+12  intercept=8.05449800166e+12
+    x= 120: h=8.05449800176e+12  intercept=8.05449800166e+12
+    x= 160: h=8.05449800176e+12  intercept=8.05449800166e+12
+
+== Euler/Dedekind check of ln(1/P0(1)) ==
+  p=0.05: exact=29.6630100596  eta-approx=29.6630100596  diff=-2.29e-100  (protocol's pi^2/(6p) = 32.898681)
+  p=0.02: exact=78.5507173427  eta-approx=78.5507173427  diff=-1.83e-99  (protocol's pi^2/(6p) = 82.246703)
+  p=0.01: exact=160.450130065  eta-approx=160.450130065  diff=0.0  (protocol's pi^2/(6p) = 164.49341)

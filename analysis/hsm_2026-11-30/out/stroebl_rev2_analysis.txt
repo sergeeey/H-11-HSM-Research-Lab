@@ -1,0 +1,37 @@
+archives: 132; mapped to metadata: 121; unmapped: 11
+unmapped archives (metadata inconsistency, excluded):
+      archive serial_internal
+TP_k04_06.zip          INT048
+TP_k04_04.zip          INT046
+TP_k04_05.zip          INT047
+TP_k06_05.zip          INT053
+TP_k06_04.zip          INT052
+TP_k05_05.zip          INT050
+TP_k05_06.zip          INT051
+TP_k06_06.zip          INT054
+TP_k05_04.zip          INT049
+TP_k05_05.zip          INT027
+TP_k07_06.zip          INT153
+
+arm check: RPT arm (n_intermediate_rpt>0) vs cell number:
+rpt_arm  False  True 
+cell                 
+1            0     22
+2            0     22
+3            0     22
+4           19      0
+5           18      0
+6           18      0
+
+loss summary (all mapped): median +0.0297, IQR +0.0187..+0.0458, negative (AT > ET) in 4 of 121
+cells with AT > ET (capacity increase, validity concern): 4
+
+TP-stage groups with both arms: 19 (of 22)
+difference RPT - no-RPT (loss, fraction): median +0.00972, mean +0.01191, RPT larger in 17/19
+sign test p = 0.0007; Wilcoxon p = 0.0006
+H-S1 (RPT increase loss): met (rule: >=2/3 groups positive, median >= 0.5 pp, sign p <= 0.05)
+H-S0 (equivalence |diff| < 0.5 pp): bootstrap 95% CI of mean diff = [+0.00690, +0.01763] -> not within 0.5 pp
+
+baseline regression loss ~ T + SOC (no exposure): R^2 = 0.585, coefficients [-0.00725, 0.00077, 0.0293]
+Extra check, exposure-adjusted: adding rpt_arm to the regression (descriptive, not protocol).
+  coefficient on rpt_arm = +0.01025 (fraction loss)

@@ -1,0 +1,4 @@
+baseline success 0.50, detect difference 0.05: n per arm = 6256
+baseline success 0.50, detect difference 0.10: n per arm = 1547
+baseline success 0.80, detect difference 0.05: n per arm = 4372
+baseline success 0.80, detect difference 0.10: n per arm = 1170

@@ -1,0 +1,538 @@
+[
+  {
+    "reorg": false,
+    "scenario": "single_server",
+    "capability": "service_up",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "observed up at t=0"
+    }
+  },
+  {
+    "reorg": false,
+    "scenario": "single_server",
+    "capability": "mechanism:monitor",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "present at t=0"
+    }
+  },
+  {
+    "reorg": false,
+    "scenario": "single_server",
+    "capability": "mechanism:repair",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "present at t=0"
+    }
+  },
+  {
+    "reorg": false,
+    "scenario": "single_server",
+    "capability": "mechanism:backup",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "present at t=0"
+    }
+  },
+  {
+    "reorg": false,
+    "scenario": "rack_A_shock",
+    "capability": "service_up",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "observed up at t=0"
+    }
+  },
+  {
+    "reorg": false,
+    "scenario": "rack_A_shock",
+    "capability": "restore:dbp",
+    "status": "CONFIRMED",
+    "evidence": {
+      "runs": 20,
+      "ok": 20
+    }
+  },
+  {
+    "reorg": false,
+    "scenario": "rack_A_shock",
+    "capability": "restore:st1",
+    "status": "CONFIRMED",
+    "evidence": {
+      "runs": 20,
+      "ok": 20
+    }
+  },
+  {
+    "reorg": false,
+    "scenario": "rack_A_shock",
+    "capability": "mechanism:monitor",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "present at t=0"
+    }
+  },
+  {
+    "reorg": false,
+    "scenario": "rack_A_shock",
+    "capability": "mechanism:repair",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "present at t=0"
+    }
+  },
+  {
+    "reorg": false,
+    "scenario": "rack_A_shock",
+    "capability": "mechanism:backup",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "present at t=0"
+    }
+  },
+  {
+    "reorg": false,
+    "scenario": "both_repair_agents",
+    "capability": "service_up",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "observed up at t=0"
+    }
+  },
+  {
+    "reorg": false,
+    "scenario": "both_repair_agents",
+    "capability": "mechanism:monitor",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "present at t=0"
+    }
+  },
+  {
+    "reorg": false,
+    "scenario": "both_repair_agents",
+    "capability": "mechanism:repair",
+    "status": "IMPOSSIBLE",
+    "evidence": {
+      "trap": [
+        "rep1",
+        "rep2"
+      ],
+      "structure": "fixed"
+    }
+  },
+  {
+    "reorg": false,
+    "scenario": "both_repair_agents",
+    "capability": "mechanism:backup",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "present at t=0"
+    }
+  },
+  {
+    "reorg": false,
+    "scenario": "both_monitors",
+    "capability": "service_up",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "observed up at t=0"
+    }
+  },
+  {
+    "reorg": false,
+    "scenario": "both_monitors",
+    "capability": "mechanism:monitor",
+    "status": "CONFIRMED",
+    "evidence": {
+      "runs": 20,
+      "ok": 20
+    }
+  },
+  {
+    "reorg": false,
+    "scenario": "both_monitors",
+    "capability": "mechanism:repair",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "present at t=0"
+    }
+  },
+  {
+    "reorg": false,
+    "scenario": "both_monitors",
+    "capability": "mechanism:backup",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "present at t=0"
+    }
+  },
+  {
+    "reorg": false,
+    "scenario": "primary_db_and_backup",
+    "capability": "service_up",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "observed up at t=0"
+    }
+  },
+  {
+    "reorg": false,
+    "scenario": "primary_db_and_backup",
+    "capability": "restore:dbp",
+    "status": "CONFIRMED",
+    "evidence": {
+      "runs": 20,
+      "ok": 20
+    }
+  },
+  {
+    "reorg": false,
+    "scenario": "primary_db_and_backup",
+    "capability": "mechanism:monitor",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "present at t=0"
+    }
+  },
+  {
+    "reorg": false,
+    "scenario": "primary_db_and_backup",
+    "capability": "mechanism:repair",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "present at t=0"
+    }
+  },
+  {
+    "reorg": false,
+    "scenario": "primary_db_and_backup",
+    "capability": "mechanism:backup",
+    "status": "CONFIRMED",
+    "evidence": {
+      "runs": 20,
+      "ok": 20
+    }
+  },
+  {
+    "reorg": false,
+    "scenario": "monitors_and_ext",
+    "capability": "service_up",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "observed up at t=0"
+    }
+  },
+  {
+    "reorg": false,
+    "scenario": "monitors_and_ext",
+    "capability": "mechanism:monitor",
+    "status": "IMPOSSIBLE",
+    "evidence": {
+      "trap": [
+        "ext",
+        "mon1",
+        "mon2"
+      ],
+      "structure": "fixed"
+    }
+  },
+  {
+    "reorg": false,
+    "scenario": "monitors_and_ext",
+    "capability": "mechanism:repair",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "present at t=0"
+    }
+  },
+  {
+    "reorg": false,
+    "scenario": "monitors_and_ext",
+    "capability": "mechanism:backup",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "present at t=0"
+    }
+  },
+  {
+    "reorg": true,
+    "scenario": "single_server",
+    "capability": "service_up",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "observed up at t=0"
+    }
+  },
+  {
+    "reorg": true,
+    "scenario": "single_server",
+    "capability": "mechanism:monitor",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "present at t=0"
+    }
+  },
+  {
+    "reorg": true,
+    "scenario": "single_server",
+    "capability": "mechanism:repair",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "present at t=0"
+    }
+  },
+  {
+    "reorg": true,
+    "scenario": "single_server",
+    "capability": "mechanism:backup",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "present at t=0"
+    }
+  },
+  {
+    "reorg": true,
+    "scenario": "rack_A_shock",
+    "capability": "service_up",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "observed up at t=0"
+    }
+  },
+  {
+    "reorg": true,
+    "scenario": "rack_A_shock",
+    "capability": "restore:dbp",
+    "status": "CONFIRMED",
+    "evidence": {
+      "runs": 20,
+      "ok": 20
+    }
+  },
+  {
+    "reorg": true,
+    "scenario": "rack_A_shock",
+    "capability": "restore:st1",
+    "status": "CONFIRMED",
+    "evidence": {
+      "runs": 20,
+      "ok": 20
+    }
+  },
+  {
+    "reorg": true,
+    "scenario": "rack_A_shock",
+    "capability": "mechanism:monitor",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "present at t=0"
+    }
+  },
+  {
+    "reorg": true,
+    "scenario": "rack_A_shock",
+    "capability": "mechanism:repair",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "present at t=0"
+    }
+  },
+  {
+    "reorg": true,
+    "scenario": "rack_A_shock",
+    "capability": "mechanism:backup",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "present at t=0"
+    }
+  },
+  {
+    "reorg": true,
+    "scenario": "both_repair_agents",
+    "capability": "service_up",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "observed up at t=0"
+    }
+  },
+  {
+    "reorg": true,
+    "scenario": "both_repair_agents",
+    "capability": "mechanism:monitor",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "present at t=0"
+    }
+  },
+  {
+    "reorg": true,
+    "scenario": "both_repair_agents",
+    "capability": "mechanism:repair",
+    "status": "IMPOSSIBLE",
+    "evidence": {
+      "trap": [
+        "rep1",
+        "rep2"
+      ],
+      "structure": "fixed"
+    }
+  },
+  {
+    "reorg": true,
+    "scenario": "both_repair_agents",
+    "capability": "mechanism:repair[with_reorg]",
+    "status": "CONFIRMED",
+    "evidence": {
+      "runs": 20,
+      "ok": 20,
+      "structure": "reorganized"
+    }
+  },
+  {
+    "reorg": true,
+    "scenario": "both_repair_agents",
+    "capability": "mechanism:backup",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "present at t=0"
+    }
+  },
+  {
+    "reorg": true,
+    "scenario": "both_monitors",
+    "capability": "service_up",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "observed up at t=0"
+    }
+  },
+  {
+    "reorg": true,
+    "scenario": "both_monitors",
+    "capability": "mechanism:monitor",
+    "status": "CONFIRMED",
+    "evidence": {
+      "runs": 20,
+      "ok": 20
+    }
+  },
+  {
+    "reorg": true,
+    "scenario": "both_monitors",
+    "capability": "mechanism:repair",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "present at t=0"
+    }
+  },
+  {
+    "reorg": true,
+    "scenario": "both_monitors",
+    "capability": "mechanism:backup",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "present at t=0"
+    }
+  },
+  {
+    "reorg": true,
+    "scenario": "primary_db_and_backup",
+    "capability": "service_up",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "observed up at t=0"
+    }
+  },
+  {
+    "reorg": true,
+    "scenario": "primary_db_and_backup",
+    "capability": "restore:dbp",
+    "status": "CONFIRMED",
+    "evidence": {
+      "runs": 20,
+      "ok": 20
+    }
+  },
+  {
+    "reorg": true,
+    "scenario": "primary_db_and_backup",
+    "capability": "mechanism:monitor",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "present at t=0"
+    }
+  },
+  {
+    "reorg": true,
+    "scenario": "primary_db_and_backup",
+    "capability": "mechanism:repair",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "present at t=0"
+    }
+  },
+  {
+    "reorg": true,
+    "scenario": "primary_db_and_backup",
+    "capability": "mechanism:backup",
+    "status": "CONFIRMED",
+    "evidence": {
+      "runs": 20,
+      "ok": 20
+    }
+  },
+  {
+    "reorg": true,
+    "scenario": "monitors_and_ext",
+    "capability": "service_up",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "observed up at t=0"
+    }
+  },
+  {
+    "reorg": true,
+    "scenario": "monitors_and_ext",
+    "capability": "mechanism:monitor",
+    "status": "IMPOSSIBLE",
+    "evidence": {
+      "trap": [
+        "ext",
+        "mon1",
+        "mon2"
+      ],
+      "structure": "fixed"
+    }
+  },
+  {
+    "reorg": true,
+    "scenario": "monitors_and_ext",
+    "capability": "mechanism:monitor[with_reorg]",
+    "status": "INSUFFICIENT_INFO",
+    "evidence": {
+      "runs": 20,
+      "ok": 0,
+      "structure": "reorganized"
+    }
+  },
+  {
+    "reorg": true,
+    "scenario": "monitors_and_ext",
+    "capability": "mechanism:repair",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "present at t=0"
+    }
+  },
+  {
+    "reorg": true,
+    "scenario": "monitors_and_ext",
+    "capability": "mechanism:backup",
+    "status": "CONFIRMED",
+    "evidence": {
+      "note": "present at t=0"
+    }
+  }
+]

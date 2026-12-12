@@ -1,0 +1,8 @@
+baseline runbook_reorg {'downtime_A': 4.765, 'downtime_B': 4.765, 'downtime_B_minus_A': 0.0, 'downtime_ci95_naive': 0.0, 'data_loss_B_minus_A': 0.0, 'data_loss_ci95_naive': 0.0}
+baseline optimizer_all {'downtime_A': 3.365, 'downtime_B': 3.365, 'downtime_B_minus_A': 0.0, 'downtime_ci95_naive': 0.0, 'data_loss_B_minus_A': 0.0, 'data_loss_ci95_naive': 0.0}
+stress runbook_reorg {'downtime_A': 34.465, 'downtime_B': 34.465, 'downtime_B_minus_A': 0.0, 'downtime_ci95_naive': 0.0, 'data_loss_B_minus_A': 0.0, 'data_loss_ci95_naive': 0.0}
+stress optimizer_all {'downtime_A': 22.42, 'downtime_B': 22.315, 'downtime_B_minus_A': -0.105, 'downtime_ci95_naive': 0.238, 'data_loss_B_minus_A': -0.13, 'data_loss_ci95_naive': 0.262}
+mech_fragile runbook_reorg {'downtime_A': 5.68, 'downtime_B': 5.295, 'downtime_B_minus_A': -0.385, 'downtime_ci95_naive': 0.604, 'data_loss_B_minus_A': 0.0, 'data_loss_ci95_naive': 0.0}
+mech_fragile optimizer_all {'downtime_A': 3.86, 'downtime_B': 3.52, 'downtime_B_minus_A': -0.34, 'downtime_ci95_naive': 0.628, 'data_loss_B_minus_A': -0.09, 'data_loss_ci95_naive': 0.176}
+partial_obs runbook_reorg {'downtime_A': 4.745, 'downtime_B': 4.745, 'downtime_B_minus_A': 0.0, 'downtime_ci95_naive': 0.0, 'data_loss_B_minus_A': 0.0, 'data_loss_ci95_naive': 0.0}
+partial_obs optimizer_all {'downtime_A': 3.975, 'downtime_B': 3.975, 'downtime_B_minus_A': 0.0, 'downtime_ci95_naive': 0.0, 'data_loss_B_minus_A': 0.0, 'data_loss_ci95_naive': 0.0}

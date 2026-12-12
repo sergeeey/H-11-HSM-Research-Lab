@@ -1,0 +1,38 @@
+== SHA-256 commitments ==
+r1 | 'power|2.5|0.8|5101' | match=True
+r1 | 'power|2.50|0.8|5101' | match=False
+r2 | 'exp_decay|60|0.03|5202' | match=True
+r2 | 'exp_decay|60.0|0.03|5202' | match=False
+r2 | 'exp_decay|60|0.030|5202' | match=False
+
+== oracle reproduction and residuals (resid = obs/true - 1; sd of noise = 0.02) ==
+r1 x=  1 obs=2.485467     recomputed=2.485467     match=True true=2.5000 resid=-0.58% z=-0.29
+r1 x=  2 obs=4.321625     recomputed=4.321625     match=True true=4.3528 resid=-0.72% z=-0.36
+r1 x=  5 obs=9.05831      recomputed=9.05831      match=True true=9.0597 resid=-0.02% z=-0.01
+r1 x= 10 obs=16.641063    recomputed=16.641063    match=True true=15.7739 resid=+5.50% z=+2.75
+r1 x= 15 obs=20.781383    recomputed=20.781383    match=True true=21.8179 resid=-4.75% z=-2.38
+r1 x= 20 obs=26.85281     recomputed=26.85281     match=True true=27.4640 resid=-2.23% z=-1.11
+r1 x= 50 obs=57.788509    recomputed=57.788509    match=True true=57.1631 resid=+1.09% z=+0.55
+r1 x= 90 obs=95.096983    recomputed=95.096983    match=True true=91.4817 resid=+3.95% z=+1.98
+r1 x=100 obs=103.09758    recomputed=103.09758    match=True true=99.5268 resid=+3.59% z=+1.79
+r1: n=9 mean z=+0.32 sum z^2=22.07 (expected ~9) max|z|=2.75
+r2 x=  1 obs=58.850271    recomputed=58.850271    match=True true=58.2267 resid=+1.07% z=+0.54
+r2 x= 10 obs=45.154556    recomputed=45.154556    match=True true=44.4491 resid=+1.59% z=+0.79
+r2 x= 20 obs=33.455724    recomputed=33.455724    match=True true=32.9287 resid=+1.60% z=+0.80
+r2 x= 50 obs=13.477923    recomputed=13.477923    match=True true=13.3878 resid=+0.67% z=+0.34
+r2 x= 70 obs=7.288769     recomputed=7.288769     match=True true=7.3474 resid=-0.80% z=-0.40
+r2 x= 90 obs=4.148371     recomputed=4.148371     match=True true=4.0323 resid=+2.88% z=+1.44
+r2 x= 95 obs=3.451447     recomputed=3.451447     match=True true=3.4707 resid=-0.55% z=-0.28
+r2 x=100 obs=2.963578     recomputed=2.963578     match=True true=2.9872 resid=-0.79% z=-0.40
+r2: n=8 mean z=+0.35 sum z^2=4.13 (expected ~8) max|z|=1.44
+
+== held-out truth (x = 20, 50, 90) ==
+r1 x=20: true=27.4640 oracle=26.85281
+r1 x=50: true=57.1631 oracle=57.788509
+r1 x=90: true=91.4817 oracle=95.096983
+r2 x=20: true=32.9287 oracle=33.455724
+r2 x=50: true=13.3878 oracle=13.477923
+r2 x=90: true=4.0323 oracle=4.148371
+
+== PENDING r1 query (I r1, x=3) ==
+r1 x=3: y_oracle=6.038859 true=6.0206

@@ -1,0 +1,2210 @@
+{
+  "family": "G2",
+  "n": 50,
+  "hsm_minus_optimizer_all_downtime": {
+    "mean": 3.83,
+    "ci95": 0.945
+  },
+  "rows": [
+    {
+      "episode": 6001,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 38.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 38.0
+      }
+    },
+    {
+      "episode": 6002,
+      "optimizer_all": {
+        "downtime": 5,
+        "cost": 70.0
+      },
+      "hsm": {
+        "downtime": 17,
+        "cost": 68.0
+      }
+    },
+    {
+      "episode": 6003,
+      "optimizer_all": {
+        "downtime": 1,
+        "cost": 54.0
+      },
+      "hsm": {
+        "downtime": 11,
+        "cost": 54.0
+      }
+    },
+    {
+      "episode": 6004,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 29.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 29.0
+      }
+    },
+    {
+      "episode": 6005,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 51.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 51.0
+      }
+    },
+    {
+      "episode": 6006,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 38.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 38.0
+      }
+    },
+    {
+      "episode": 6007,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 47.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 47.0
+      }
+    },
+    {
+      "episode": 6008,
+      "optimizer_all": {
+        "downtime": 2,
+        "cost": 52.0
+      },
+      "hsm": {
+        "downtime": 8,
+        "cost": 53.0
+      }
+    },
+    {
+      "episode": 6009,
+      "optimizer_all": {
+        "downtime": 5,
+        "cost": 72.0
+      },
+      "hsm": {
+        "downtime": 18,
+        "cost": 74.0
+      }
+    },
+    {
+      "episode": 6010,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 24.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 24.0
+      }
+    },
+    {
+      "episode": 6011,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 43.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 43.0
+      }
+    },
+    {
+      "episode": 6012,
+      "optimizer_all": {
+        "downtime": 3,
+        "cost": 68.0
+      },
+      "hsm": {
+        "downtime": 8,
+        "cost": 68.0
+      }
+    },
+    {
+      "episode": 6013,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 33.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 33.0
+      }
+    },
+    {
+      "episode": 6014,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 35.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 35.0
+      }
+    },
+    {
+      "episode": 6015,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 53.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 53.0
+      }
+    },
+    {
+      "episode": 6016,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 48.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 48.0
+      }
+    },
+    {
+      "episode": 6017,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 26.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 26.0
+      }
+    },
+    {
+      "episode": 6018,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 48.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 47.0
+      }
+    },
+    {
+      "episode": 6019,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 34.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 34.0
+      }
+    },
+    {
+      "episode": 6020,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 35.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 35.0
+      }
+    },
+    {
+      "episode": 6021,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 40.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 40.0
+      }
+    },
+    {
+      "episode": 6022,
+      "optimizer_all": {
+        "downtime": 4,
+        "cost": 74.0
+      },
+      "hsm": {
+        "downtime": 12,
+        "cost": 74.0
+      }
+    },
+    {
+      "episode": 6023,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 39.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 39.0
+      }
+    },
+    {
+      "episode": 6024,
+      "optimizer_all": {
+        "downtime": 3,
+        "cost": 59.0
+      },
+      "hsm": {
+        "downtime": 13,
+        "cost": 54.0
+      }
+    },
+    {
+      "episode": 6025,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 36.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 36.0
+      }
+    },
+    {
+      "episode": 6026,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 32.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 32.0
+      }
+    },
+    {
+      "episode": 6027,
+      "optimizer_all": {
+        "downtime": 9,
+        "cost": 85.0
+      },
+      "hsm": {
+        "downtime": 18,
+        "cost": 80.0
+      }
+    },
+    {
+      "episode": 6028,
+      "optimizer_all": {
+        "downtime": 2,
+        "cost": 73.0
+      },
+      "hsm": {
+        "downtime": 2,
+        "cost": 69.0
+      }
+    },
+    {
+      "episode": 6029,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 43.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 43.0
+      }
+    },
+    {
+      "episode": 6030,
+      "optimizer_all": {
+        "downtime": 4,
+        "cost": 49.0
+      },
+      "hsm": {
+        "downtime": 19,
+        "cost": 54.0
+      }
+    },
+    {
+      "episode": 6031,
+      "optimizer_all": {
+        "downtime": 3,
+        "cost": 92.0
+      },
+      "hsm": {
+        "downtime": 25,
+        "cost": 93.0
+      }
+    },
+    {
+      "episode": 6032,
+      "optimizer_all": {
+        "downtime": 3,
+        "cost": 64.0
+      },
+      "hsm": {
+        "downtime": 10,
+        "cost": 65.0
+      }
+    },
+    {
+      "episode": 6033,
+      "optimizer_all": {
+        "downtime": 2,
+        "cost": 81.0
+      },
+      "hsm": {
+        "downtime": 8,
+        "cost": 78.0
+      }
+    },
+    {
+      "episode": 6034,
+      "optimizer_all": {
+        "downtime": 2,
+        "cost": 61.0
+      },
+      "hsm": {
+        "downtime": 13,
+        "cost": 62.0
+      }
+    },
+    {
+      "episode": 6035,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 38.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 38.0
+      }
+    },
+    {
+      "episode": 6036,
+      "optimizer_all": {
+        "downtime": 4,
+        "cost": 66.0
+      },
+      "hsm": {
+        "downtime": 12,
+        "cost": 62.0
+      }
+    },
+    {
+      "episode": 6037,
+      "optimizer_all": {
+        "downtime": 2,
+        "cost": 59.0
+      },
+      "hsm": {
+        "downtime": 11,
+        "cost": 59.0
+      }
+    },
+    {
+      "episode": 6038,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 37.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 37.0
+      }
+    },
+    {
+      "episode": 6039,
+      "optimizer_all": {
+        "downtime": 2,
+        "cost": 47.0
+      },
+      "hsm": {
+        "downtime": 9,
+        "cost": 42.0
+      }
+    },
+    {
+      "episode": 6040,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 41.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 41.0
+      }
+    },
+    {
+      "episode": 6041,
+      "optimizer_all": {
+        "downtime": 6,
+        "cost": 73.0
+      },
+      "hsm": {
+        "downtime": 13,
+        "cost": 74.0
+      }
+    },
+    {
+      "episode": 6042,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 28.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 28.0
+      }
+    },
+    {
+      "episode": 6043,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 38.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 38.0
+      }
+    },
+    {
+      "episode": 6044,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 33.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 33.0
+      }
+    },
+    {
+      "episode": 6045,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 40.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 40.0
+      }
+    },
+    {
+      "episode": 6046,
+      "optimizer_all": {
+        "downtime": 2,
+        "cost": 37.0
+      },
+      "hsm": {
+        "downtime": 16,
+        "cost": 35.0
+      }
+    },
+    {
+      "episode": 6047,
+      "optimizer_all": {
+        "downtime": 7,
+        "cost": 107.0
+      },
+      "hsm": {
+        "downtime": 34,
+        "cost": 101.0
+      }
+    },
+    {
+      "episode": 6048,
+      "optimizer_all": {
+        "downtime": 3,
+        "cost": 77.0
+      },
+      "hsm": {
+        "downtime": 12,
+        "cost": 78.0
+      }
+    },
+    {
+      "episode": 6049,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 36.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 36.0
+      }
+    },
+    {
+      "episode": 6050,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 42.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 42.0
+      }
+    },
+    {
+      "episode": 6051,
+      "optimizer_all": {
+        "downtime": 2,
+        "cost": 65.0
+      },
+      "hsm": {
+        "downtime": 2,
+        "cost": 65.0
+      }
+    },
+    {
+      "episode": 6052,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 29.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 29.0
+      }
+    },
+    {
+      "episode": 6053,
+      "optimizer_all": {
+        "downtime": 5,
+        "cost": 71.0
+      },
+      "hsm": {
+        "downtime": 18,
+        "cost": 71.0
+      }
+    },
+    {
+      "episode": 6054,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 41.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 39.0
+      }
+    },
+    {
+      "episode": 6055,
+      "optimizer_all": {
+        "downtime": 5,
+        "cost": 79.0
+      },
+      "hsm": {
+        "downtime": 12,
+        "cost": 73.0
+      }
+    },
+    {
+      "episode": 6056,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 41.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 41.0
+      }
+    },
+    {
+      "episode": 6057,
+      "optimizer_all": {
+        "downtime": 15,
+        "cost": 61.0
+      },
+      "hsm": {
+        "downtime": 36,
+        "cost": 66.0
+      }
+    },
+    {
+      "episode": 6058,
+      "optimizer_all": {
+        "downtime": 1,
+        "cost": 35.0
+      },
+      "hsm": {
+        "downtime": 4,
+        "cost": 34.0
+      }
+    },
+    {
+      "episode": 6059,
+      "optimizer_all": {
+        "downtime": 3,
+        "cost": 44.0
+      },
+      "hsm": {
+        "downtime": 8,
+        "cost": 43.0
+      }
+    },
+    {
+      "episode": 6060,
+      "optimizer_all": {
+        "downtime": 1,
+        "cost": 38.0
+      },
+      "hsm": {
+        "downtime": 1,
+        "cost": 38.0
+      }
+    },
+    {
+      "episode": 6061,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 36.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 38.0
+      }
+    },
+    {
+      "episode": 6062,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 43.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 43.0
+      }
+    },
+    {
+      "episode": 6063,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 55.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 55.0
+      }
+    },
+    {
+      "episode": 6064,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 37.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 37.0
+      }
+    },
+    {
+      "episode": 6065,
+      "optimizer_all": {
+        "downtime": 5,
+        "cost": 64.0
+      },
+      "hsm": {
+        "downtime": 6,
+        "cost": 61.0
+      }
+    },
+    {
+      "episode": 6066,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 32.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 32.0
+      }
+    },
+    {
+      "episode": 6067,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 46.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 46.0
+      }
+    },
+    {
+      "episode": 6068,
+      "optimizer_all": {
+        "downtime": 16,
+        "cost": 78.0
+      },
+      "hsm": {
+        "downtime": 38,
+        "cost": 75.0
+      }
+    },
+    {
+      "episode": 6069,
+      "optimizer_all": {
+        "downtime": 5,
+        "cost": 68.0
+      },
+      "hsm": {
+        "downtime": 4,
+        "cost": 68.0
+      }
+    },
+    {
+      "episode": 6070,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 41.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 41.0
+      }
+    },
+    {
+      "episode": 6071,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 19.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 19.0
+      }
+    },
+    {
+      "episode": 6072,
+      "optimizer_all": {
+        "downtime": 1,
+        "cost": 41.0
+      },
+      "hsm": {
+        "downtime": 10,
+        "cost": 40.0
+      }
+    },
+    {
+      "episode": 6073,
+      "optimizer_all": {
+        "downtime": 4,
+        "cost": 45.0
+      },
+      "hsm": {
+        "downtime": 16,
+        "cost": 44.0
+      }
+    },
+    {
+      "episode": 6074,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 42.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 42.0
+      }
+    },
+    {
+      "episode": 6075,
+      "optimizer_all": {
+        "downtime": 22,
+        "cost": 85.0
+      },
+      "hsm": {
+        "downtime": 38,
+        "cost": 85.0
+      }
+    },
+    {
+      "episode": 6076,
+      "optimizer_all": {
+        "downtime": 7,
+        "cost": 95.0
+      },
+      "hsm": {
+        "downtime": 16,
+        "cost": 96.0
+      }
+    },
+    {
+      "episode": 6077,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 39.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 39.0
+      }
+    },
+    {
+      "episode": 6078,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 29.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 29.0
+      }
+    },
+    {
+      "episode": 6079,
+      "optimizer_all": {
+        "downtime": 16,
+        "cost": 68.0
+      },
+      "hsm": {
+        "downtime": 27,
+        "cost": 67.0
+      }
+    },
+    {
+      "episode": 6080,
+      "optimizer_all": {
+        "downtime": 14,
+        "cost": 90.0
+      },
+      "hsm": {
+        "downtime": 23,
+        "cost": 90.0
+      }
+    },
+    {
+      "episode": 6081,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 33.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 33.0
+      }
+    },
+    {
+      "episode": 6082,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 36.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 36.0
+      }
+    },
+    {
+      "episode": 6083,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 32.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 32.0
+      }
+    },
+    {
+      "episode": 6084,
+      "optimizer_all": {
+        "downtime": 6,
+        "cost": 71.0
+      },
+      "hsm": {
+        "downtime": 15,
+        "cost": 69.0
+      }
+    },
+    {
+      "episode": 6085,
+      "optimizer_all": {
+        "downtime": 11,
+        "cost": 63.0
+      },
+      "hsm": {
+        "downtime": 24,
+        "cost": 64.0
+      }
+    },
+    {
+      "episode": 6086,
+      "optimizer_all": {
+        "downtime": 3,
+        "cost": 61.0
+      },
+      "hsm": {
+        "downtime": 10,
+        "cost": 63.0
+      }
+    },
+    {
+      "episode": 6087,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 36.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 36.0
+      }
+    },
+    {
+      "episode": 6088,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 35.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 35.0
+      }
+    },
+    {
+      "episode": 6089,
+      "optimizer_all": {
+        "downtime": 4,
+        "cost": 64.0
+      },
+      "hsm": {
+        "downtime": 14,
+        "cost": 63.0
+      }
+    },
+    {
+      "episode": 6090,
+      "optimizer_all": {
+        "downtime": 3,
+        "cost": 69.0
+      },
+      "hsm": {
+        "downtime": 7,
+        "cost": 68.0
+      }
+    },
+    {
+      "episode": 6091,
+      "optimizer_all": {
+        "downtime": 3,
+        "cost": 87.0
+      },
+      "hsm": {
+        "downtime": 19,
+        "cost": 87.0
+      }
+    },
+    {
+      "episode": 6092,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 35.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 35.0
+      }
+    },
+    {
+      "episode": 6093,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 36.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 36.0
+      }
+    },
+    {
+      "episode": 6094,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 26.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 26.0
+      }
+    },
+    {
+      "episode": 6095,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 26.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 26.0
+      }
+    },
+    {
+      "episode": 6096,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 43.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 43.0
+      }
+    },
+    {
+      "episode": 6097,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 35.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 35.0
+      }
+    },
+    {
+      "episode": 6098,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 58.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 59.0
+      }
+    },
+    {
+      "episode": 6099,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 38.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 38.0
+      }
+    },
+    {
+      "episode": 6100,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 40.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 40.0
+      }
+    },
+    {
+      "episode": 6101,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 45.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 45.0
+      }
+    },
+    {
+      "episode": 6102,
+      "optimizer_all": {
+        "downtime": 2,
+        "cost": 62.0
+      },
+      "hsm": {
+        "downtime": 9,
+        "cost": 61.0
+      }
+    },
+    {
+      "episode": 6103,
+      "optimizer_all": {
+        "downtime": 20,
+        "cost": 85.0
+      },
+      "hsm": {
+        "downtime": 12,
+        "cost": 81.0
+      }
+    },
+    {
+      "episode": 6104,
+      "optimizer_all": {
+        "downtime": 7,
+        "cost": 64.0
+      },
+      "hsm": {
+        "downtime": 18,
+        "cost": 63.0
+      }
+    },
+    {
+      "episode": 6105,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 45.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 45.0
+      }
+    },
+    {
+      "episode": 6106,
+      "optimizer_all": {
+        "downtime": 10,
+        "cost": 86.0
+      },
+      "hsm": {
+        "downtime": 16,
+        "cost": 95.0
+      }
+    },
+    {
+      "episode": 6107,
+      "optimizer_all": {
+        "downtime": 11,
+        "cost": 80.0
+      },
+      "hsm": {
+        "downtime": 28,
+        "cost": 78.0
+      }
+    },
+    {
+      "episode": 6108,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 33.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 33.0
+      }
+    },
+    {
+      "episode": 6109,
+      "optimizer_all": {
+        "downtime": 8,
+        "cost": 60.0
+      },
+      "hsm": {
+        "downtime": 13,
+        "cost": 62.0
+      }
+    },
+    {
+      "episode": 6110,
+      "optimizer_all": {
+        "downtime": 2,
+        "cost": 96.0
+      },
+      "hsm": {
+        "downtime": 14,
+        "cost": 90.0
+      }
+    },
+    {
+      "episode": 6111,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 53.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 53.0
+      }
+    },
+    {
+      "episode": 6112,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 31.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 31.0
+      }
+    },
+    {
+      "episode": 6113,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 55.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 55.0
+      }
+    },
+    {
+      "episode": 6114,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 43.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 43.0
+      }
+    },
+    {
+      "episode": 6115,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 38.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 38.0
+      }
+    },
+    {
+      "episode": 6116,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 42.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 42.0
+      }
+    },
+    {
+      "episode": 6117,
+      "optimizer_all": {
+        "downtime": 4,
+        "cost": 70.0
+      },
+      "hsm": {
+        "downtime": 16,
+        "cost": 70.0
+      }
+    },
+    {
+      "episode": 6118,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 43.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 42.0
+      }
+    },
+    {
+      "episode": 6119,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 39.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 39.0
+      }
+    },
+    {
+      "episode": 6120,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 31.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 31.0
+      }
+    },
+    {
+      "episode": 6121,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 38.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 38.0
+      }
+    },
+    {
+      "episode": 6122,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 27.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 27.0
+      }
+    },
+    {
+      "episode": 6123,
+      "optimizer_all": {
+        "downtime": 4,
+        "cost": 68.0
+      },
+      "hsm": {
+        "downtime": 9,
+        "cost": 72.0
+      }
+    },
+    {
+      "episode": 6124,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 39.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 39.0
+      }
+    },
+    {
+      "episode": 6125,
+      "optimizer_all": {
+        "downtime": 7,
+        "cost": 68.0
+      },
+      "hsm": {
+        "downtime": 8,
+        "cost": 69.0
+      }
+    },
+    {
+      "episode": 6126,
+      "optimizer_all": {
+        "downtime": 8,
+        "cost": 75.0
+      },
+      "hsm": {
+        "downtime": 13,
+        "cost": 75.0
+      }
+    },
+    {
+      "episode": 6127,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 23.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 23.0
+      }
+    },
+    {
+      "episode": 6128,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 40.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 40.0
+      }
+    },
+    {
+      "episode": 6129,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 34.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 34.0
+      }
+    },
+    {
+      "episode": 6130,
+      "optimizer_all": {
+        "downtime": 1,
+        "cost": 71.0
+      },
+      "hsm": {
+        "downtime": 8,
+        "cost": 71.0
+      }
+    },
+    {
+      "episode": 6131,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 37.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 37.0
+      }
+    },
+    {
+      "episode": 6132,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 35.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 35.0
+      }
+    },
+    {
+      "episode": 6133,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 35.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 35.0
+      }
+    },
+    {
+      "episode": 6134,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 51.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 51.0
+      }
+    },
+    {
+      "episode": 6135,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 40.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 40.0
+      }
+    },
+    {
+      "episode": 6136,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 40.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 40.0
+      }
+    },
+    {
+      "episode": 6137,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 34.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 34.0
+      }
+    },
+    {
+      "episode": 6138,
+      "optimizer_all": {
+        "downtime": 2,
+        "cost": 73.0
+      },
+      "hsm": {
+        "downtime": 2,
+        "cost": 73.0
+      }
+    },
+    {
+      "episode": 6139,
+      "optimizer_all": {
+        "downtime": 8,
+        "cost": 55.0
+      },
+      "hsm": {
+        "downtime": 26,
+        "cost": 52.0
+      }
+    },
+    {
+      "episode": 6140,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 46.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 46.0
+      }
+    },
+    {
+      "episode": 6141,
+      "optimizer_all": {
+        "downtime": 9,
+        "cost": 78.0
+      },
+      "hsm": {
+        "downtime": 17,
+        "cost": 75.0
+      }
+    },
+    {
+      "episode": 6142,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 46.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 46.0
+      }
+    },
+    {
+      "episode": 6143,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 34.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 34.0
+      }
+    },
+    {
+      "episode": 6144,
+      "optimizer_all": {
+        "downtime": 2,
+        "cost": 38.0
+      },
+      "hsm": {
+        "downtime": 6,
+        "cost": 38.0
+      }
+    },
+    {
+      "episode": 6145,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 38.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 38.0
+      }
+    },
+    {
+      "episode": 6146,
+      "optimizer_all": {
+        "downtime": 4,
+        "cost": 70.0
+      },
+      "hsm": {
+        "downtime": 23,
+        "cost": 68.0
+      }
+    },
+    {
+      "episode": 6147,
+      "optimizer_all": {
+        "downtime": 4,
+        "cost": 58.0
+      },
+      "hsm": {
+        "downtime": 30,
+        "cost": 59.0
+      }
+    },
+    {
+      "episode": 6148,
+      "optimizer_all": {
+        "downtime": 2,
+        "cost": 65.0
+      },
+      "hsm": {
+        "downtime": 5,
+        "cost": 65.0
+      }
+    },
+    {
+      "episode": 6149,
+      "optimizer_all": {
+        "downtime": 4,
+        "cost": 93.0
+      },
+      "hsm": {
+        "downtime": 23,
+        "cost": 94.0
+      }
+    },
+    {
+      "episode": 6150,
+      "optimizer_all": {
+        "downtime": 23,
+        "cost": 99.0
+      },
+      "hsm": {
+        "downtime": 36,
+        "cost": 98.0
+      }
+    },
+    {
+      "episode": 6151,
+      "optimizer_all": {
+        "downtime": 26,
+        "cost": 114.0
+      },
+      "hsm": {
+        "downtime": 55,
+        "cost": 114.0
+      }
+    },
+    {
+      "episode": 6152,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 31.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 31.0
+      }
+    },
+    {
+      "episode": 6153,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 26.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 26.0
+      }
+    },
+    {
+      "episode": 6154,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 36.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 36.0
+      }
+    },
+    {
+      "episode": 6155,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 29.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 29.0
+      }
+    },
+    {
+      "episode": 6156,
+      "optimizer_all": {
+        "downtime": 2,
+        "cost": 60.0
+      },
+      "hsm": {
+        "downtime": 12,
+        "cost": 60.0
+      }
+    },
+    {
+      "episode": 6157,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 38.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 38.0
+      }
+    },
+    {
+      "episode": 6158,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 37.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 37.0
+      }
+    },
+    {
+      "episode": 6159,
+      "optimizer_all": {
+        "downtime": 4,
+        "cost": 92.0
+      },
+      "hsm": {
+        "downtime": 19,
+        "cost": 90.0
+      }
+    },
+    {
+      "episode": 6160,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 49.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 49.0
+      }
+    },
+    {
+      "episode": 6161,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 35.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 35.0
+      }
+    },
+    {
+      "episode": 6162,
+      "optimizer_all": {
+        "downtime": 8,
+        "cost": 77.0
+      },
+      "hsm": {
+        "downtime": 10,
+        "cost": 71.0
+      }
+    },
+    {
+      "episode": 6163,
+      "optimizer_all": {
+        "downtime": 2,
+        "cost": 71.0
+      },
+      "hsm": {
+        "downtime": 4,
+        "cost": 70.0
+      }
+    },
+    {
+      "episode": 6164,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 33.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 33.0
+      }
+    },
+    {
+      "episode": 6165,
+      "optimizer_all": {
+        "downtime": 8,
+        "cost": 67.0
+      },
+      "hsm": {
+        "downtime": 20,
+        "cost": 67.0
+      }
+    },
+    {
+      "episode": 6166,
+      "optimizer_all": {
+        "downtime": 2,
+        "cost": 53.0
+      },
+      "hsm": {
+        "downtime": 13,
+        "cost": 53.0
+      }
+    },
+    {
+      "episode": 6167,
+      "optimizer_all": {
+        "downtime": 4,
+        "cost": 74.0
+      },
+      "hsm": {
+        "downtime": 15,
+        "cost": 78.0
+      }
+    },
+    {
+      "episode": 6168,
+      "optimizer_all": {
+        "downtime": 18,
+        "cost": 56.0
+      },
+      "hsm": {
+        "downtime": 21,
+        "cost": 56.0
+      }
+    },
+    {
+      "episode": 6169,
+      "optimizer_all": {
+        "downtime": 36,
+        "cost": 82.0
+      },
+      "hsm": {
+        "downtime": 23,
+        "cost": 82.0
+      }
+    },
+    {
+      "episode": 6170,
+      "optimizer_all": {
+        "downtime": 1,
+        "cost": 44.0
+      },
+      "hsm": {
+        "downtime": 1,
+        "cost": 49.0
+      }
+    },
+    {
+      "episode": 6171,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 37.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 37.0
+      }
+    },
+    {
+      "episode": 6172,
+      "optimizer_all": {
+        "downtime": 7,
+        "cost": 56.0
+      },
+      "hsm": {
+        "downtime": 3,
+        "cost": 57.0
+      }
+    },
+    {
+      "episode": 6173,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 36.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 36.0
+      }
+    },
+    {
+      "episode": 6174,
+      "optimizer_all": {
+        "downtime": 6,
+        "cost": 87.0
+      },
+      "hsm": {
+        "downtime": 16,
+        "cost": 87.0
+      }
+    },
+    {
+      "episode": 6175,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 33.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 33.0
+      }
+    },
+    {
+      "episode": 6176,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 38.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 38.0
+      }
+    },
+    {
+      "episode": 6177,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 33.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 33.0
+      }
+    },
+    {
+      "episode": 6178,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 42.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 42.0
+      }
+    },
+    {
+      "episode": 6179,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 44.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 44.0
+      }
+    },
+    {
+      "episode": 6180,
+      "optimizer_all": {
+        "downtime": 3,
+        "cost": 28.0
+      },
+      "hsm": {
+        "downtime": 7,
+        "cost": 28.0
+      }
+    },
+    {
+      "episode": 6181,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 37.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 37.0
+      }
+    },
+    {
+      "episode": 6182,
+      "optimizer_all": {
+        "downtime": 2,
+        "cost": 65.0
+      },
+      "hsm": {
+        "downtime": 4,
+        "cost": 60.0
+      }
+    },
+    {
+      "episode": 6183,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 58.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 58.0
+      }
+    },
+    {
+      "episode": 6184,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 44.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 45.0
+      }
+    },
+    {
+      "episode": 6185,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 40.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 40.0
+      }
+    },
+    {
+      "episode": 6186,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 33.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 33.0
+      }
+    },
+    {
+      "episode": 6187,
+      "optimizer_all": {
+        "downtime": 1,
+        "cost": 66.0
+      },
+      "hsm": {
+        "downtime": 1,
+        "cost": 66.0
+      }
+    },
+    {
+      "episode": 6188,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 35.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 35.0
+      }
+    },
+    {
+      "episode": 6189,
+      "optimizer_all": {
+        "downtime": 27,
+        "cost": 111.0
+      },
+      "hsm": {
+        "downtime": 47,
+        "cost": 112.0
+      }
+    },
+    {
+      "episode": 6190,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 43.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 43.0
+      }
+    },
+    {
+      "episode": 6191,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 40.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 40.0
+      }
+    },
+    {
+      "episode": 6192,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 55.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 55.0
+      }
+    },
+    {
+      "episode": 6193,
+      "optimizer_all": {
+        "downtime": 11,
+        "cost": 57.0
+      },
+      "hsm": {
+        "downtime": 6,
+        "cost": 61.0
+      }
+    },
+    {
+      "episode": 6194,
+      "optimizer_all": {
+        "downtime": 2,
+        "cost": 78.0
+      },
+      "hsm": {
+        "downtime": 9,
+        "cost": 74.0
+      }
+    },
+    {
+      "episode": 6195,
+      "optimizer_all": {
+        "downtime": 12,
+        "cost": 70.0
+      },
+      "hsm": {
+        "downtime": 46,
+        "cost": 64.0
+      }
+    },
+    {
+      "episode": 6196,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 37.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 37.0
+      }
+    },
+    {
+      "episode": 6197,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 38.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 38.0
+      }
+    },
+    {
+      "episode": 6198,
+      "optimizer_all": {
+        "downtime": 0,
+        "cost": 45.0
+      },
+      "hsm": {
+        "downtime": 0,
+        "cost": 45.0
+      }
+    },
+    {
+      "episode": 6199,
+      "optimizer_all": {
+        "downtime": 1,
+        "cost": 46.0
+      },
+      "hsm": {
+        "downtime": 1,
+        "cost": 51.0
+      }
+    },
+    {
+      "episode": 6200,
+      "optimizer_all": {
+        "downtime": 4,
+        "cost": 47.0
+      },
+      "hsm": {
+        "downtime": 19,
+        "cost": 45.0
+      }
+    }
+  ]
+}

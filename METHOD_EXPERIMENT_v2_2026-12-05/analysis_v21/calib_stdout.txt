@@ -1,0 +1,9 @@
+Калибровка T2 (протокол v2.1, раздел 2)
+SBM: sizes=[60, 50, 30, 20], p_in=0.12, p_out=0.03, graphs=40
+null: Chung-Lu with SBM degrees, graphs=40
+rewirings per graph=50, detector=max Louvain Q (5 seeds)
+z SBM: mean=4.72, median=4.61
+z null: mean=0.71, median=0.75
+POWER at 5% (one-sided) = 1.00
+FPR on null = 0.15
+Interpretation: power >= 0.8: T2 is detectable by this detector; a null result would indicate method failure
